@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta name="theme-color" content="#301b10">
+  <title>{{ page.title | escape }} | Rila UO</title>
+  <link rel="icon" type="image/webp" href="{{ '/assets/imgs/rila-logo-bronze.webp' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/rila.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Rila UO home"><img src="{{ '/assets/imgs/rila-logo-bronze.webp' | relative_url }}" width="1280" height="1280" alt="Rila UO"></a>
+    <nav aria-label="Main navigation"><a href="{{ '/#world' | relative_url }}">The world</a><a href="{{ '/wiki/' | relative_url }}">Wiki <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="{{ '/statistics/' | relative_url }}"{% if page.url == '/statistics/' %} aria-current="page"{% endif %}>Statistics</a><a href="{{ '/download/' | relative_url }}"{% if page.url == '/download/' %} aria-current="page"{% endif %}>Download</a></nav>
+    <a class="header-join" href="https://discord.gg/AyeAPKcMaV" target="_blank" rel="noopener noreferrer">Join Discord <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+  </header>
+  <main id="main" class="world-section wrap placeholder-page">
+    <p class="eyebrow">Rila UO</p>
+    <h1>{{ page.heading | escape }}</h1>
+    <p class="placeholder-status">Coming soon</p>
+    {{ content }}
+    <a class="text-link" href="{{ '/' | relative_url }}">Back to Rila &rarr;</a>
+  </main>
+  <footer class="site-footer wrap"><a class="footer-brand" href="{{ '/' | relative_url }}">Rila UO</a><p>An Ultima Online level shard.</p><nav aria-label="Footer navigation"><a href="{{ '/wiki/' | relative_url }}">Wiki</a><a href="https://discord.gg/AyeAPKcMaV" target="_blank" rel="noopener noreferrer">Discord</a><a href="https://twitter.com/rilauo" target="_blank" rel="noopener noreferrer">Twitter</a></nav><span>© {{ 'now' | date: '%Y' }} Rila UO</span></footer>
+</body>
+</html>

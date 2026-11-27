@@ -215,3 +215,10 @@ h2 { font: 400 clamp(30px,3vw,42px)/1.2 var(--serif); letter-spacing: -.025em; m
  .pvp-summary-strip>span { min-width:0; }
  .pvp-summary-strip b { font-size:23px; }
 }
+
+/* Standalone navigation destinations and room for four header links. */
+.site-header nav { flex-wrap: wrap; }
+.placeholder-page { min-height: 380px; }
+.placeholder-page h1 { margin-bottom: 20px; }
+.placeholder-page .placeholder-status { font: 26px var(--serif); color: #70301d; margin-bottom: 15px; }
+.placeholder-page .text-link { margin-top: 18px; font-weight: 700; }
