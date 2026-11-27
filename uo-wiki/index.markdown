@@ -11,6 +11,9 @@ Build your character from level 1 to 60. Find the rules for progression, equipme
 - [Getting Started]({{ '/new-player-helper/' | relative_url }}): access and first steps.
 - [Level System]({{ '/level-system/' | relative_url }}): XP, rewards and titles.
 - [Stats and Regeneration]({{ '/stat_system/' | relative_url }}): base limits and resource recovery.
+- [Help Menu]({{ '/help-menu/' | relative_url }}): announcements, support and Stuck.
+- [Backpack and Layout]({{ '/backpack/' | relative_url }}): save and restore item positions.
+- [Market]({{ '/market/' | relative_url }}): browse the preview catalog.
 - [Interface and Shortcuts]({{ '/interface/' | relative_url }}): the HUD, spells and potions.
 - [Party System]({{ '/party-system/' | relative_url }}): contribution and shared XP.
 
@@ -36,3 +39,4 @@ Build your character from level 1 to 60. Find the rules for progression, equipme
 | Classic Magery | 64 spells; no reagents required |
 
 For current access and announcements, [join Rila Discord](https://discord.gg/AyeAPKcMaV).
+
