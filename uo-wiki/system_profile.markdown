@@ -6,7 +6,7 @@ nav_order: 7.5
 ---
 # Character Panels
 
-The character equipment window brings your worn items and character controls together. Open your own profile to use Help, Options, Logout, Journal, Skills, Craft, Peace/War, Status, Party and Level.
+The character equipment window brings your worn items and character controls together. Open your own profile to use Help, Options, Logout, Quests, Skills, Craft, Peace/War, Status, Party and Level.
 
 <figure class="interface-figure">
   <a href="{{ '/assets/img/interface/profile-20261127.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/interface/profile-20261127.webp' | relative_url }}" width="330" height="340" alt="Character equipment window with accessory slots, Party and Level buttons" loading="lazy"></a>
