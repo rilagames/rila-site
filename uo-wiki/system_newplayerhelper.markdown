@@ -10,7 +10,7 @@ Rila is an Ultima Online level shard built around character progression, special
 
 ## Access
 
-Join [Rila Discord](https://discord.gg/AyeAPKcMaV) for current access, client instructions and announcements. Public access details will be announced there.
+Join [Rila Discord](https://discord.gg/Mw4wM2mAJ) for current access, client instructions and announcements. Public access details will be announced there.
 
 ## Create your character
 
@@ -66,4 +66,3 @@ Rila's current flow creates a **Human** character directly from this screen. It 
 Use `.Wiki` and target a supported Rila weapon, armor item or warrior to open its matching wiki page. `.Wiki level` opens the level guide. Wiki buttons in supported panels also open the related topic.
 
 [Level System]({{ '/level-system/' | relative_url }}) · [Interface]({{ '/interface/' | relative_url }}) · [Exploration]({{ '/exploration/' | relative_url }})
-

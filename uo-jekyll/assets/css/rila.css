@@ -222,3 +222,22 @@ h2 { font: 400 clamp(30px,3vw,42px)/1.2 var(--serif); letter-spacing: -.025em; m
 .placeholder-page h1 { margin-bottom: 20px; }
 .placeholder-page .placeholder-status { font: 26px var(--serif); color: #70301d; margin-bottom: 15px; }
 .placeholder-page .text-link { margin-top: 18px; font-weight: 700; }
+
+/* Clear, readable footer shared by the main site and wiki. */
+.site-footer {
+  flex-wrap: wrap; gap: 20px 28px; padding: 24px 28px; margin-block: 32px 24px;
+  background: #2b150f; border: 2px solid #b28b49;
+  box-shadow: 0 4px 14px #23100855; color: #e6d3b0; font-size: 13px; line-height: 1.6;
+}
+.site-footer .footer-brand { color: #f2ce83; font-size: 27px; white-space: nowrap; }
+.site-footer p { display: block; color: #dcc6a2; font-size: 13px; }
+.site-footer nav { flex-wrap: wrap; gap: 20px; }
+.site-footer nav a { color: #f1e3c6; font-size: 14px; font-weight: 600; padding: 8px 4px; }
+.site-footer>span { color: #dcc6a2; font-size: 12px; }
+.site-footer a:hover { color: #fff2cc; }
+@media(max-width:760px) {
+  .site-footer { padding: 20px; gap: 12px 20px; }
+  .site-footer p { flex-basis: 100%; }
+  .site-footer nav { margin-left: 0; flex-basis: 100%; gap: 12px 24px; }
+  .site-footer>span { width: 100%; }
+}
