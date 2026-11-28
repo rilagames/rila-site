@@ -6,6 +6,8 @@
   const dots = [...root.querySelectorAll("[data-hero-dot]")];
   const controls = root.querySelector(".hero-controls");
   const pause = root.querySelector("[data-hero-pause]");
+  const playLabel = pause?.dataset.playLabel || "Play slideshow";
+  const pauseLabel = pause?.dataset.pauseLabel || "Pause slideshow";
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
   if (slides.length < 2 || !controls || !pause) return;
   let index = 0, timer = null, paused = reduced.matches;
@@ -17,7 +19,7 @@
   const schedule = () => {
     if (timer !== null) window.clearInterval(timer);
     timer = null;
-    pause.textContent = paused ? "Play slideshow" : "Pause slideshow";
+    pause.textContent = paused ? playLabel : pauseLabel;
     pause.setAttribute("aria-pressed", String(paused));
     if (!paused && !document.hidden) timer = window.setInterval(() => show(index + 1), 6500);
   };

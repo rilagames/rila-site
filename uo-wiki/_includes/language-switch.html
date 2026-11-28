@@ -1,0 +1,4 @@
+<div class="language-switch" role="group" aria-label="{{ ui.language }}">
+  <a href="{{ tr_url | relative_url }}" data-site-language="tr" lang="tr" hreflang="tr" aria-label="{{ ui.switch_tr }}"{% if locale == 'tr' %} aria-current="true"{% endif %}>TR</a>
+  <a href="{{ en_url | relative_url }}" data-site-language="en" lang="en" hreflang="en" aria-label="{{ ui.switch_en }}"{% if locale == 'en' %} aria-current="true"{% endif %}>EN</a>
+</div>

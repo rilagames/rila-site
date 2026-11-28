@@ -30,9 +30,9 @@ for path in root.rglob('*.html'):
     doc = Document(path)
     doc.feed(text)
     docs[path] = doc
-    if doc.lang != 'en': errors.append(f'{path}: html language is {doc.lang}')
-    if re.search(r'Rila PVP|Safe Zone|Warlock|Pure Mage|/assets/imgs?/pvp/|/wiki/(classes|pvp|safe-zone|vendors|statistics)/|[çğıöşüÇĞİÖŞÜ]', text):
-        errors.append(f'{path}: retired content or untranslated text')
+    if doc.lang not in ('en', 'tr'): errors.append(f'{path}: html language is {doc.lang}')
+    if re.search(r'Rila PVP|Safe Zone|Warlock|Pure Mage|/assets/imgs?/pvp/|/wiki/(classes|pvp|safe-zone|vendors|statistics)/', text):
+        errors.append(f'{path}: retired content or retired content')
 
 for path, doc in docs.items():
     relative = path.relative_to(root).as_posix()
@@ -54,6 +54,17 @@ for path, doc in docs.items():
 index = json.loads((root / 'wiki/search-index.json').read_text(encoding='utf-8'))
 assert len(index) >= 70, len(index)
 assert len({p['url'] for p in index}) == len(index), 'duplicate search URLs'
+tr_index = json.loads((root / 'wiki/tr/search-index.json').read_text(encoding='utf-8'))
+assert len(tr_index) == len(index), 'locale search counts differ'
+assert all('/wiki/tr/' in p['url'] for p in tr_index)
+assert all('/wiki/tr/' not in p['url'] for p in index)
+for path, doc in docs.items():
+    rel = path.relative_to(root).as_posix()
+    is_tr = rel.startswith('tr/') or rel.startswith('wiki/tr/')
+    assert doc.lang == ('tr' if is_tr else 'en'), rel
+    if not is_tr:
+        counterpart = root / ('wiki/tr/' + rel[5:] if rel.startswith('wiki/') else 'tr/' + rel)
+        assert counterpart.is_file(), str(counterpart)
 for topic in ['classes','pvp','safe-zone','vendors','statistics','flame-armor','heaven-armor','holy-armor','vampiric-warrior']:
     if (root/'wiki'/topic).exists(): errors.append(f'retired route still exists: {topic}')
 assert '60' in (root/'wiki/level-system/index.html').read_text(encoding='utf-8')
@@ -61,4 +72,4 @@ assert '268' in (root/'wiki/mounts/index.html').read_text(encoding='utf-8')
 assert 'Unlimited' in (root/'wiki/fire-armor/index.html').read_text(encoding='utf-8')
 if errors:
     raise SystemExit('\n'.join(errors))
-print(json.dumps({'htmlPages':len(docs),'searchEntries':len(index),'internalLinks':'passed','language':'en','retiredRoutes':'absent'}))
+print(json.dumps({'htmlPages':len(docs),'searchEntries':len(index),'internalLinks':'passed','languages':['en','tr'],'turkishSearchEntries':len(tr_index),'retiredRoutes':'absent'}))
