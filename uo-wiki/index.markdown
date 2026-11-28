@@ -38,4 +38,4 @@ Build your character from level 1 to 60. Find the rules for progression, equipme
 | Ethereal mount catalog | 268 types |
 | Classic Magery | 64 spells; no reagents required |
 
-For current access and announcements, [join Rila Discord](https://discord.gg/Mw4wM2mAJ).
+For current access and announcements, [join Rila Discord](https://discord.gg/wF72BYah5N).

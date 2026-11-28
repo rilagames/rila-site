@@ -10,7 +10,7 @@ Rila is an Ultima Online level shard built around character progression, special
 
 ## Access
 
-Join [Rila Discord](https://discord.gg/Mw4wM2mAJ) for current access, client instructions and announcements. Public access details will be announced there.
+Join [Rila Discord](https://discord.gg/wF72BYah5N) for current access, client instructions and announcements. Public access details will be announced there.
 
 ## Create your character
 
