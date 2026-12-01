@@ -8,7 +8,7 @@ nav_order: 21
 
 # Weapons
 
-The current special catalog has **44 weapons in 12 families**. WeaponWear selects these 44 weapons; it does not include normal or magical weapons.
+The current special catalog has **43 weapons in 11 families**. WeaponWear selects these 43 weapons; it does not include normal or magical weapons.
 
 Values below describe the current Rila level ruleset. Base damage precedes combat skill calculations, target defenses and special effects. STR is the equipment requirement. Speed is a weapon rating, not attacks per second; DEX changes the actual interval.
 
@@ -20,7 +20,6 @@ Values below describe the current Rila level ruleset. Base damage precedes comba
 - [Water Elemental Weapons]({{ "/water-weapons/" | relative_url }}): 4
 - [Angel Weapons]({{ "/angel-weapons/" | relative_url }}): 5
 - [Devil Weapons]({{ "/devil-weapons/" | relative_url }}): 5
-- [Masterdevil Weapons]({{ "/masterdevil-weapons/" | relative_url }}): 1
 - [Arcane Weapons]({{ "/arcane-weapons/" | relative_url }}): 1
 - [Life Drain Weapons]({{ "/lifedrain-weapons/" | relative_url }}): 2
 - [Super Bows]({{ "/super-bows/" | relative_url }}): 3
@@ -67,7 +66,6 @@ Select a weapon name for its full stats and effects. Level 0 means no extra leve
 | [Lightning Elemental Mace]({{ "/lightning-weapons/" | relative_url }}#lightning-elemental-mace) | 45 | 400 | 40–40 | 32 |
 | [Lightning Elemental Scythe]({{ "/lightning-weapons/" | relative_url }}#lightning-elemental-scythe) | 45 | 400 | 30–30 | 26 |
 | [Lightning Elemental Sword]({{ "/lightning-weapons/" | relative_url }}#lightning-elemental-sword) | 27 | 250 | 35–35 | 32 |
-| [Masterdevil xBow]({{ "/masterdevil-weapons/" | relative_url }}#masterdevil-xbow) | 0 | 400 | 45–55 | 26 |
 | [Scythe of Life Drain]({{ "/lifedrain-weapons/" | relative_url }}#scythe-of-life-drain) | 50 | 300 | 50–70 | 38 |
 | [Super Bow]({{ "/super-bows/" | relative_url }}#super-bow) | 27 | 75 | 30–30 | 26 |
 | [Super xBow]({{ "/super-bows/" | relative_url }}#super-xbow) | 0 | 400 | 70–80 | 26 |

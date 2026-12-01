@@ -10,7 +10,7 @@ original_url: /Weapons/
 
 # Silahlar
 
-Güncel özel katalog **12 ailede 44 silah** içerir. WeaponWear bu 44 silahı seçer; normal ve magical silahlar bu listede bulunmaz.
+Güncel özel katalog **11 ailede 43 silah** içerir. WeaponWear bu 43 silahı seçer; normal ve magical silahlar bu listede bulunmaz.
 
 Aşağıdaki değerler güncel Rila Level kurallarını gösterir. Temel hasar; savaş skill hesaplamaları, hedef savunması ve özel etkilerden önceki değerdir. STR, kuşanma gereksinimidir. Hız bir silah değeridir, saniyedeki saldırı sayısı değildir; gerçek aralığı DEX değiştirir.
 
@@ -22,7 +22,6 @@ Aşağıdaki değerler güncel Rila Level kurallarını gösterir. Temel hasar; 
 - [Water Elemental Weapons]({{ "/tr/water-weapons/" | relative_url }}): 4
 - [Angel Weapons]({{ "/tr/angel-weapons/" | relative_url }}): 5
 - [Devil Weapons]({{ "/tr/devil-weapons/" | relative_url }}): 5
-- [Masterdevil Weapons]({{ "/tr/masterdevil-weapons/" | relative_url }}): 1
 - [Arcane Weapons]({{ "/tr/arcane-weapons/" | relative_url }}): 1
 - [Life Drain Weapons]({{ "/tr/lifedrain-weapons/" | relative_url }}): 2
 - [Super Bows]({{ "/tr/super-bows/" | relative_url }}): 3
@@ -69,7 +68,6 @@ Ayrıntılı özellik ve etkiler için silah adına tıklayabilirsin. Level 0 ek
 | [Lightning Elemental Mace]({{ "/tr/lightning-weapons/" | relative_url }}#lightning-elemental-mace) | 45 | 400 | 40–40 | 32 |
 | [Lightning Elemental Scythe]({{ "/tr/lightning-weapons/" | relative_url }}#lightning-elemental-scythe) | 45 | 400 | 30–30 | 26 |
 | [Lightning Elemental Sword]({{ "/tr/lightning-weapons/" | relative_url }}#lightning-elemental-sword) | 27 | 250 | 35–35 | 32 |
-| [Masterdevil xBow]({{ "/tr/masterdevil-weapons/" | relative_url }}#masterdevil-xbow) | 0 | 400 | 45–55 | 26 |
 | [Scythe of Life Drain]({{ "/tr/lifedrain-weapons/" | relative_url }}#scythe-of-life-drain) | 50 | 300 | 50–70 | 38 |
 | [Super Bow]({{ "/tr/super-bows/" | relative_url }}#super-bow) | 27 | 75 | 30–30 | 26 |
 | [Super xBow]({{ "/tr/super-bows/" | relative_url }}#super-xbow) | 0 | 400 | 70–80 | 26 |
