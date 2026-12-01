@@ -4,20 +4,123 @@ title: Devil Weapons
 permalink: /devil-weapons/
 parent: Weapons
 ---
+
 # Devil Weapons
 
-Devil weapons add 15–25 damage against a target wearing an Angel suit.
+Values below describe the current Rila level ruleset. Base damage precedes combat skill calculations, target defenses and special effects. STR is the equipment requirement. Speed is a weapon rating, not attacks per second; DEX changes the actual interval.
 
-![Devil Weapons artwork]({{ "/assets/img/weapons_devil.png" | relative_url }})
+One version per weapon; no Lv1/Lv2 upgrades. All listed special weapons have unlimited durability. Ranged entries consume no arrows or bolts.
 
-| Weapon | Base damage | Required level | Required STR |
-|---|---:|---:|---:|
-| Devil Heavy Crossbow | 25 | 24 | 300 |
-| Devil Bow | 20 | 18 | 250 |
-| Devil Sword | 20 | 18 | 250 |
-| Devil Mace | 25 | 18 | 300 |
-| Devil Bardiche | 30 | 18 | 400 |
+## Devil Heavy Crossbow
 
-Base damage is the configured weapon value before combat calculations. The server checks the required player level when equipping and attacking.
+![Devil Heavy Crossbow]({{ '/assets/img/weapons-20261201/i_devil_hxbow.png' | relative_url }})
 
-These special weapons have unlimited durability. Ranged weapons in these families do not consume arrows or bolts in the level ruleset. Acquisition routes are not listed here.
+| Property | Value |
+|---|---|
+| Base damage | 30–40 |
+| Required Level | 0 |
+| Required STR | 300 |
+| Skill | Archery |
+| Hands | Two-handed |
+| Range (tiles) | 2–8 |
+| Speed rating | 35 |
+| Weight | 5.0 |
+| Durability | Unlimited |
+
+Adds **50 damage** against a target wearing a Angel suit or an actual Angel Warrior NPC. The bonus is applied once per hit.
+
+While equipped: **+50 Archery**.
+
+While equipped: **+25 DEX**.
+
+Equipment bonuses are removed on unequip and restored when an equipped item is loaded.
+
+## Devil Bow
+
+![Devil Bow]({{ '/assets/img/weapons-20261201/i_devil_bow.png' | relative_url }})
+
+| Property | Value |
+|---|---|
+| Base damage | 25–35 |
+| Required Level | 0 |
+| Required STR | 250 |
+| Skill | Archery |
+| Hands | Two-handed |
+| Range (tiles) | 2–10 |
+| Speed rating | 35 |
+| Weight | 0.5 |
+| Durability | Unlimited |
+
+Adds **25 damage** against a target wearing a Angel suit or an actual Angel Warrior NPC. The bonus is applied once per hit.
+
+While equipped: **+25 Archery**.
+
+While equipped: **+25 DEX**.
+
+Equipment bonuses are removed on unequip and restored when an equipped item is loaded.
+
+## Devil Sword
+
+![Devil Sword]({{ '/assets/img/weapons-20261201/i_devil_longsword.png' | relative_url }})
+
+| Property | Value |
+|---|---|
+| Base damage | 20–30 |
+| Required Level | 0 |
+| Required STR | 250 |
+| Skill | Swordsmanship |
+| Hands | One-handed |
+| Range (tiles) | 0–1 |
+| Speed rating | 32 |
+| Weight | 0.8 |
+| Durability | Unlimited |
+
+Adds **50 damage** against a target wearing a Angel suit or an actual Angel Warrior NPC. The bonus is applied once per hit.
+
+While equipped: **+50 Swordsmanship**.
+
+Equipment bonuses are removed on unequip and restored when an equipped item is loaded.
+
+## Devil Mace
+
+![Devil Mace]({{ '/assets/img/weapons-20261201/i_devil_mace.png' | relative_url }})
+
+| Property | Value |
+|---|---|
+| Base damage | 25–35 |
+| Required Level | 0 |
+| Required STR | 300 |
+| Skill | Macefighting |
+| Hands | One-handed |
+| Range (tiles) | 0–1 |
+| Speed rating | 36 |
+| Weight | 6.0 |
+| Durability | Unlimited |
+
+Adds **50 damage** against a target wearing a Angel suit or an actual Angel Warrior NPC. The bonus is applied once per hit.
+
+While equipped: **+50 Mace Fighting**.
+
+While equipped: **+25 DEX**.
+
+Equipment bonuses are removed on unequip and restored when an equipped item is loaded.
+
+## Devil Bardiche
+
+![Devil Bardiche]({{ '/assets/img/weapons-20261201/i_devil_bardiche.png' | relative_url }})
+
+| Property | Value |
+|---|---|
+| Base damage | 30–30 |
+| Required Level | 18 |
+| Required STR | 400 |
+| Skill | Macefighting |
+| Hands | Two-handed |
+| Range (tiles) | 0–2 |
+| Speed rating | 28 |
+| Weight | 0.5 |
+| Durability | Unlimited |
+
+Adds **15–25 damage** against the opposing suit family only.
+
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Range requires visibility and line of sight. Names do not imply a configured drop or crafting recipe. Images are rendered from the current game item art and hue on black.

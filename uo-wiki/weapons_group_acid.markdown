@@ -4,17 +4,47 @@ title: Acid Weapons
 permalink: /acid-weapons/
 parent: Weapons
 ---
+
 # Acid Weapons
 
-Successful hits apply the configured poison effect when the target is not already affected by stronger poison. The normal poison-immunity and application rules still apply.
+Values below describe the current Rila level ruleset. Base damage precedes combat skill calculations, target defenses and special effects. STR is the equipment requirement. Speed is a weapon rating, not attacks per second; DEX changes the actual interval.
 
-![Acid Weapons artwork]({{ "/assets/img/weapons_acid.png" | relative_url }})
+One version per weapon; no Lv1/Lv2 upgrades. All listed special weapons have unlimited durability. Ranged entries consume no arrows or bolts.
 
-| Weapon | Base damage | Required level | Required STR |
-|---|---:|---:|---:|
-| Acid Kryss | 10 | 27 | 250 |
-| Bow of Acid | 10 | 27 | 250 |
+## Acid Kryss
 
-Base damage is the configured weapon value before combat calculations. The server checks the required player level when equipping and attacking.
+![Acid Kryss]({{ '/assets/img/weapons-20261201/i_acid_kryss.png' | relative_url }})
 
-These special weapons have unlimited durability. Ranged weapons in these families do not consume arrows or bolts in the level ruleset. Acquisition routes are not listed here.
+| Property | Value |
+|---|---|
+| Base damage | 50–50 |
+| Required Level | 0 |
+| Required STR | 150 |
+| Skill | Fencing |
+| Hands | One-handed |
+| Range (tiles) | 0–1 |
+| Speed rating | 44 |
+| Weight | 1 |
+| Durability | Unlimited |
+
+Applies poison power **400** on a successful hit if the target has no poison or poison no stronger than Regular. Normal immunity and poison application rules apply.
+
+## Bow of Acid
+
+![Bow of Acid]({{ '/assets/img/weapons-20261201/i_bow_acid.png' | relative_url }})
+
+| Property | Value |
+|---|---|
+| Base damage | 35–35 |
+| Required Level | 0 |
+| Required STR | 250 |
+| Skill | Archery |
+| Hands | Two-handed |
+| Range (tiles) | 2–10 |
+| Speed rating | 32 |
+| Weight | 2 |
+| Durability | Unlimited |
+
+Applies poison power **400** on a successful hit if the target has no poison or poison no stronger than Regular. Normal immunity and poison application rules apply.
+
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Range requires visibility and line of sight. Names do not imply a configured drop or crafting recipe. Images are rendered from the current game item art and hue on black.

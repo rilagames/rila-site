@@ -4,17 +4,47 @@ title: Life Drain Weapons
 permalink: /lifedrain-weapons/
 parent: Weapons
 ---
+
 # Life Drain Weapons
 
-A successful hit restores 5–10 health to the wielder, up to their maximum health.
+Values below describe the current Rila level ruleset. Base damage precedes combat skill calculations, target defenses and special effects. STR is the equipment requirement. Speed is a weapon rating, not attacks per second; DEX changes the actual interval.
 
-![Life Drain Weapons artwork]({{ "/assets/img/weapons_lifedrain.png" | relative_url }})
+One version per weapon; no Lv1/Lv2 upgrades. All listed special weapons have unlimited durability. Ranged entries consume no arrows or bolts.
 
-| Weapon | Base damage | Required level | Required STR |
-|---|---:|---:|---:|
-| Lifeleech Sword | 35 | 12 | 175 |
-| Scythe of Life Drain | 30 | 39 | 400 |
+## Lifeleech Sword
 
-Base damage is the configured weapon value before combat calculations. The server checks the required player level when equipping and attacking.
+![Lifeleech Sword]({{ '/assets/img/weapons-20261201/i_sword_life_drain.png' | relative_url }})
 
-These special weapons have unlimited durability. Ranged weapons in these families do not consume arrows or bolts in the level ruleset. Acquisition routes are not listed here.
+| Property | Value |
+|---|---|
+| Base damage | 35–35 |
+| Required Level | 0 |
+| Required STR | 175 |
+| Skill | Swordsmanship |
+| Hands | One-handed |
+| Range (tiles) | 0–1 |
+| Speed rating | 32 |
+| Weight | 1 |
+| Durability | Unlimited |
+
+Successful hits restore **3 health** to the wielder, up to maximum health. This is fixed healing, not a percentage of damage.
+
+## Scythe of Life Drain
+
+![Scythe of Life Drain]({{ '/assets/img/weapons-20261201/i_life_drain_scythe.png' | relative_url }})
+
+| Property | Value |
+|---|---|
+| Base damage | 50–70 |
+| Required Level | 50 |
+| Required STR | 300 |
+| Skill | Macefighting |
+| Hands | Two-handed |
+| Range (tiles) | 0–2 |
+| Speed rating | 38 |
+| Weight | 0.5 |
+| Durability | Unlimited |
+
+Successful hits restore **15 health** to the wielder, up to maximum health. This is fixed healing, not a percentage of damage.
+
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Range requires visibility and line of sight. Names do not imply a configured drop or crafting recipe. Images are rendered from the current game item art and hue on black.
