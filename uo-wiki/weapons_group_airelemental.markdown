@@ -94,7 +94,7 @@ Successful hits play the Air sound and particle effect.
 | Property | Value |
 |---|---|
 | Base damage | 20–30 |
-| Required Level | 75 |
+| Required Level | 40 |
 | Required STR | 400 |
 | Skill | Macefighting |
 | Hands | Two-handed |
@@ -106,8 +106,6 @@ Successful hits play the Air sound and particle effect.
 Successful hits add **60 Air damage**. This fixed bonus has no matching-suit immunity check.
 
 Successful hits play the Air sound and particle effect.
-
-**Requires Level 75; the current player level cap is 60, so players cannot equip this weapon.**
 
 ## Air Elemental Crossbow
 

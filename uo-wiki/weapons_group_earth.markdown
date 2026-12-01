@@ -72,7 +72,7 @@ Successful hits add **30 damage to players / 50 to NPCs**. A matching Earth suit
 | Property | Value |
 |---|---|
 | Base damage | 30–30 |
-| Required Level | 75 |
+| Required Level | 40 |
 | Required STR | 400 |
 | Skill | Macefighting |
 | Hands | Two-handed |
@@ -82,8 +82,6 @@ Successful hits add **30 damage to players / 50 to NPCs**. A matching Earth suit
 | Durability | Unlimited |
 
 Successful hits add **60 Earth damage**. This fixed bonus has no matching-suit immunity check.
-
-**Requires Level 75; the current player level cap is 60, so players cannot equip this weapon.**
 
 ## Earth Elemental Crossbow
 

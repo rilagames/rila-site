@@ -96,7 +96,7 @@ Başarılı vuruşta Air ses ve parçacık efekti oynar.
 | Özellik | Değer |
 |---|---|
 | Temel hasar | 20–30 |
-| Gerekli Level | 75 |
+| Gerekli Level | 40 |
 | Gerekli STR | 400 |
 | Skill | Macefighting |
 | El kullanımı | Çift el |
@@ -108,8 +108,6 @@ Başarılı vuruşta Air ses ve parçacık efekti oynar.
 Başarılı vuruşta **+60 Air hasarı** verir. Bu sabit ek hasarda aynı element suit bağışıklığı kontrolü yoktur.
 
 Başarılı vuruşta Air ses ve parçacık efekti oynar.
-
-**Level 75 gerekir; mevcut oyuncu seviye sınırı 60 olduğundan oyuncular bu silahı kuşanamaz.**
 
 ## Air Elemental Crossbow
 

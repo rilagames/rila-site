@@ -20,7 +20,7 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 | Özellik | Değer |
 |---|---|
 | Temel hasar | 20–30 |
-| Gerekli Level | 75 |
+| Gerekli Level | 40 |
 | Gerekli STR | 400 |
 | Skill | Macefighting |
 | El kullanımı | Çift el |
@@ -30,8 +30,6 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 | Dayanıklılık | Sınırsız |
 
 Başarılı vuruşta **+60 Water hasarı** verir. Bu sabit ek hasarda aynı element suit bağışıklığı kontrolü yoktur.
-
-**Level 75 gerekir; mevcut oyuncu seviye sınırı 60 olduğundan oyuncular bu silahı kuşanamaz.**
 
 ## Water Elemental Sword
 

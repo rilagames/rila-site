@@ -18,7 +18,7 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 | Property | Value |
 |---|---|
 | Base damage | 20–30 |
-| Required Level | 75 |
+| Required Level | 40 |
 | Required STR | 400 |
 | Skill | Macefighting |
 | Hands | Two-handed |
@@ -28,8 +28,6 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 | Durability | Unlimited |
 
 Successful hits add **60 Water damage**. This fixed bonus has no matching-suit immunity check.
-
-**Requires Level 75; the current player level cap is 60, so players cannot equip this weapon.**
 
 ## Water Elemental Sword
 

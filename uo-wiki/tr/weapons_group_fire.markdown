@@ -74,7 +74,7 @@ Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Fire suit bu ek 
 | Özellik | Değer |
 |---|---|
 | Temel hasar | 30–30 |
-| Gerekli Level | 75 |
+| Gerekli Level | 40 |
 | Gerekli STR | 400 |
 | Skill | Macefighting |
 | El kullanımı | Çift el |
@@ -84,8 +84,6 @@ Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Fire suit bu ek 
 | Dayanıklılık | Sınırsız |
 
 Başarılı vuruşta **+60 Fire hasarı** verir. Bu sabit ek hasarda aynı element suit bağışıklığı kontrolü yoktur.
-
-**Level 75 gerekir; mevcut oyuncu seviye sınırı 60 olduğundan oyuncular bu silahı kuşanamaz.**
 
 ## Fire Elemental Crossbow
 
