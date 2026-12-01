@@ -24,7 +24,6 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 | Gerekli STR | 175 |
 | Skill | Swordsmanship |
 | El kullanımı | Tek el |
-| Menzil (kare) | 0–1 |
 | Hız değeri | 32 |
 | Ağırlık | 1 |
 | Dayanıklılık | Sınırsız |
@@ -42,11 +41,10 @@ Başarılı vuruşta kullanıcıya **3 can** kazandırır; maksimum can aşılma
 | Gerekli STR | 300 |
 | Skill | Macefighting |
 | El kullanımı | Çift el |
-| Menzil (kare) | 0–2 |
 | Hız değeri | 38 |
 | Ağırlık | 0.5 |
 | Dayanıklılık | Sınırsız |
 
 Başarılı vuruşta kullanıcıya **15 can** kazandırır; maksimum can aşılmaz. Hasarın yüzdesi değil, sabit iyileşmedir.
 
-Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. Menzil yanında hedefin görünür olması ve görüş hattı gerekir. İsimler bir drop veya üretim tarifi bulunduğu anlamına gelmez. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.
+Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. İsimler bir drop veya üretim tarifi bulunduğu anlamına gelmez. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.

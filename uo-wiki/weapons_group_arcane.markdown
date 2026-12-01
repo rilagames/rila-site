@@ -22,11 +22,10 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 | Required STR | 100 |
 | Skill | Archery |
 | Hands | Two-handed |
-| Range (tiles) | 2–10 |
 | Speed rating | 36 |
 | Weight | 0.1 |
 | Durability | Unlimited |
 
 Equipping grants standard Night Sight when allowed; an active effect is not stacked. It follows the normal timer and is not removed just by unequipping.
 
-Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Range requires visibility and line of sight. Names do not imply a configured drop or crafting recipe. Images are rendered from the current game item art and hue on black.
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Names do not imply a configured drop or crafting recipe. Images are rendered from the current game item art and hue on black.

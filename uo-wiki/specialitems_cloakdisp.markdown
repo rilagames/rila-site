@@ -20,7 +20,7 @@ parent: Special Items
 
 ## Effect
 
-Has a **1 in 7 chance** to cancel an incoming physical weapon or unarmed hit. Physical Mavi Hilal area hits are checked too. It **does not block spell or poison damage** and does not create a duplicate NPC.
+Has a **1 in 7 chance** to cancel an incoming physical weapon or unarmed hit. It **does not block spell or poison damage** and does not create a duplicate NPC.
 
 ## Wearing and availability
 

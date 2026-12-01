@@ -22,7 +22,6 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 | Required STR | 150 |
 | Skill | Swordsmanship |
 | Hands | One-handed |
-| Range (tiles) | 0–1 |
 | Speed rating | 32 |
 | Weight | 8.0 |
 | Durability | Unlimited |
@@ -42,7 +41,6 @@ Successful hits play the Air sound and particle effect.
 | Required STR | 400 |
 | Skill | Macefighting |
 | Hands | One-handed |
-| Range (tiles) | 0–1 |
 | Speed rating | 32 |
 | Weight | 6.0 |
 | Durability | Unlimited |
@@ -62,7 +60,6 @@ Successful hits play the Air sound and particle effect.
 | Required STR | 1 |
 | Skill | Fencing |
 | Hands | One-handed |
-| Range (tiles) | 0–1 |
 | Speed rating | 44 |
 | Weight | 4.0 |
 | Durability | Unlimited |
@@ -80,7 +77,6 @@ Successful hits play the Air sound and particle effect.
 | Required STR | 100 |
 | Skill | Archery |
 | Hands | Two-handed |
-| Range (tiles) | 2–10 |
 | Speed rating | 36 |
 | Weight | 0.1 |
 | Durability | Unlimited |
@@ -98,7 +94,6 @@ Successful hits play the Air sound and particle effect.
 | Required STR | 400 |
 | Skill | Macefighting |
 | Hands | Two-handed |
-| Range (tiles) | 0–2 |
 | Speed rating | 38 |
 | Weight | 8.0 |
 | Durability | Unlimited |
@@ -118,7 +113,6 @@ Successful hits play the Air sound and particle effect.
 | Required STR | 75 |
 | Skill | Archery |
 | Hands | Two-handed |
-| Range (tiles) | 2–8 |
 | Speed rating | 26 |
 | Weight | 5.0 |
 | Durability | Unlimited |
@@ -127,4 +121,4 @@ Successful hits add **60 Air damage**. This fixed bonus has no matching-suit imm
 
 Successful hits play the Air sound and particle effect.
 
-Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Range requires visibility and line of sight. Names do not imply a configured drop or crafting recipe. Images are rendered from the current game item art and hue on black.
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Names do not imply a configured drop or crafting recipe. Images are rendered from the current game item art and hue on black.

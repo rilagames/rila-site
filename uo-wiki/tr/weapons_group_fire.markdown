@@ -24,7 +24,6 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 | Gerekli STR | 150 |
 | Skill | Swordsmanship |
 | El kullanımı | Tek el |
-| Menzil (kare) | 0–1 |
 | Hız değeri | 32 |
 | Ağırlık | 0.5 |
 | Dayanıklılık | Sınırsız |
@@ -42,7 +41,6 @@ Başarılı vuruşta **+15 Fire hasarı** verir. Bu sabit ek hasarda aynı eleme
 | Gerekli STR | 250 |
 | Skill | Archery |
 | El kullanımı | Çift el |
-| Menzil (kare) | 2–10 |
 | Hız değeri | 36 |
 | Ağırlık | 0.1 |
 | Dayanıklılık | Sınırsız |
@@ -60,7 +58,6 @@ Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Fire suit bu ek 
 | Gerekli STR | 400 |
 | Skill | Macefighting |
 | El kullanımı | Tek el |
-| Menzil (kare) | 0–1 |
 | Hız değeri | 32 |
 | Ağırlık | 1 |
 | Dayanıklılık | Sınırsız |
@@ -78,7 +75,6 @@ Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Fire suit bu ek 
 | Gerekli STR | 400 |
 | Skill | Macefighting |
 | El kullanımı | Çift el |
-| Menzil (kare) | 0–2 |
 | Hız değeri | 26 |
 | Ağırlık | 0.5 |
 | Dayanıklılık | Sınırsız |
@@ -96,11 +92,10 @@ Başarılı vuruşta **+60 Fire hasarı** verir. Bu sabit ek hasarda aynı eleme
 | Gerekli STR | 75 |
 | Skill | Archery |
 | El kullanımı | Çift el |
-| Menzil (kare) | 2–8 |
 | Hız değeri | 26 |
 | Ağırlık | 1.5 |
 | Dayanıklılık | Sınırsız |
 
 Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Fire suit bu ek hasarı engeller.
 
-Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. Menzil yanında hedefin görünür olması ve görüş hattı gerekir. İsimler bir drop veya üretim tarifi bulunduğu anlamına gelmez. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.
+Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. İsimler bir drop veya üretim tarifi bulunduğu anlamına gelmez. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.

@@ -24,7 +24,6 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 | Gerekli STR | 75 |
 | Skill | Archery |
 | El kullanımı | Çift el |
-| Menzil (kare) | 2–8 |
 | Hız değeri | 26 |
 | Ağırlık | 1 |
 | Dayanıklılık | Sınırsız |
@@ -42,7 +41,6 @@ Aileye bağlı ilave vuruş hasarı yoktur.
 | Gerekli STR | 30 |
 | Skill | Archery |
 | El kullanımı | Çift el |
-| Menzil (kare) | 2–10 |
 | Hız değeri | 30 |
 | Ağırlık | 1 |
 | Dayanıklılık | Sınırsız |
@@ -60,7 +58,6 @@ Aileye bağlı ilave vuruş hasarı yoktur.
 | Gerekli STR | 400 |
 | Skill | Archery |
 | El kullanımı | Çift el |
-| Menzil (kare) | 2–8 |
 | Hız değeri | 26 |
 | Ağırlık | 5.0 |
 | Dayanıklılık | Sınırsız |
@@ -69,4 +66,4 @@ Kuşanıldığı sürece **+25 DEX**.
 
 Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt yüklemesinde geri uygulanır.
 
-Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. Menzil yanında hedefin görünür olması ve görüş hattı gerekir. İsimler bir drop veya üretim tarifi bulunduğu anlamına gelmez. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.
+Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. İsimler bir drop veya üretim tarifi bulunduğu anlamına gelmez. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.

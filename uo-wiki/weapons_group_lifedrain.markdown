@@ -22,7 +22,6 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 | Required STR | 175 |
 | Skill | Swordsmanship |
 | Hands | One-handed |
-| Range (tiles) | 0–1 |
 | Speed rating | 32 |
 | Weight | 1 |
 | Durability | Unlimited |
@@ -40,11 +39,10 @@ Successful hits restore **3 health** to the wielder, up to maximum health. This 
 | Required STR | 300 |
 | Skill | Macefighting |
 | Hands | Two-handed |
-| Range (tiles) | 0–2 |
 | Speed rating | 38 |
 | Weight | 0.5 |
 | Durability | Unlimited |
 
 Successful hits restore **15 health** to the wielder, up to maximum health. This is fixed healing, not a percentage of damage.
 
-Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Range requires visibility and line of sight. Names do not imply a configured drop or crafting recipe. Images are rendered from the current game item art and hue on black.
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Names do not imply a configured drop or crafting recipe. Images are rendered from the current game item art and hue on black.

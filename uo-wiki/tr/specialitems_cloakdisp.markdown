@@ -23,7 +23,7 @@ original_url: /cloak-disp/
 
 ## Özel Etki
 
-Gelen fiziksel weapon veya unarmed vuruşunu **7’de 1 olasılıkla** engeller. Mavi Hilal’in fiziksel alan vuruşları da kontrol edilir. **Spell ve poison hasarını engellemez**; kopya NPC oluşturmaz.
+Gelen fiziksel weapon veya unarmed vuruşunu **7’de 1 olasılıkla** engeller. **Spell ve poison hasarını engellemez**; kopya NPC oluşturmaz.
 
 ## Kullanım ve Elde Etme
 

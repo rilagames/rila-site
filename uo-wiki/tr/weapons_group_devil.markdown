@@ -24,7 +24,6 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 | Gerekli STR | 300 |
 | Skill | Archery |
 | El kullanımı | Çift el |
-| Menzil (kare) | 2–8 |
 | Hız değeri | 35 |
 | Ağırlık | 5.0 |
 | Dayanıklılık | Sınırsız |
@@ -48,7 +47,6 @@ Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt y
 | Gerekli STR | 250 |
 | Skill | Archery |
 | El kullanımı | Çift el |
-| Menzil (kare) | 2–10 |
 | Hız değeri | 35 |
 | Ağırlık | 0.5 |
 | Dayanıklılık | Sınırsız |
@@ -72,7 +70,6 @@ Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt y
 | Gerekli STR | 250 |
 | Skill | Swordsmanship |
 | El kullanımı | Tek el |
-| Menzil (kare) | 0–1 |
 | Hız değeri | 32 |
 | Ağırlık | 0.8 |
 | Dayanıklılık | Sınırsız |
@@ -94,7 +91,6 @@ Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt y
 | Gerekli STR | 300 |
 | Skill | Macefighting |
 | El kullanımı | Tek el |
-| Menzil (kare) | 0–1 |
 | Hız değeri | 36 |
 | Ağırlık | 6.0 |
 | Dayanıklılık | Sınırsız |
@@ -118,11 +114,10 @@ Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt y
 | Gerekli STR | 400 |
 | Skill | Macefighting |
 | El kullanımı | Çift el |
-| Menzil (kare) | 0–2 |
 | Hız değeri | 28 |
 | Ağırlık | 0.5 |
 | Dayanıklılık | Sınırsız |
 
 Yalnız karşıt suit ailesine **15–25 ek hasar** verir.
 
-Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. Menzil yanında hedefin görünür olması ve görüş hattı gerekir. İsimler bir drop veya üretim tarifi bulunduğu anlamına gelmez. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.
+Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. İsimler bir drop veya üretim tarifi bulunduğu anlamına gelmez. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.

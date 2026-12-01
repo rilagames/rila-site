@@ -22,7 +22,6 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 | Required STR | 400 |
 | Skill | Archery |
 | Hands | Two-handed |
-| Range (tiles) | 2–8 |
 | Speed rating | 26 |
 | Weight | 5.0 |
 | Durability | Unlimited |
@@ -35,4 +34,4 @@ While equipped: **+25 DEX**.
 
 Equipment bonuses are removed on unequip and restored when an equipped item is loaded.
 
-Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Range requires visibility and line of sight. Names do not imply a configured drop or crafting recipe. Images are rendered from the current game item art and hue on black.
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Names do not imply a configured drop or crafting recipe. Images are rendered from the current game item art and hue on black.
