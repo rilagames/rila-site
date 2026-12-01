@@ -1,5 +1,6 @@
 """Check the published shape, internal links and language of both Jekyll sites."""
 import json
+import os
 import re
 import sys
 from html.parser import HTMLParser
@@ -7,8 +8,9 @@ from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
 
 root = Path(sys.argv[1] if len(sys.argv) > 1 else '_pages').resolve()
-origin = 'https://rilagames.github.io'
-base = '/rila-site/'
+origin = os.environ.get('PAGES_ORIGIN', 'https://rilagames.github.io').rstrip('/')
+base = os.environ.get('PAGES_BASE_PATH', '/rila-site').rstrip('/') + '/'
+host = urlsplit(origin).netloc
 errors = []
 class Document(HTMLParser):
     def __init__(self, path):
@@ -40,7 +42,7 @@ for path, doc in docs.items():
     if address.endswith('index.html'): address = address[:-10]
     for link in doc.links:
         url = urlsplit(urljoin(address, link))
-        if url.scheme not in ('http','https') or url.netloc != 'rilagames.github.io': continue
+        if url.scheme not in ('http','https') or url.netloc != host: continue
         if not url.path.startswith(base):
             errors.append(f'{path}: link escapes site base: {link}')
             continue
