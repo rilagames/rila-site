@@ -11,7 +11,7 @@ original_url: /fire-weapons/
 
 Aşağıdaki değerler güncel Rila Level kurallarını gösterir. Temel hasar; savaş skill hesaplamaları, hedef savunması ve özel etkilerden önceki değerdir. STR, kuşanma gereksinimidir. Hız bir silah değeridir, saniyedeki saldırı sayısı değildir; gerçek aralığı DEX değiştirir.
 
-Her silah tek sürümdür; Lv1/Lv2 yükseltmesi yoktur. Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow veya bolt tüketmez.
+Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow veya bolt tüketmez.
 
 ## Fire Elemental Sword
 

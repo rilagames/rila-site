@@ -9,7 +9,7 @@ parent: Weapons
 
 Values below describe the current Rila level ruleset. Base damage precedes combat skill calculations, target defenses and special effects. STR is the equipment requirement. Speed is a weapon rating, not attacks per second; DEX changes the actual interval.
 
-One version per weapon; no Lv1/Lv2 upgrades. All listed special weapons have unlimited durability. Ranged entries consume no arrows or bolts.
+All listed special weapons have unlimited durability. Ranged entries consume no arrows or bolts.
 
 ## Fire Elemental Sword
 

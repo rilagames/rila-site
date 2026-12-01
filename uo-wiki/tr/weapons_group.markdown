@@ -27,7 +27,7 @@ Aşağıdaki değerler güncel Rila Level kurallarını gösterir. Temel hasar; 
 - [Life Drain Weapons]({{ "/tr/lifedrain-weapons/" | relative_url }}): 2
 - [Super Bows]({{ "/tr/super-bows/" | relative_url }}): 3
 
-Level, karakterin gerekli seviyesidir; eşya yükseltme kademesi değildir. Lv1/Lv2 sürümleri yoktur. Level 0 ek şart bulunmadığını belirtir. Dört silah Level 75 ister ve mevcut Level 60 sınırında kuşanılamaz.
+Level 0 ek şart bulunmadığını belirtir. Dört silah Level 75 ister ve mevcut Level 60 sınırında kuşanılamaz.
 
 WeaponWear kendi backpack içindeki uygun silahı kuşanır; STR, Level, sahiplik ve ekipman kontrolleri geçerlidir. Başarılı silah değişimi 2 saniye WeaponWear beklemesi başlatır. Zaten takılı silahı tekrar seçmek silahı çıkarmaz.
 
@@ -36,5 +36,3 @@ WeaponWear kendi backpack içindeki uygun silahı kuşanır; STR, Level, sahipli
 Mavi Hilal, mavi hilal biçimindeki savaş yeteneğidir. Skill ağacından seçip HUD’daki ana yuvalardan birine ata. Bir melee weapon kuşanarak geçerli bir hedef seç; 10 saniye içinde bu hedefe yapılan ilk başarılı melee vuruşu alan saldırısını tetikler.
 
 Saldırı, önündeki **7 tile mesafede 120 derecelik alanı** kapsar. Ana hedef ikinci kez vurulmaz. Görüş hattı, yükseklik, dost party/guild ve pet kontrolleri ikincil hedefleri sınırlar. Fiziksel hasar verir ve normal savunma hesaplamalarına tabidir.
-
-
