@@ -10,7 +10,7 @@ original_url: /Weapons/
 
 # Silahlar
 
-Güncel özel katalog **11 ailede 43 silah** içerir. WeaponWear bu 43 silahı seçer; normal ve magical silahlar bu listede bulunmaz.
+Güncel özel katalog **10 ailede 39 silah** içerir. WeaponWear bu 39 silahı seçer; normal ve magical silahlar bu listede bulunmaz.
 
 Aşağıdaki değerler güncel Rila Level kurallarını gösterir. Temel hasar; savaş skill hesaplamaları, hedef savunması ve özel etkilerden önceki değerdir. STR, kuşanma gereksinimidir. Hız bir silah değeridir, saniyedeki saldırı sayısı değildir; gerçek aralığı DEX değiştirir.
 
@@ -19,7 +19,6 @@ Aşağıdaki değerler güncel Rila Level kurallarını gösterir. Temel hasar; 
 - [Lightning Weapons]({{ "/tr/lightning-weapons/" | relative_url }}): 5
 - [Acid Weapons]({{ "/tr/acid-weapons/" | relative_url }}): 2
 - [Air Elemental Weapons]({{ "/tr/air-elemental/" | relative_url }}): 6
-- [Water Elemental Weapons]({{ "/tr/water-weapons/" | relative_url }}): 4
 - [Angel Weapons]({{ "/tr/angel-weapons/" | relative_url }}): 5
 - [Devil Weapons]({{ "/tr/devil-weapons/" | relative_url }}): 5
 - [Arcane Weapons]({{ "/tr/arcane-weapons/" | relative_url }}): 1
@@ -71,9 +70,5 @@ Ayrıntılı özellik ve etkiler için silah adına tıklayabilirsin. Level 0 ek
 | [Scythe of Life Drain]({{ "/tr/lifedrain-weapons/" | relative_url }}#scythe-of-life-drain) | 50 | 300 | 50–70 | 38 |
 | [Super Bow]({{ "/tr/super-bows/" | relative_url }}#super-bow) | 27 | 75 | 30–30 | 26 |
 | [Super xBow]({{ "/tr/super-bows/" | relative_url }}#super-xbow) | 0 | 400 | 70–80 | 26 |
-| [Water Elemental Crossbow]({{ "/tr/water-weapons/" | relative_url }}#water-elemental-crossbow) | 45 | 75 | 50–50 | 26 |
-| [Water Elemental Mace]({{ "/tr/water-weapons/" | relative_url }}#water-elemental-mace) | 60 | 400 | 45–45 | 32 |
-| [Water Elemental Scythe]({{ "/tr/water-weapons/" | relative_url }}#water-elemental-scythe) | 40 | 400 | 20–30 | 38 |
-| [Water Elemental Sword]({{ "/tr/water-weapons/" | relative_url }}#water-elemental-sword) | 30 | 150 | 20–30 | 32 |
 
 WeaponWear kendi backpack içindeki uygun silahı kuşanır; STR, Level, sahiplik ve ekipman kontrolleri geçerlidir. Başarılı silah değişimi 2 saniye WeaponWear beklemesi başlatır. Zaten takılı silahı tekrar seçmek silahı çıkarmaz.

@@ -8,7 +8,7 @@ nav_order: 21
 
 # Weapons
 
-The current special catalog has **43 weapons in 11 families**. WeaponWear selects these 43 weapons; it does not include normal or magical weapons.
+The current special catalog has **39 weapons in 10 families**. WeaponWear selects these 39 weapons; it does not include normal or magical weapons.
 
 Values below describe the current Rila level ruleset. Base damage precedes combat skill calculations, target defenses and special effects. STR is the equipment requirement. Speed is a weapon rating, not attacks per second; DEX changes the actual interval.
 
@@ -17,7 +17,6 @@ Values below describe the current Rila level ruleset. Base damage precedes comba
 - [Lightning Weapons]({{ "/lightning-weapons/" | relative_url }}): 5
 - [Acid Weapons]({{ "/acid-weapons/" | relative_url }}): 2
 - [Air Elemental Weapons]({{ "/air-elemental/" | relative_url }}): 6
-- [Water Elemental Weapons]({{ "/water-weapons/" | relative_url }}): 4
 - [Angel Weapons]({{ "/angel-weapons/" | relative_url }}): 5
 - [Devil Weapons]({{ "/devil-weapons/" | relative_url }}): 5
 - [Arcane Weapons]({{ "/arcane-weapons/" | relative_url }}): 1
@@ -69,9 +68,5 @@ Select a weapon name for its full stats and effects. Level 0 means no extra leve
 | [Scythe of Life Drain]({{ "/lifedrain-weapons/" | relative_url }}#scythe-of-life-drain) | 50 | 300 | 50–70 | 38 |
 | [Super Bow]({{ "/super-bows/" | relative_url }}#super-bow) | 27 | 75 | 30–30 | 26 |
 | [Super xBow]({{ "/super-bows/" | relative_url }}#super-xbow) | 0 | 400 | 70–80 | 26 |
-| [Water Elemental Crossbow]({{ "/water-weapons/" | relative_url }}#water-elemental-crossbow) | 45 | 75 | 50–50 | 26 |
-| [Water Elemental Mace]({{ "/water-weapons/" | relative_url }}#water-elemental-mace) | 60 | 400 | 45–45 | 32 |
-| [Water Elemental Scythe]({{ "/water-weapons/" | relative_url }}#water-elemental-scythe) | 40 | 400 | 20–30 | 38 |
-| [Water Elemental Sword]({{ "/water-weapons/" | relative_url }}#water-elemental-sword) | 30 | 150 | 20–30 | 32 |
 
 WeaponWear equips a matching weapon from your own backpack and follows the normal STR, Level, ownership and equipment checks. A successful weapon change starts a 2-second WeaponWear cooldown. Repeating the already equipped weapon does not unequip it.
