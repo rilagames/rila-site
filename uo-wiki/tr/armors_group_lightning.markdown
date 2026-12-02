@@ -18,7 +18,7 @@ original_url: /lightning-armor/
 | Armor | 45 |
 | Gerekli STR | 100 |
 | Dayanıklılık | Sınırsız |
-| Minimum Level | Ek minimum sınırı yok |
+| Minimum Level | 10 |
 | Geçici maksimum Level | Maksimum Level sınırı yok |
 | Armor Suit değiştirme beklemesi | 4 saniye |
 | Eşya türü | Tek parça Armor Suit |

@@ -13,7 +13,7 @@ original_url: /earth-warrior/
 
 *25 Ekim 2026 tarihinde oyun içinde alınmıştır.*
 
-Earth Warrior, Rila’nın yedi Warrior türünden biridir. Yakında sword ve shield kullanır; mesafe açıldığında bow’a geçer.
+Earth Warrior, Rila’nın sekiz Warrior türünden biridir. Yakında sword ve shield kullanır; mesafe açıldığında bow’a geçer.
 
 ## Güncel Değerler
 
@@ -43,5 +43,3 @@ Earth Warrior, Rila’nın yedi Warrior türünden biridir. Yakında sword ve sh
 Warrior’ın ekipmanlarını oyuncular giyemez. Bu Warrior için Armor Suit veya özel eşya drop’u tanımlı değildir.
 
 [Tüm Warrior türlerini gör]({{ '/tr/Monsters/' | relative_url }}).
-
-*Değerler 24 Ekim 2026 tarihinde Rila sunucu kataloğuyla karşılaştırılarak doğrulanmıştır.*

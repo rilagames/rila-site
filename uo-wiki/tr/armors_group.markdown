@@ -21,9 +21,9 @@ Aşağıdaki görseller ve değerler **24 Ekim 2026** tarihinde canlı Rila iste
 | [Beginner Armor Suit]({{ '/tr/beginner-armor/' | relative_url }}) | 30 | Başlangıç koruması |
 | [Twix STR Armor Suit]({{ '/tr/twix-str-armor/' | relative_url }}) | 50 | +100 STR |
 | [Twix DEX Armor Suit]({{ '/tr/twix-dex-armor/' | relative_url }}) | 50 | +50 DEX |
-| [Fire Armor Suit]({{ '/tr/fire-armor/' | relative_url }}) | 350 | Listelenen ateş spelllerine karşı koruma |
-| [Earth Armor Suit]({{ '/tr/earth-armor/' | relative_url }}) | 350 | Earthquake bağışıklığı |
-| [Lightning Armor Suit]({{ '/tr/lightning-armor/' | relative_url }}) | 45 | Lightning ve Chain Lightning bağışıklığı |
+| [Fire Armor Suit]({{ '/tr/fire-armor/' | relative_url }}) | 350 | Listelenen ateş spelllerine karşı koruma. Minimum Level 30 |
+| [Earth Armor Suit]({{ '/tr/earth-armor/' | relative_url }}) | 350 | Earthquake bağışıklığı. Minimum Level 30 |
+| [Lightning Armor Suit]({{ '/tr/lightning-armor/' | relative_url }}) | 45 | Lightning ve Chain Lightning bağışıklığı. Minimum Level 10 |
 | [Acid Armor Suit]({{ '/tr/acid-armor/' | relative_url }}) | 100 | Poison bağışıklığı |
 | [Angel Armor Suit]({{ '/tr/angel-armor/' | relative_url }}) | 150 | 4 saniyede 7 can |
 | [Devil Armor Suit]({{ '/tr/devil-armor/' | relative_url }}) | 150 | Armor değerini aşan 5 ek hasar |

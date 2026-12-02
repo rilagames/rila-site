@@ -17,13 +17,30 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 
 | Property | Value |
 |---|---|
-| Base damage | 35–35 |
-| Required Level | 27 |
+| Base damage | 25–25 |
+| Required Level | 20 |
 | Required STR | 250 |
 | Skill | Swordsmanship |
 | Hands | One-handed |
 | Speed rating | 32 |
 | Weight | 0.5 |
+| Durability | Unlimited |
+
+Successful hits add **30 damage to players / 50 to NPCs**. A matching Lightning suit prevents this extra damage.
+
+## Lightning Elemental Kryss
+
+![Lightning Elemental Kryss]({{ '/assets/img/weapons-20261201/i_lightning_ele_kryss.png' | relative_url }})
+
+| Property | Value |
+|---|---|
+| Base damage | 25–25 |
+| Required Level | 20 |
+| Required STR | 150 |
+| Skill | Fencing |
+| Hands | One-handed |
+| Speed rating | 44 |
+| Weight | 4.0 |
 | Durability | Unlimited |
 
 Successful hits add **30 damage to players / 50 to NPCs**. A matching Lightning suit prevents this extra damage.
@@ -34,8 +51,8 @@ Successful hits add **30 damage to players / 50 to NPCs**. A matching Lightning 
 
 | Property | Value |
 |---|---|
-| Base damage | 35–35 |
-| Required Level | 27 |
+| Base damage | 25–25 |
+| Required Level | 20 |
 | Required STR | 250 |
 | Skill | Archery |
 | Hands | Two-handed |
@@ -51,8 +68,8 @@ Successful hits add **30 damage to players / 50 to NPCs**. A matching Lightning 
 
 | Property | Value |
 |---|---|
-| Base damage | 40–40 |
-| Required Level | 45 |
+| Base damage | 35–35 |
+| Required Level | 20 |
 | Required STR | 400 |
 | Skill | Macefighting |
 | Hands | One-handed |
@@ -68,8 +85,8 @@ Successful hits add **30 damage to players / 50 to NPCs**. A matching Lightning 
 
 | Property | Value |
 |---|---|
-| Base damage | 30–30 |
-| Required Level | 45 |
+| Base damage | 20–20 |
+| Required Level | 20 |
 | Required STR | 400 |
 | Skill | Macefighting |
 | Hands | Two-handed |
@@ -85,8 +102,8 @@ Successful hits add **30 damage to players / 50 to NPCs**. A matching Lightning 
 
 | Property | Value |
 |---|---|
-| Base damage | 50–50 |
-| Required Level | 45 |
+| Base damage | 40–40 |
+| Required Level | 20 |
 | Required STR | 75 |
 | Skill | Archery |
 | Hands | Two-handed |

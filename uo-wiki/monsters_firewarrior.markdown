@@ -10,7 +10,7 @@ parent: Monsters
 
 *In-game screenshot captured on 25 October 2026.*
 
-Fire Warrior is one of Rila's seven warrior variants. It uses a sword and shield at close range and switches to a bow at greater distance.
+Fire Warrior is one of Rila's eight warrior variants. It uses a sword and shield at close range and switches to a bow at greater distance.
 
 ## Current values
 
@@ -40,5 +40,3 @@ You may attack at **level 24 or higher**; you do not need to be above that level
 The warrior's equipment cannot be worn by players. No armor-suit or special-item drop is configured for this warrior.
 
 [See all warrior variants]({{ '/Monsters/' | relative_url }}).
-
-*Values checked against the current Rila server catalog on 24 October 2026.*

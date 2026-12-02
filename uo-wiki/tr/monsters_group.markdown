@@ -10,23 +10,24 @@ original_url: /Monsters/
 
 # Warriors
 
-Rila’da şu anda **yedi tanımlı Warrior türü** vardır: Angel, Devil, Fire, Earth, Arcane, Lightning ve Acid. Bu tablo yalnızca bu Warrior grubunu kapsar; tüm monster ve bossların listesi değildir.
+Rila’da sekiz Warrior türü var. Tablo, sword ve bow temel hasarına göre sıralanır.
 
 ## Warrior Türleri
 
-| Warrior | Gerekli oyuncu Level değeri | Can | STR | Toplam Kill XP |
-| --- | ---: | ---: | ---: | ---: |
-| [Angel Warrior]({{ '/tr/angel-warrior/' | relative_url }}) | 24 | 3,500 | 1,500 | 345 |
-| [Devil Warrior]({{ '/tr/devil-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 295 |
-| [Fire Warrior]({{ '/tr/fire-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 295 |
-| [Earth Warrior]({{ '/tr/earth-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 295 |
-| [Arcane Warrior]({{ '/tr/arcane-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 295 |
-| [Lightning Warrior]({{ '/tr/lightning-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 295 |
-| [Acid Warrior]({{ '/tr/acid-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 295 |
+| Warrior | Gerekli oyuncu Level değeri | Can | STR | Sword / Bow Temel Hasarı | Toplam Kill XP |
+| --- | ---: | ---: | ---: | ---: |---:|
+| [Earth Warrior]({{ '/tr/earth-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 135 | 295 |
+| [Fire Warrior]({{ '/tr/fire-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 135 | 295 |
+| [Acid Warrior]({{ '/tr/acid-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
+| [Angel Warrior]({{ '/tr/angel-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 345 |
+| [Arcane Warrior]({{ '/tr/arcane-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
+| [Devil Warrior]({{ '/tr/devil-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
+| [Lightning Warrior]({{ '/tr/lightning-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
+| [Air Warrior]({{ '/tr/air-warrior/' | relative_url }}) | 10 | 2,000 | 700 | 115 | 140 |
 
 ## Level Gereksinimleri
 
-Yedi türün tamamına saldırmak için **Level 24 veya üzeri** gerekir. Sunucu doğrudan saldırıları, zarar veren spellleri, pet saldırılarını ve sonradan oluşan hasarı kontrol eder. Pet veya düşük Level bir party üyesiyle bu koşul aşılamaz. Oyuncu Level sınırı **60** değeridir.
+Air Warrior’a saldırmak için **Level 10**, diğer Warrior’lar için **Level 24** gerekir. Sunucu doğrudan saldırıları, zarar veren spellleri, pet saldırılarını ve sonradan oluşan hasarı kontrol eder. Pet veya düşük Level bir party üyesiyle bu koşul aşılamaz. Oyuncu Level sınırı **60** değeridir.
 
 ## Savaş ve XP
 
@@ -36,8 +37,6 @@ XP sütunu, bir kill için katkı veren uygun oyuncular ve party üyeleri arası
 
 ## Elde Etme ve Drop
 
-Bu kayıtlar tanımlı Warrior kataloğunu anlatır. Spawn konumları burada yayımlanmamıştır. Katalog eklenirken dünyadaki mevcut NPC’ler değiştirilmemiştir.
+Bu kayıtlar tanımlı Warrior kataloğunu anlatır. Spawn konumları burada yayımlanmamıştır.
 
-Mevcut Warriorlar için Armor Suit veya özel eşya drop’u tanımlı değildir. NPC ekipmanlarını oyuncular giyemez. 
-
-*Değerler 24 Ekim 2026 tarihinde Rila sunucu kataloğuyla karşılaştırılarak doğrulanmıştır.*
+Mevcut Warriorlar için Armor Suit veya özel eşya drop’u tanımlı değildir. NPC ekipmanlarını oyuncular giyemez.

@@ -15,7 +15,7 @@ parent: Armors
 | Armor | 45 |
 | Required STR | 100 |
 | Durability | Unlimited |
-| Minimum player level | No additional minimum |
+| Minimum player level | 10 |
 | Current temporary maximum level | No maximum level restriction |
 | Suit change cooldown | 4 seconds |
 | Item type | One armor suit |

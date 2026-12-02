@@ -18,9 +18,9 @@ The screenshots and values below were checked in the live Rila client on **24 Oc
 | [Beginner Armor Suit]({{ '/beginner-armor/' | relative_url }}) | 30 | Starter protection |
 | [Twix STR Armor Suit]({{ '/twix-str-armor/' | relative_url }}) | 50 | +100 STR |
 | [Twix DEX Armor Suit]({{ '/twix-dex-armor/' | relative_url }}) | 50 | +50 DEX |
-| [Fire Armor Suit]({{ '/fire-armor/' | relative_url }}) | 350 | Protection against the listed fire spells |
-| [Earth Armor Suit]({{ '/earth-armor/' | relative_url }}) | 350 | Earthquake immunity |
-| [Lightning Armor Suit]({{ '/lightning-armor/' | relative_url }}) | 45 | Lightning and Chain Lightning immunity |
+| [Fire Armor Suit]({{ '/fire-armor/' | relative_url }}) | 350 | Protection against the listed fire spells. Requires level 30 |
+| [Earth Armor Suit]({{ '/earth-armor/' | relative_url }}) | 350 | Earthquake immunity. Requires level 30 |
+| [Lightning Armor Suit]({{ '/lightning-armor/' | relative_url }}) | 45 | Lightning and Chain Lightning immunity. Requires level 10 |
 | [Acid Armor Suit]({{ '/acid-armor/' | relative_url }}) | 100 | Poison immunity |
 | [Angel Armor Suit]({{ '/angel-armor/' | relative_url }}) | 150 | 7 health every 4 seconds |
 | [Devil Armor Suit]({{ '/devil-armor/' | relative_url }}) | 150 | 5 additional armor-piercing damage |

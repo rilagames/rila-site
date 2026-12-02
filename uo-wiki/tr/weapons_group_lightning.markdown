@@ -19,13 +19,30 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 
 | Özellik | Değer |
 |---|---|
-| Temel hasar | 35–35 |
-| Gerekli Level | 27 |
+| Temel hasar | 25–25 |
+| Gerekli Level | 20 |
 | Gerekli STR | 250 |
 | Skill | Swordsmanship |
 | El kullanımı | Tek el |
 | Hız değeri | 32 |
 | Ağırlık | 0.5 |
+| Dayanıklılık | Sınırsız |
+
+Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Lightning suit bu ek hasarı engeller.
+
+## Lightning Elemental Kryss
+
+![Lightning Elemental Kryss]({{ '/assets/img/weapons-20261201/i_lightning_ele_kryss.png' | relative_url }})
+
+| Özellik | Değer |
+|---|---|
+| Temel hasar | 25–25 |
+| Gerekli Level | 20 |
+| Gerekli STR | 150 |
+| Skill | Fencing |
+| El kullanımı | Tek el |
+| Hız değeri | 44 |
+| Ağırlık | 4.0 |
 | Dayanıklılık | Sınırsız |
 
 Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Lightning suit bu ek hasarı engeller.
@@ -36,8 +53,8 @@ Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Lightning suit b
 
 | Özellik | Değer |
 |---|---|
-| Temel hasar | 35–35 |
-| Gerekli Level | 27 |
+| Temel hasar | 25–25 |
+| Gerekli Level | 20 |
 | Gerekli STR | 250 |
 | Skill | Archery |
 | El kullanımı | Çift el |
@@ -53,8 +70,8 @@ Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Lightning suit b
 
 | Özellik | Değer |
 |---|---|
-| Temel hasar | 40–40 |
-| Gerekli Level | 45 |
+| Temel hasar | 35–35 |
+| Gerekli Level | 20 |
 | Gerekli STR | 400 |
 | Skill | Macefighting |
 | El kullanımı | Tek el |
@@ -70,8 +87,8 @@ Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Lightning suit b
 
 | Özellik | Değer |
 |---|---|
-| Temel hasar | 30–30 |
-| Gerekli Level | 45 |
+| Temel hasar | 20–20 |
+| Gerekli Level | 20 |
 | Gerekli STR | 400 |
 | Skill | Macefighting |
 | El kullanımı | Çift el |
@@ -87,8 +104,8 @@ Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Lightning suit b
 
 | Özellik | Değer |
 |---|---|
-| Temel hasar | 50–50 |
-| Gerekli Level | 45 |
+| Temel hasar | 40–40 |
+| Gerekli Level | 20 |
 | Gerekli STR | 75 |
 | Skill | Archery |
 | El kullanımı | Çift el |

@@ -19,8 +19,8 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 
 | Özellik | Değer |
 |---|---|
-| Temel hasar | 20–30 |
-| Gerekli Level | 30 |
+| Temel hasar | 15–15 |
+| Gerekli Level | 10 |
 | Gerekli STR | 150 |
 | Skill | Swordsmanship |
 | El kullanımı | Tek el |
@@ -38,8 +38,8 @@ Başarılı vuruşta Air ses ve parçacık efekti oynar.
 
 | Özellik | Değer |
 |---|---|
-| Temel hasar | 20–30 |
-| Gerekli Level | 60 |
+| Temel hasar | 25–25 |
+| Gerekli Level | 10 |
 | Gerekli STR | 400 |
 | Skill | Macefighting |
 | El kullanımı | Tek el |
@@ -57,14 +57,16 @@ Başarılı vuruşta Air ses ve parçacık efekti oynar.
 
 | Özellik | Değer |
 |---|---|
-| Temel hasar | 3–3 |
-| Gerekli Level | 1 |
+| Temel hasar | 15–15 |
+| Gerekli Level | 10 |
 | Gerekli STR | 1 |
 | Skill | Fencing |
 | El kullanımı | Tek el |
 | Hız değeri | 44 |
 | Ağırlık | 4.0 |
 | Dayanıklılık | Sınırsız |
+
+Başarılı vuruşta **+15 Air hasarı** verir. Bu sabit ek hasarda aynı element suit bağışıklığı kontrolü yoktur.
 
 Başarılı vuruşta Air ses ve parçacık efekti oynar.
 
@@ -74,8 +76,8 @@ Başarılı vuruşta Air ses ve parçacık efekti oynar.
 
 | Özellik | Değer |
 |---|---|
-| Temel hasar | 3–3 |
-| Gerekli Level | 1 |
+| Temel hasar | 15–15 |
+| Gerekli Level | 10 |
 | Gerekli STR | 100 |
 | Skill | Archery |
 | El kullanımı | Çift el |
@@ -91,8 +93,8 @@ Başarılı vuruşta Air ses ve parçacık efekti oynar.
 
 | Özellik | Değer |
 |---|---|
-| Temel hasar | 20–30 |
-| Gerekli Level | 40 |
+| Temel hasar | 10–10 |
+| Gerekli Level | 10 |
 | Gerekli STR | 400 |
 | Skill | Macefighting |
 | El kullanımı | Çift el |
@@ -110,8 +112,8 @@ Başarılı vuruşta Air ses ve parçacık efekti oynar.
 
 | Özellik | Değer |
 |---|---|
-| Temel hasar | 50–50 |
-| Gerekli Level | 45 |
+| Temel hasar | 30–30 |
+| Gerekli Level | 10 |
 | Gerekli STR | 75 |
 | Skill | Archery |
 | El kullanımı | Çift el |

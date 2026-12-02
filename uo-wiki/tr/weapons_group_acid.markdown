@@ -19,30 +19,13 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 
 | Özellik | Değer |
 |---|---|
-| Temel hasar | 50–50 |
+| Temel hasar | 10–10 |
 | Gerekli Level | 0 |
 | Gerekli STR | 150 |
 | Skill | Fencing |
 | El kullanımı | Tek el |
-| Hız değeri | 44 |
+| Hız değeri | 60 |
 | Ağırlık | 1 |
-| Dayanıklılık | Sınırsız |
-
-Hedef zehirsizse veya zehri Regular seviyesinden güçlü değilse başarılı vuruşta **400 poison power** ile zehir uygular. Normal zehir bağışıklığı ve uygulama kuralları geçerlidir.
-
-## Bow of Acid
-
-![Bow of Acid]({{ '/assets/img/weapons-20261201/i_bow_acid.png' | relative_url }})
-
-| Özellik | Değer |
-|---|---|
-| Temel hasar | 35–35 |
-| Gerekli Level | 0 |
-| Gerekli STR | 250 |
-| Skill | Archery |
-| El kullanımı | Çift el |
-| Hız değeri | 32 |
-| Ağırlık | 2 |
 | Dayanıklılık | Sınırsız |
 
 Hedef zehirsizse veya zehri Regular seviyesinden güçlü değilse başarılı vuruşta **400 poison power** ile zehir uygular. Normal zehir bağışıklığı ve uygulama kuralları geçerlidir.

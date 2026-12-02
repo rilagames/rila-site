@@ -17,8 +17,8 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 
 | Property | Value |
 |---|---|
-| Base damage | 20–30 |
-| Required Level | 30 |
+| Base damage | 15–15 |
+| Required Level | 10 |
 | Required STR | 150 |
 | Skill | Swordsmanship |
 | Hands | One-handed |
@@ -36,8 +36,8 @@ Successful hits play the Air sound and particle effect.
 
 | Property | Value |
 |---|---|
-| Base damage | 20–30 |
-| Required Level | 60 |
+| Base damage | 25–25 |
+| Required Level | 10 |
 | Required STR | 400 |
 | Skill | Macefighting |
 | Hands | One-handed |
@@ -55,14 +55,16 @@ Successful hits play the Air sound and particle effect.
 
 | Property | Value |
 |---|---|
-| Base damage | 3–3 |
-| Required Level | 1 |
+| Base damage | 15–15 |
+| Required Level | 10 |
 | Required STR | 1 |
 | Skill | Fencing |
 | Hands | One-handed |
 | Speed rating | 44 |
 | Weight | 4.0 |
 | Durability | Unlimited |
+
+Successful hits add **15 Air damage**. This fixed bonus has no matching-suit immunity check.
 
 Successful hits play the Air sound and particle effect.
 
@@ -72,8 +74,8 @@ Successful hits play the Air sound and particle effect.
 
 | Property | Value |
 |---|---|
-| Base damage | 3–3 |
-| Required Level | 1 |
+| Base damage | 15–15 |
+| Required Level | 10 |
 | Required STR | 100 |
 | Skill | Archery |
 | Hands | Two-handed |
@@ -89,8 +91,8 @@ Successful hits play the Air sound and particle effect.
 
 | Property | Value |
 |---|---|
-| Base damage | 20–30 |
-| Required Level | 40 |
+| Base damage | 10–10 |
+| Required Level | 10 |
 | Required STR | 400 |
 | Skill | Macefighting |
 | Hands | Two-handed |
@@ -108,8 +110,8 @@ Successful hits play the Air sound and particle effect.
 
 | Property | Value |
 |---|---|
-| Base damage | 50–50 |
-| Required Level | 45 |
+| Base damage | 30–30 |
+| Required Level | 10 |
 | Required STR | 75 |
 | Skill | Archery |
 | Hands | Two-handed |

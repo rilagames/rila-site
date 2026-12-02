@@ -13,7 +13,7 @@ original_url: /devil-warrior/
 
 *25 Ekim 2026 tarihinde oyun içinde alınmıştır.*
 
-Devil Warrior, Rila’nın yedi Warrior türünden biridir. Yakında sword ve shield kullanır; mesafe açıldığında bow’a geçer.
+Devil Warrior, Rila’nın sekiz Warrior türünden biridir. Yakında sword ve shield kullanır; mesafe açıldığında bow’a geçer.
 
 ## Güncel Değerler
 
@@ -25,7 +25,7 @@ Devil Warrior, Rila’nın yedi Warrior türünden biridir. Yakında sword ve sh
 | DEX | 1,000 |
 | INT | 300 |
 | Toplam Kill XP | 295 |
-| Sword / bow temel hasarı | 135 |
+| Sword / bow temel hasarı | 125 |
 
 **Level 24 ve üzerinde** saldırabilirsin; Level 24’ü aşman gerekmez. Pet veya summon üzerinden yapılan saldırılarda da aynı koşul geçerlidir. Gereksinimin altında olmak seni Warrior’ın saldırılarından korumaz.
 
@@ -33,7 +33,7 @@ Devil Warrior, Rila’nın yedi Warrior türünden biridir. Yakında sword ve sh
 
 - İki tile içinde sword ve shield kullanır. Daha uzakta bow’a geçer.
 - Bir tile’dan uzaktan hasar aldığında saldırgana teleport olabilir. Aynı haritada olmak, görüş hattı, geçerli varış noktası ve en fazla 12 tile mesafe gerekir. Teleport en sık iki saniyede bir gerçekleşebilir.
-- 135 hasar değeri weaponın temel değeridir; her vuruşun tam 135 can eksilteceği anlamına gelmez.
+- 125 hasar değeri weaponın temel değeridir; her vuruşun tam 125 can eksilteceği anlamına gelmez.
 - Warrior’ın adı ve rengi, aynı adlı Armor Suit’in etkilerini sağlamaz. Bu türe ayrıca elemental saldırı tanımlanmamıştır.
 
 ## XP ve Drop
@@ -43,5 +43,3 @@ Devil Warrior, Rila’nın yedi Warrior türünden biridir. Yakında sword ve sh
 Warrior’ın ekipmanlarını oyuncular giyemez. Bu Warrior için Armor Suit veya özel eşya drop’u tanımlı değildir.
 
 [Tüm Warrior türlerini gör]({{ '/tr/Monsters/' | relative_url }}).
-
-*Değerler 24 Ekim 2026 tarihinde Rila sunucu kataloğuyla karşılaştırılarak doğrulanmıştır.*

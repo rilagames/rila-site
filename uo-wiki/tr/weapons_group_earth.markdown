@@ -20,12 +20,29 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 | Özellik | Değer |
 |---|---|
 | Temel hasar | 35–35 |
-| Gerekli Level | 30 |
+| Gerekli Level | 40 |
 | Gerekli STR | 150 |
 | Skill | Swordsmanship |
 | El kullanımı | Tek el |
 | Hız değeri | 32 |
 | Ağırlık | 0.5 |
+| Dayanıklılık | Sınırsız |
+
+Başarılı vuruşta **+15 Earth hasarı** verir. Bu sabit ek hasarda aynı element suit bağışıklığı kontrolü yoktur.
+
+## Earth Elemental Kryss
+
+![Earth Elemental Kryss]({{ '/assets/img/weapons-20261201/i_earth_ele_kryss.png' | relative_url }})
+
+| Özellik | Değer |
+|---|---|
+| Temel hasar | 35–35 |
+| Gerekli Level | 40 |
+| Gerekli STR | 150 |
+| Skill | Fencing |
+| El kullanımı | Tek el |
+| Hız değeri | 44 |
+| Ağırlık | 4.0 |
 | Dayanıklılık | Sınırsız |
 
 Başarılı vuruşta **+15 Earth hasarı** verir. Bu sabit ek hasarda aynı element suit bağışıklığı kontrolü yoktur.
@@ -37,7 +54,7 @@ Başarılı vuruşta **+15 Earth hasarı** verir. Bu sabit ek hasarda aynı elem
 | Özellik | Değer |
 |---|---|
 | Temel hasar | 35–35 |
-| Gerekli Level | 27 |
+| Gerekli Level | 40 |
 | Gerekli STR | 250 |
 | Skill | Archery |
 | El kullanımı | Çift el |
@@ -54,7 +71,7 @@ Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Earth suit bu ek
 | Özellik | Değer |
 |---|---|
 | Temel hasar | 45–45 |
-| Gerekli Level | 45 |
+| Gerekli Level | 40 |
 | Gerekli STR | 400 |
 | Skill | Macefighting |
 | El kullanımı | Tek el |
@@ -88,7 +105,7 @@ Başarılı vuruşta **+60 Earth hasarı** verir. Bu sabit ek hasarda aynı elem
 | Özellik | Değer |
 |---|---|
 | Temel hasar | 50–50 |
-| Gerekli Level | 33 |
+| Gerekli Level | 40 |
 | Gerekli STR | 75 |
 | Skill | Archery |
 | El kullanımı | Çift el |

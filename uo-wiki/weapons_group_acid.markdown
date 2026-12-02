@@ -17,30 +17,13 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 
 | Property | Value |
 |---|---|
-| Base damage | 50–50 |
+| Base damage | 10–10 |
 | Required Level | 0 |
 | Required STR | 150 |
 | Skill | Fencing |
 | Hands | One-handed |
-| Speed rating | 44 |
+| Speed rating | 60 |
 | Weight | 1 |
-| Durability | Unlimited |
-
-Applies poison power **400** on a successful hit if the target has no poison or poison no stronger than Regular. Normal immunity and poison application rules apply.
-
-## Bow of Acid
-
-![Bow of Acid]({{ '/assets/img/weapons-20261201/i_bow_acid.png' | relative_url }})
-
-| Property | Value |
-|---|---|
-| Base damage | 35–35 |
-| Required Level | 0 |
-| Required STR | 250 |
-| Skill | Archery |
-| Hands | Two-handed |
-| Speed rating | 32 |
-| Weight | 2 |
 | Durability | Unlimited |
 
 Applies poison power **400** on a successful hit if the target has no poison or poison no stronger than Regular. Normal immunity and poison application rules apply.

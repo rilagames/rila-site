@@ -7,23 +7,24 @@ nav_order: 24
 ---
 # Warriors
 
-Rila currently has **seven configured warrior variants**: Angel, Devil, Fire, Earth, Arcane, Lightning and Acid. The table covers this warrior family; it is not a list of every monster and boss.
+Rila has eight Warrior variants. The table is sorted by sword and bow base damage.
 
 ## Warrior variants
 
-| Warrior | Required player level | Health | STR | Total kill XP |
-|---|---:|---:|---:|---:|
-| [Angel Warrior]({{ '/angel-warrior/' | relative_url }}) | 24 | 3,500 | 1,500 | 345 |
-| [Devil Warrior]({{ '/devil-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 295 |
-| [Fire Warrior]({{ '/fire-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 295 |
-| [Earth Warrior]({{ '/earth-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 295 |
-| [Arcane Warrior]({{ '/arcane-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 295 |
-| [Lightning Warrior]({{ '/lightning-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 295 |
-| [Acid Warrior]({{ '/acid-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 295 |
+| Warrior | Required player level | Health | STR | Sword / Bow Base Damage | Total kill XP |
+|---|---:|---:|---:|---:|---:|
+| [Earth Warrior]({{ '/earth-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 135 | 295 |
+| [Fire Warrior]({{ '/fire-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 135 | 295 |
+| [Acid Warrior]({{ '/acid-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
+| [Angel Warrior]({{ '/angel-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 345 |
+| [Arcane Warrior]({{ '/arcane-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
+| [Devil Warrior]({{ '/devil-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
+| [Lightning Warrior]({{ '/lightning-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
+| [Air Warrior]({{ '/air-warrior/' | relative_url }}) | 10 | 2,000 | 700 | 115 | 140 |
 
 ## Level requirements
 
-All seven require **level 24 or higher** to attack. The server checks direct attacks, harmful spells, pet attacks and later damage. You cannot use a pet or an underlevel party member to bypass the requirement. The player level cap is **60**.
+Air Warrior requires **level 10** to attack. The other warriors require **level 24**. The server checks direct attacks, harmful spells, pet attacks and later damage. You cannot use a pet or an underlevel party member to bypass the requirement. The player level cap is **60**.
 
 ## Combat and experience
 
@@ -33,8 +34,6 @@ The XP column is one reward budget per kill, shared by eligible contributors and
 
 ## Availability and drops
 
-These entries describe the configured warrior catalog. Spawn locations are not published here. Existing world NPCs were left unchanged when this catalog was added.
+These entries describe the configured warrior catalog. Spawn locations are not published here.
 
-No armor-suit or special-item drops are configured for the current warriors. NPC equipment cannot be worn by players. 
-
-*Values checked against the current Rila server catalog on 24 October 2026.*
+No armor-suit or special-item drops are configured for the current warriors. NPC equipment cannot be worn by players.

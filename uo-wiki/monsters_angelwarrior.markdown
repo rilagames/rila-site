@@ -10,7 +10,7 @@ parent: Monsters
 
 *In-game screenshot captured on 25 October 2026.*
 
-Angel Warrior is one of Rila's seven warrior variants. It uses a sword and shield at close range and switches to a bow at greater distance.
+Angel Warrior is one of Rila's eight warrior variants. It uses a sword and shield at close range and switches to a bow at greater distance.
 
 ## Current values
 
@@ -18,11 +18,11 @@ Angel Warrior is one of Rila's seven warrior variants. It uses a sword and shiel
 |---|---:|
 | Minimum player level to attack | 24 |
 | Health | 3,500 |
-| STR | 1,500 |
+| STR | 1,000 |
 | DEX | 1,000 |
 | INT | 300 |
 | Total kill XP | 345 |
-| Sword / bow base damage | 135 |
+| Sword / bow base damage | 125 |
 
 You may attack at **level 24 or higher**; you do not need to be above that level. The requirement also applies when attacking through pets or summoned creatures. Being below the requirement does not make you safe from the warrior's attacks.
 
@@ -30,7 +30,7 @@ You may attack at **level 24 or higher**; you do not need to be above that level
 
 - Within two tiles, it uses a sword and shield. Farther away, it switches to a bow.
 - After taking damage from farther than one tile, it may teleport to its attacker. This requires the same map, line of sight, a valid destination and a distance of at most 12 tiles. Teleporting cannot occur more often than once every two seconds.
-- The 135 damage value is the weapon's base value. It is not a promise that every hit removes exactly 135 health.
+- The 125 damage value is the weapon's base value. It is not a promise that every hit removes exactly 125 health.
 - The warrior's name and color do not grant the effects of the similarly named armor suit. No separate elemental attack is assigned to this variant.
 
 ## Experience and drops
@@ -40,5 +40,3 @@ You may attack at **level 24 or higher**; you do not need to be above that level
 The warrior's equipment cannot be worn by players. No armor-suit or special-item drop is configured for this warrior.
 
 [See all warrior variants]({{ '/Monsters/' | relative_url }}).
-
-*Values checked against the current Rila server catalog on 24 October 2026.*
