@@ -26,7 +26,7 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 | Weight | 8.0 |
 | Durability | Unlimited |
 
-A successful hit adds **20% of the damage dealt**, rounded down. Air has no matching armor suit.
+A successful hit adds **10% of the damage dealt**, rounded down. Air has no matching armor suit.
 
 Successful hits play the Air sound and particle effect.
 
@@ -45,7 +45,7 @@ Successful hits play the Air sound and particle effect.
 | Weight | 6.0 |
 | Durability | Unlimited |
 
-A successful hit adds **20% of the damage dealt**, rounded down. Air has no matching armor suit.
+A successful hit adds **10% of the damage dealt**, rounded down. Air has no matching armor suit.
 
 Successful hits play the Air sound and particle effect.
 
@@ -64,7 +64,7 @@ Successful hits play the Air sound and particle effect.
 | Weight | 4.0 |
 | Durability | Unlimited |
 
-A successful hit adds **20% of the damage dealt**, rounded down. Air has no matching armor suit.
+A successful hit adds **10% of the damage dealt**, rounded down. Air has no matching armor suit.
 
 Successful hits play the Air sound and particle effect.
 
@@ -83,7 +83,7 @@ Successful hits play the Air sound and particle effect.
 | Weight | 0.1 |
 | Durability | Unlimited |
 
-A successful hit adds **20% of the damage dealt**, rounded down. Air has no matching armor suit.
+A successful hit adds **10% of the damage dealt**, rounded down. Air has no matching armor suit.
 
 Successful hits play the Air sound and particle effect.
 
@@ -102,7 +102,7 @@ Successful hits play the Air sound and particle effect.
 | Weight | 8.0 |
 | Durability | Unlimited |
 
-A successful hit adds **20% of the damage dealt**, rounded down. Air has no matching armor suit.
+A successful hit adds **10% of the damage dealt**, rounded down. Air has no matching armor suit.
 
 Successful hits play the Air sound and particle effect.
 
@@ -121,7 +121,7 @@ Successful hits play the Air sound and particle effect.
 | Weight | 5.0 |
 | Durability | Unlimited |
 
-A successful hit adds **20% of the damage dealt**, rounded down. Air has no matching armor suit.
+A successful hit adds **10% of the damage dealt**, rounded down. Air has no matching armor suit.
 
 Successful hits play the Air sound and particle effect.
 

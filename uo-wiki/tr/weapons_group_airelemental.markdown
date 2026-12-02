@@ -28,7 +28,7 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 | Ağırlık | 8.0 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Air Armor Suit bulunmuyor.
+Başarılı vuruşta verilen hasarın **%10’u** (aşağı yuvarlanır) eklenir. Air Armor Suit bulunmuyor.
 
 Başarılı vuruşta Air ses ve parçacık efekti oynar.
 
@@ -47,7 +47,7 @@ Başarılı vuruşta Air ses ve parçacık efekti oynar.
 | Ağırlık | 6.0 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Air Armor Suit bulunmuyor.
+Başarılı vuruşta verilen hasarın **%10’u** (aşağı yuvarlanır) eklenir. Air Armor Suit bulunmuyor.
 
 Başarılı vuruşta Air ses ve parçacık efekti oynar.
 
@@ -66,7 +66,7 @@ Başarılı vuruşta Air ses ve parçacık efekti oynar.
 | Ağırlık | 4.0 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Air Armor Suit bulunmuyor.
+Başarılı vuruşta verilen hasarın **%10’u** (aşağı yuvarlanır) eklenir. Air Armor Suit bulunmuyor.
 
 Başarılı vuruşta Air ses ve parçacık efekti oynar.
 
@@ -85,7 +85,7 @@ Başarılı vuruşta Air ses ve parçacık efekti oynar.
 | Ağırlık | 0.1 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Air Armor Suit bulunmuyor.
+Başarılı vuruşta verilen hasarın **%10’u** (aşağı yuvarlanır) eklenir. Air Armor Suit bulunmuyor.
 
 Başarılı vuruşta Air ses ve parçacık efekti oynar.
 
@@ -104,7 +104,7 @@ Başarılı vuruşta Air ses ve parçacık efekti oynar.
 | Ağırlık | 8.0 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Air Armor Suit bulunmuyor.
+Başarılı vuruşta verilen hasarın **%10’u** (aşağı yuvarlanır) eklenir. Air Armor Suit bulunmuyor.
 
 Başarılı vuruşta Air ses ve parçacık efekti oynar.
 
@@ -123,7 +123,7 @@ Başarılı vuruşta Air ses ve parçacık efekti oynar.
 | Ağırlık | 5.0 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Air Armor Suit bulunmuyor.
+Başarılı vuruşta verilen hasarın **%10’u** (aşağı yuvarlanır) eklenir. Air Armor Suit bulunmuyor.
 
 Başarılı vuruşta Air ses ve parçacık efekti oynar.
 
