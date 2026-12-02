@@ -19,7 +19,7 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 
 | Özellik | Değer |
 |---|---|
-| Temel hasar | 35–35 |
+| Temel hasar | 25–25 |
 | Gerekli Level | 0 |
 | Gerekli STR | 175 |
 | Skill | Swordsmanship |
@@ -30,14 +30,16 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 
 Başarılı vuruşta kullanıcıya **3 can** kazandırır; maksimum can aşılmaz. Hasarın yüzdesi değil, sabit iyileşmedir.
 
+[Vampire Warrior]({{ '/tr/vampire-warrior/' | relative_url }}) öldüğünde bu silah %5 olasılıkla düşer.
+
 ## Scythe of Life Drain
 
 ![Scythe of Life Drain]({{ '/assets/img/weapons-20261201/i_life_drain_scythe.png' | relative_url }})
 
 | Özellik | Değer |
 |---|---|
-| Temel hasar | 50–70 |
-| Gerekli Level | 50 |
+| Temel hasar | 30–30 |
+| Gerekli Level | 40 |
 | Gerekli STR | 300 |
 | Skill | Macefighting |
 | El kullanımı | Çift el |
@@ -47,4 +49,6 @@ Başarılı vuruşta kullanıcıya **3 can** kazandırır; maksimum can aşılma
 
 Başarılı vuruşta kullanıcıya **15 can** kazandırır; maksimum can aşılmaz. Hasarın yüzdesi değil, sabit iyileşmedir.
 
-Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. İsimler bir drop veya üretim tarifi bulunduğu anlamına gelmez. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.
+[Lord Vlad]({{ '/tr/lord-vlad/' | relative_url }}) öldüğünde bu silah %5 olasılıkla düşer.
+
+Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.

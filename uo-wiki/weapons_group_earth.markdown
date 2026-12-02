@@ -26,7 +26,7 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 | Weight | 0.5 |
 | Durability | Unlimited |
 
-Successful hits add **15 Earth damage**. This fixed bonus has no matching-suit immunity check.
+A successful hit adds **20% of the damage dealt**, rounded down, unless the target wears the Earth Armor Suit.
 
 ## Earth Elemental Kryss
 
@@ -43,7 +43,7 @@ Successful hits add **15 Earth damage**. This fixed bonus has no matching-suit i
 | Weight | 4.0 |
 | Durability | Unlimited |
 
-Successful hits add **15 Earth damage**. This fixed bonus has no matching-suit immunity check.
+A successful hit adds **20% of the damage dealt**, rounded down, unless the target wears the Earth Armor Suit.
 
 ## Earth Elemental Bow
 
@@ -60,7 +60,7 @@ Successful hits add **15 Earth damage**. This fixed bonus has no matching-suit i
 | Weight | 0.1 |
 | Durability | Unlimited |
 
-Successful hits add **30 damage to players / 50 to NPCs**. A matching Earth suit prevents this extra damage.
+A successful hit adds **20% of the damage dealt**, rounded down, unless the target wears the Earth Armor Suit.
 
 ## Earth Elemental Mace
 
@@ -77,7 +77,7 @@ Successful hits add **30 damage to players / 50 to NPCs**. A matching Earth suit
 | Weight | 1 |
 | Durability | Unlimited |
 
-Successful hits add **30 damage to players / 50 to NPCs**. A matching Earth suit prevents this extra damage.
+A successful hit adds **20% of the damage dealt**, rounded down, unless the target wears the Earth Armor Suit.
 
 ## Earth Elemental Halberd
 
@@ -94,7 +94,7 @@ Successful hits add **30 damage to players / 50 to NPCs**. A matching Earth suit
 | Weight | 0.5 |
 | Durability | Unlimited |
 
-Successful hits add **60 Earth damage**. This fixed bonus has no matching-suit immunity check.
+A successful hit adds **20% of the damage dealt**, rounded down, unless the target wears the Earth Armor Suit.
 
 ## Earth Elemental Crossbow
 
@@ -111,6 +111,6 @@ Successful hits add **60 Earth damage**. This fixed bonus has no matching-suit i
 | Weight | 1.5 |
 | Durability | Unlimited |
 
-Successful hits add **30 damage to players / 50 to NPCs**. A matching Earth suit prevents this extra damage.
+A successful hit adds **20% of the damage dealt**, rounded down, unless the target wears the Earth Armor Suit.
 
-Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Names do not imply a configured drop or crafting recipe. Images are rendered from the current game item art and hue on black.
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Images are rendered from the current game item art and hue on black.

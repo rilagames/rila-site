@@ -26,7 +26,7 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 | Weight | 0.5 |
 | Durability | Unlimited |
 
-Successful hits add **30 damage to players / 50 to NPCs**. A matching Lightning suit prevents this extra damage.
+A successful hit adds **20% of the damage dealt**, rounded down, unless the target wears the Lightning Armor Suit.
 
 ## Lightning Elemental Kryss
 
@@ -43,7 +43,7 @@ Successful hits add **30 damage to players / 50 to NPCs**. A matching Lightning 
 | Weight | 4.0 |
 | Durability | Unlimited |
 
-Successful hits add **30 damage to players / 50 to NPCs**. A matching Lightning suit prevents this extra damage.
+A successful hit adds **20% of the damage dealt**, rounded down, unless the target wears the Lightning Armor Suit.
 
 ## Lightning Elemental Bow
 
@@ -60,7 +60,7 @@ Successful hits add **30 damage to players / 50 to NPCs**. A matching Lightning 
 | Weight | 0.1 |
 | Durability | Unlimited |
 
-Successful hits add **30 damage to players / 50 to NPCs**. A matching Lightning suit prevents this extra damage.
+A successful hit adds **20% of the damage dealt**, rounded down, unless the target wears the Lightning Armor Suit.
 
 ## Lightning Elemental Mace
 
@@ -77,7 +77,7 @@ Successful hits add **30 damage to players / 50 to NPCs**. A matching Lightning 
 | Weight | 1 |
 | Durability | Unlimited |
 
-Successful hits add **30 damage to players / 50 to NPCs**. A matching Lightning suit prevents this extra damage.
+A successful hit adds **20% of the damage dealt**, rounded down, unless the target wears the Lightning Armor Suit.
 
 ## Lightning Elemental Scythe
 
@@ -94,7 +94,7 @@ Successful hits add **30 damage to players / 50 to NPCs**. A matching Lightning 
 | Weight | 0.5 |
 | Durability | Unlimited |
 
-Successful hits add **30 damage to players / 50 to NPCs**. A matching Lightning suit prevents this extra damage.
+A successful hit adds **20% of the damage dealt**, rounded down, unless the target wears the Lightning Armor Suit.
 
 ## Lightning Elemental Crossbow
 
@@ -111,6 +111,6 @@ Successful hits add **30 damage to players / 50 to NPCs**. A matching Lightning 
 | Weight | 1.5 |
 | Durability | Unlimited |
 
-Successful hits add **30 damage to players / 50 to NPCs**. A matching Lightning suit prevents this extra damage.
+A successful hit adds **20% of the damage dealt**, rounded down, unless the target wears the Lightning Armor Suit.
 
-Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Names do not imply a configured drop or crafting recipe. Images are rendered from the current game item art and hue on black.
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Images are rendered from the current game item art and hue on black.

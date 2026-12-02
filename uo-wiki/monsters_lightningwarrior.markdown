@@ -10,7 +10,7 @@ parent: Monsters
 
 *In-game screenshot captured on 25 October 2026.*
 
-Lightning Warrior is one of Rila's eight warrior variants. It uses a sword and shield at close range and switches to a bow at greater distance.
+Lightning Warrior is one of Rila's ten warrior variants. It uses a sword and shield at close range and switches to a bow at greater distance.
 
 ## Current values
 

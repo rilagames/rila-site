@@ -13,7 +13,7 @@ original_url: /acid-warrior/
 
 *25 Ekim 2026 tarihinde oyun içinde alınmıştır.*
 
-Acid Warrior, Rila’nın sekiz Warrior türünden biridir. Yakında sword ve shield kullanır; mesafe açıldığında bow’a geçer.
+Acid Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shield kullanır; mesafe açıldığında bow’a geçer.
 
 ## Güncel Değerler
 

@@ -28,7 +28,7 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 | Ağırlık | 0.5 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta **+15 Earth hasarı** verir. Bu sabit ek hasarda aynı element suit bağışıklığı kontrolü yoktur.
+Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Hedef Earth Armor Suit giyiyorsa ek hasar uygulanmaz.
 
 ## Earth Elemental Kryss
 
@@ -45,7 +45,7 @@ Başarılı vuruşta **+15 Earth hasarı** verir. Bu sabit ek hasarda aynı elem
 | Ağırlık | 4.0 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta **+15 Earth hasarı** verir. Bu sabit ek hasarda aynı element suit bağışıklığı kontrolü yoktur.
+Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Hedef Earth Armor Suit giyiyorsa ek hasar uygulanmaz.
 
 ## Earth Elemental Bow
 
@@ -62,7 +62,7 @@ Başarılı vuruşta **+15 Earth hasarı** verir. Bu sabit ek hasarda aynı elem
 | Ağırlık | 0.1 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Earth suit bu ek hasarı engeller.
+Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Hedef Earth Armor Suit giyiyorsa ek hasar uygulanmaz.
 
 ## Earth Elemental Mace
 
@@ -79,7 +79,7 @@ Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Earth suit bu ek
 | Ağırlık | 1 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Earth suit bu ek hasarı engeller.
+Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Hedef Earth Armor Suit giyiyorsa ek hasar uygulanmaz.
 
 ## Earth Elemental Halberd
 
@@ -96,7 +96,7 @@ Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Earth suit bu ek
 | Ağırlık | 0.5 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta **+60 Earth hasarı** verir. Bu sabit ek hasarda aynı element suit bağışıklığı kontrolü yoktur.
+Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Hedef Earth Armor Suit giyiyorsa ek hasar uygulanmaz.
 
 ## Earth Elemental Crossbow
 
@@ -113,6 +113,6 @@ Başarılı vuruşta **+60 Earth hasarı** verir. Bu sabit ek hasarda aynı elem
 | Ağırlık | 1.5 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Earth suit bu ek hasarı engeller.
+Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Hedef Earth Armor Suit giyiyorsa ek hasar uygulanmaz.
 
-Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. İsimler bir drop veya üretim tarifi bulunduğu anlamına gelmez. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.
+Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.

@@ -28,7 +28,7 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 | Ağırlık | 8.0 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta **+15 Air hasarı** verir. Bu sabit ek hasarda aynı element suit bağışıklığı kontrolü yoktur.
+Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Air Armor Suit bulunmuyor.
 
 Başarılı vuruşta Air ses ve parçacık efekti oynar.
 
@@ -47,7 +47,7 @@ Başarılı vuruşta Air ses ve parçacık efekti oynar.
 | Ağırlık | 6.0 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta **+35 Air hasarı** verir. Bu sabit ek hasarda aynı element suit bağışıklığı kontrolü yoktur.
+Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Air Armor Suit bulunmuyor.
 
 Başarılı vuruşta Air ses ve parçacık efekti oynar.
 
@@ -66,7 +66,7 @@ Başarılı vuruşta Air ses ve parçacık efekti oynar.
 | Ağırlık | 4.0 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta **+15 Air hasarı** verir. Bu sabit ek hasarda aynı element suit bağışıklığı kontrolü yoktur.
+Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Air Armor Suit bulunmuyor.
 
 Başarılı vuruşta Air ses ve parçacık efekti oynar.
 
@@ -85,6 +85,8 @@ Başarılı vuruşta Air ses ve parçacık efekti oynar.
 | Ağırlık | 0.1 |
 | Dayanıklılık | Sınırsız |
 
+Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Air Armor Suit bulunmuyor.
+
 Başarılı vuruşta Air ses ve parçacık efekti oynar.
 
 ## Air Elemental Scythe
@@ -102,7 +104,7 @@ Başarılı vuruşta Air ses ve parçacık efekti oynar.
 | Ağırlık | 8.0 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta **+60 Air hasarı** verir. Bu sabit ek hasarda aynı element suit bağışıklığı kontrolü yoktur.
+Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Air Armor Suit bulunmuyor.
 
 Başarılı vuruşta Air ses ve parçacık efekti oynar.
 
@@ -121,8 +123,8 @@ Başarılı vuruşta Air ses ve parçacık efekti oynar.
 | Ağırlık | 5.0 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta **+60 Air hasarı** verir. Bu sabit ek hasarda aynı element suit bağışıklığı kontrolü yoktur.
+Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Air Armor Suit bulunmuyor.
 
 Başarılı vuruşta Air ses ve parçacık efekti oynar.
 
-Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. İsimler bir drop veya üretim tarifi bulunduğu anlamına gelmez. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.
+Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.

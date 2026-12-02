@@ -6,7 +6,7 @@ parent: Monsters
 ---
 # Air Warrior
 
-Air Warrior is one of Rila's eight warrior variants. It uses a sword and shield at close range and switches to a bow at greater distance.
+Air Warrior is one of Rila's ten warrior variants. It uses a sword and shield at close range and switches to a bow at greater distance.
 
 ## Current values
 

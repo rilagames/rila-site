@@ -17,7 +17,7 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 
 | Property | Value |
 |---|---|
-| Base damage | 30–40 |
+| Base damage | 25–25 |
 | Required Level | 0 |
 | Required STR | 300 |
 | Skill | Archery |
@@ -26,11 +26,11 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 | Weight | 5.0 |
 | Durability | Unlimited |
 
-Adds **50 damage** against a target wearing a Devil suit or an actual Devil Warrior NPC. The bonus is applied once per hit.
-
 While equipped: **+50 Archery**.
 
 While equipped: **+25 DEX**.
+
+After armor, the hit deals **twice its damage** to a target wearing the Devil Armor Suit.
 
 Equipment bonuses are removed on unequip and restored when an equipped item is loaded.
 
@@ -40,7 +40,7 @@ Equipment bonuses are removed on unequip and restored when an equipped item is l
 
 | Property | Value |
 |---|---|
-| Base damage | 25–35 |
+| Base damage | 20–20 |
 | Required Level | 0 |
 | Required STR | 250 |
 | Skill | Archery |
@@ -49,11 +49,11 @@ Equipment bonuses are removed on unequip and restored when an equipped item is l
 | Weight | 0.5 |
 | Durability | Unlimited |
 
-Adds **50 damage** against a target wearing a Devil suit or an actual Devil Warrior NPC. The bonus is applied once per hit.
-
 While equipped: **+25 Archery**.
 
 While equipped: **+25 DEX**.
+
+After armor, the hit deals **twice its damage** to a target wearing the Devil Armor Suit.
 
 Equipment bonuses are removed on unequip and restored when an equipped item is loaded.
 
@@ -63,7 +63,7 @@ Equipment bonuses are removed on unequip and restored when an equipped item is l
 
 | Property | Value |
 |---|---|
-| Base damage | 20–30 |
+| Base damage | 20–20 |
 | Required Level | 0 |
 | Required STR | 250 |
 | Skill | Swordsmanship |
@@ -72,9 +72,9 @@ Equipment bonuses are removed on unequip and restored when an equipped item is l
 | Weight | 0.8 |
 | Durability | Unlimited |
 
-Adds **50 damage** against a target wearing a Devil suit or an actual Devil Warrior NPC. The bonus is applied once per hit.
-
 While equipped: **+50 Swordsmanship**.
+
+After armor, the hit deals **twice its damage** to a target wearing the Devil Armor Suit.
 
 Equipment bonuses are removed on unequip and restored when an equipped item is loaded.
 
@@ -84,7 +84,7 @@ Equipment bonuses are removed on unequip and restored when an equipped item is l
 
 | Property | Value |
 |---|---|
-| Base damage | 25–35 |
+| Base damage | 20–20 |
 | Required Level | 60 |
 | Required STR | 300 |
 | Skill | Macefighting |
@@ -93,11 +93,11 @@ Equipment bonuses are removed on unequip and restored when an equipped item is l
 | Weight | 6.0 |
 | Durability | Unlimited |
 
-Adds **50 damage** against a target wearing a Devil suit or an actual Devil Warrior NPC. The bonus is applied once per hit.
-
 While equipped: **+50 Mace Fighting**.
 
 While equipped: **+25 DEX**.
+
+After armor, the hit deals **twice its damage** to a target wearing the Devil Armor Suit.
 
 Equipment bonuses are removed on unequip and restored when an equipped item is loaded.
 
@@ -116,6 +116,6 @@ Equipment bonuses are removed on unequip and restored when an equipped item is l
 | Weight | 0.5 |
 | Durability | Unlimited |
 
-Adds **15–25 damage** against the opposing suit family only.
+After armor, the hit deals **twice its damage** to a target wearing the Devil Armor Suit.
 
-Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Names do not imply a configured drop or crafting recipe. Images are rendered from the current game item art and hue on black.
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Images are rendered from the current game item art and hue on black.

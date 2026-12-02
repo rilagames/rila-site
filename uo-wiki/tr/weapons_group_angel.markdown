@@ -19,7 +19,7 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 
 | Özellik | Değer |
 |---|---|
-| Temel hasar | 30–40 |
+| Temel hasar | 25–25 |
 | Gerekli Level | 0 |
 | Gerekli STR | 300 |
 | Skill | Archery |
@@ -28,11 +28,11 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 | Ağırlık | 5.0 |
 | Dayanıklılık | Sınırsız |
 
-**Devil suit** giyen hedefe veya gerçek **Devil Warrior NPC**'ye **+50 hasar** verir. Bonus vuruş başına bir kez uygulanır.
-
 Kuşanıldığı sürece **+50 Archery**.
 
 Kuşanıldığı sürece **+25 DEX**.
+
+Devil Armor Suit giyen hedefe zırh hesabından sonra **iki kat hasar** verir.
 
 Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt yüklemesinde geri uygulanır.
 
@@ -42,7 +42,7 @@ Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt y
 
 | Özellik | Değer |
 |---|---|
-| Temel hasar | 25–35 |
+| Temel hasar | 20–20 |
 | Gerekli Level | 0 |
 | Gerekli STR | 250 |
 | Skill | Archery |
@@ -51,11 +51,11 @@ Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt y
 | Ağırlık | 0.5 |
 | Dayanıklılık | Sınırsız |
 
-**Devil suit** giyen hedefe veya gerçek **Devil Warrior NPC**'ye **+50 hasar** verir. Bonus vuruş başına bir kez uygulanır.
-
 Kuşanıldığı sürece **+25 Archery**.
 
 Kuşanıldığı sürece **+25 DEX**.
+
+Devil Armor Suit giyen hedefe zırh hesabından sonra **iki kat hasar** verir.
 
 Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt yüklemesinde geri uygulanır.
 
@@ -65,7 +65,7 @@ Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt y
 
 | Özellik | Değer |
 |---|---|
-| Temel hasar | 20–30 |
+| Temel hasar | 20–20 |
 | Gerekli Level | 0 |
 | Gerekli STR | 250 |
 | Skill | Swordsmanship |
@@ -74,9 +74,9 @@ Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt y
 | Ağırlık | 0.8 |
 | Dayanıklılık | Sınırsız |
 
-**Devil suit** giyen hedefe veya gerçek **Devil Warrior NPC**'ye **+50 hasar** verir. Bonus vuruş başına bir kez uygulanır.
-
 Kuşanıldığı sürece **+50 Swordsmanship**.
+
+Devil Armor Suit giyen hedefe zırh hesabından sonra **iki kat hasar** verir.
 
 Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt yüklemesinde geri uygulanır.
 
@@ -86,7 +86,7 @@ Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt y
 
 | Özellik | Değer |
 |---|---|
-| Temel hasar | 25–35 |
+| Temel hasar | 20–20 |
 | Gerekli Level | 60 |
 | Gerekli STR | 300 |
 | Skill | Macefighting |
@@ -95,11 +95,11 @@ Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt y
 | Ağırlık | 6.0 |
 | Dayanıklılık | Sınırsız |
 
-**Devil suit** giyen hedefe veya gerçek **Devil Warrior NPC**'ye **+50 hasar** verir. Bonus vuruş başına bir kez uygulanır.
-
 Kuşanıldığı sürece **+50 Mace Fighting**.
 
 Kuşanıldığı sürece **+25 DEX**.
+
+Devil Armor Suit giyen hedefe zırh hesabından sonra **iki kat hasar** verir.
 
 Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt yüklemesinde geri uygulanır.
 
@@ -118,6 +118,6 @@ Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt y
 | Ağırlık | 0.5 |
 | Dayanıklılık | Sınırsız |
 
-Yalnız karşıt suit ailesine **15–25 ek hasar** verir.
+Devil Armor Suit giyen hedefe zırh hesabından sonra **iki kat hasar** verir.
 
-Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. İsimler bir drop veya üretim tarifi bulunduğu anlamına gelmez. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.
+Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.

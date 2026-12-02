@@ -26,7 +26,7 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 | Weight | 8.0 |
 | Durability | Unlimited |
 
-Successful hits add **15 Air damage**. This fixed bonus has no matching-suit immunity check.
+A successful hit adds **20% of the damage dealt**, rounded down. Air has no matching armor suit.
 
 Successful hits play the Air sound and particle effect.
 
@@ -45,7 +45,7 @@ Successful hits play the Air sound and particle effect.
 | Weight | 6.0 |
 | Durability | Unlimited |
 
-Successful hits add **35 Air damage**. This fixed bonus has no matching-suit immunity check.
+A successful hit adds **20% of the damage dealt**, rounded down. Air has no matching armor suit.
 
 Successful hits play the Air sound and particle effect.
 
@@ -64,7 +64,7 @@ Successful hits play the Air sound and particle effect.
 | Weight | 4.0 |
 | Durability | Unlimited |
 
-Successful hits add **15 Air damage**. This fixed bonus has no matching-suit immunity check.
+A successful hit adds **20% of the damage dealt**, rounded down. Air has no matching armor suit.
 
 Successful hits play the Air sound and particle effect.
 
@@ -83,6 +83,8 @@ Successful hits play the Air sound and particle effect.
 | Weight | 0.1 |
 | Durability | Unlimited |
 
+A successful hit adds **20% of the damage dealt**, rounded down. Air has no matching armor suit.
+
 Successful hits play the Air sound and particle effect.
 
 ## Air Elemental Scythe
@@ -100,7 +102,7 @@ Successful hits play the Air sound and particle effect.
 | Weight | 8.0 |
 | Durability | Unlimited |
 
-Successful hits add **60 Air damage**. This fixed bonus has no matching-suit immunity check.
+A successful hit adds **20% of the damage dealt**, rounded down. Air has no matching armor suit.
 
 Successful hits play the Air sound and particle effect.
 
@@ -119,8 +121,8 @@ Successful hits play the Air sound and particle effect.
 | Weight | 5.0 |
 | Durability | Unlimited |
 
-Successful hits add **60 Air damage**. This fixed bonus has no matching-suit immunity check.
+A successful hit adds **20% of the damage dealt**, rounded down. Air has no matching armor suit.
 
 Successful hits play the Air sound and particle effect.
 
-Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Names do not imply a configured drop or crafting recipe. Images are rendered from the current game item art and hue on black.
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Images are rendered from the current game item art and hue on black.

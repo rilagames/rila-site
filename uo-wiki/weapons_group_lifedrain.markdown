@@ -17,7 +17,7 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 
 | Property | Value |
 |---|---|
-| Base damage | 35–35 |
+| Base damage | 25–25 |
 | Required Level | 0 |
 | Required STR | 175 |
 | Skill | Swordsmanship |
@@ -28,14 +28,16 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 
 Successful hits restore **3 health** to the wielder, up to maximum health. This is fixed healing, not a percentage of damage.
 
+[Vampire Warrior]({{ '/vampire-warrior/' | relative_url }}) can drop this weapon on death (5%).
+
 ## Scythe of Life Drain
 
 ![Scythe of Life Drain]({{ '/assets/img/weapons-20261201/i_life_drain_scythe.png' | relative_url }})
 
 | Property | Value |
 |---|---|
-| Base damage | 50–70 |
-| Required Level | 50 |
+| Base damage | 30–30 |
+| Required Level | 40 |
 | Required STR | 300 |
 | Skill | Macefighting |
 | Hands | Two-handed |
@@ -45,4 +47,6 @@ Successful hits restore **3 health** to the wielder, up to maximum health. This 
 
 Successful hits restore **15 health** to the wielder, up to maximum health. This is fixed healing, not a percentage of damage.
 
-Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Names do not imply a configured drop or crafting recipe. Images are rendered from the current game item art and hue on black.
+[Lord Vlad]({{ '/lord-vlad/' | relative_url }}) can drop this weapon on death (5%).
+
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Images are rendered from the current game item art and hue on black.

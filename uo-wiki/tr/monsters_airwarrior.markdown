@@ -9,7 +9,7 @@ original_url: /air-warrior/
 
 # Air Warrior
 
-Air Warrior, Rila’nın sekiz Warrior türünden biridir. Yakında sword ve shield kullanır; mesafe açıldığında bow’a geçer.
+Air Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shield kullanır; mesafe açıldığında bow’a geçer.
 
 ## Güncel Değerler
 

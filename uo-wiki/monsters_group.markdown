@@ -7,7 +7,7 @@ nav_order: 24
 ---
 # Warriors
 
-Rila has eight Warrior variants. The table is sorted by sword and bow base damage.
+Rila has ten Warrior variants. The table is sorted by sword and bow base damage.
 
 ## Warrior variants
 
@@ -20,11 +20,13 @@ Rila has eight Warrior variants. The table is sorted by sword and bow base damag
 | [Arcane Warrior]({{ '/arcane-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
 | [Devil Warrior]({{ '/devil-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
 | [Lightning Warrior]({{ '/lightning-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
+| [Lord Vlad]({{ '/lord-vlad/' | relative_url }}) | 30 | 3,000 | 1,000 | 125 | 450 |
+| [Vampire Warrior]({{ '/vampire-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
 | [Air Warrior]({{ '/air-warrior/' | relative_url }}) | 10 | 2,000 | 700 | 115 | 140 |
 
 ## Level requirements
 
-Air Warrior requires **level 10** to attack. The other warriors require **level 24**. The server checks direct attacks, harmful spells, pet attacks and later damage. You cannot use a pet or an underlevel party member to bypass the requirement. The player level cap is **60**.
+Air Warrior requires **level 10** to attack. Lord Vlad requires **level 30**. The other warriors require **level 24**. The server checks direct attacks, harmful spells, pet attacks and later damage. You cannot use a pet or an underlevel party member to bypass the requirement. The player level cap is **60**.
 
 ## Combat and experience
 
@@ -36,4 +38,4 @@ The XP column is one reward budget per kill, shared by eligible contributors and
 
 These entries describe the configured warrior catalog. Spawn locations are not published here.
 
-No armor-suit or special-item drops are configured for the current warriors. NPC equipment cannot be worn by players.
+Vampire Warrior can drop Lifeleech Sword and Lord Vlad can drop Scythe of Life Drain. Each has a 5% chance per eligible kill. NPC equipment cannot be worn by players.

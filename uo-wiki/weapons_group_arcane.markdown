@@ -17,7 +17,7 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 
 | Property | Value |
 |---|---|
-| Base damage | 25–25 |
+| Base damage | 10–25 |
 | Required Level | 6 |
 | Required STR | 100 |
 | Skill | Archery |
@@ -26,6 +26,8 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 | Weight | 0.1 |
 | Durability | Unlimited |
 
+A successful hit adds **5 Arcane damage**.
+
 Equipping grants standard Night Sight when allowed; an active effect is not stacked. It follows the normal timer and is not removed just by unequipping.
 
-Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Names do not imply a configured drop or crafting recipe. Images are rendered from the current game item art and hue on black.
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Images are rendered from the current game item art and hue on black.

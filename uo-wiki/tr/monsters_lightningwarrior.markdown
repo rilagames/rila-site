@@ -13,7 +13,7 @@ original_url: /lightning-warrior/
 
 *25 Ekim 2026 tarihinde oyun içinde alınmıştır.*
 
-Lightning Warrior, Rila’nın sekiz Warrior türünden biridir. Yakında sword ve shield kullanır; mesafe açıldığında bow’a geçer.
+Lightning Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shield kullanır; mesafe açıldığında bow’a geçer.
 
 ## Güncel Değerler
 

@@ -1,0 +1,25 @@
+---
+layout: default
+title: Vampire Warrior
+permalink: /tr/vampire-warrior/
+parent: Monsters
+lang: tr
+original_url: /vampire-warrior/
+---
+
+# Vampire Warrior
+
+İki tile içinde sword ve shield kullanır, daha uzakta bow’a geçer. Uzaktan hasar aldığında geçerli bir saldırgana teleport olabilir.
+
+| Özellik | Değer |
+|---|---:|
+| Saldırı için minimum Level | 24 |
+| Can | 3,500 |
+| STR | 1000 |
+| DEX | 1000 |
+| INT | 300 |
+| Armor | 50 |
+| Toplam Kill XP | 295 |
+| Sword / bow temel hasarı | 125 |
+
+Uygun bir kill’de [Lifeleech Sword]({{ '/tr/lifedrain-weapons/' | relative_url }}#lifeleech-sword) düşme olasılığı **%5**.

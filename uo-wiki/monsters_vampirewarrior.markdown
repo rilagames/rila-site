@@ -1,0 +1,23 @@
+---
+layout: default
+title: Vampire Warrior
+permalink: /vampire-warrior/
+parent: Monsters
+---
+
+# Vampire Warrior
+
+It uses a sword and shield within two tiles and switches to a bow farther away. After taking damage at range, it can teleport to an eligible attacker.
+
+| Property | Value |
+|---|---:|
+| Minimum player level to attack | 24 |
+| Health | 3,500 |
+| STR | 1000 |
+| DEX | 1000 |
+| INT | 300 |
+| Armor | 50 |
+| Total kill XP | 295 |
+| Sword / bow base damage | 125 |
+
+An eligible kill has a **5%** chance to drop [Lifeleech Sword]({{ '/lifedrain-weapons/' | relative_url }}#lifeleech-sword).

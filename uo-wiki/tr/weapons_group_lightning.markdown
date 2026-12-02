@@ -28,7 +28,7 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 | Ağırlık | 0.5 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Lightning suit bu ek hasarı engeller.
+Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Hedef Lightning Armor Suit giyiyorsa ek hasar uygulanmaz.
 
 ## Lightning Elemental Kryss
 
@@ -45,7 +45,7 @@ Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Lightning suit b
 | Ağırlık | 4.0 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Lightning suit bu ek hasarı engeller.
+Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Hedef Lightning Armor Suit giyiyorsa ek hasar uygulanmaz.
 
 ## Lightning Elemental Bow
 
@@ -62,7 +62,7 @@ Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Lightning suit b
 | Ağırlık | 0.1 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Lightning suit bu ek hasarı engeller.
+Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Hedef Lightning Armor Suit giyiyorsa ek hasar uygulanmaz.
 
 ## Lightning Elemental Mace
 
@@ -79,7 +79,7 @@ Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Lightning suit b
 | Ağırlık | 1 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Lightning suit bu ek hasarı engeller.
+Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Hedef Lightning Armor Suit giyiyorsa ek hasar uygulanmaz.
 
 ## Lightning Elemental Scythe
 
@@ -96,7 +96,7 @@ Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Lightning suit b
 | Ağırlık | 0.5 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Lightning suit bu ek hasarı engeller.
+Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Hedef Lightning Armor Suit giyiyorsa ek hasar uygulanmaz.
 
 ## Lightning Elemental Crossbow
 
@@ -113,6 +113,6 @@ Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Lightning suit b
 | Ağırlık | 1.5 |
 | Dayanıklılık | Sınırsız |
 
-Başarılı vuruşta **oyuncuya +30 / NPC'ye +50 hasar** verir. Lightning suit bu ek hasarı engeller.
+Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Hedef Lightning Armor Suit giyiyorsa ek hasar uygulanmaz.
 
-Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. İsimler bir drop veya üretim tarifi bulunduğu anlamına gelmez. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.
+Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.

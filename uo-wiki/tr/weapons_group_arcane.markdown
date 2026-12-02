@@ -19,7 +19,7 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 
 | Özellik | Değer |
 |---|---|
-| Temel hasar | 25–25 |
+| Temel hasar | 10–25 |
 | Gerekli Level | 6 |
 | Gerekli STR | 100 |
 | Skill | Archery |
@@ -28,6 +28,8 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 | Ağırlık | 0.1 |
 | Dayanıklılık | Sınırsız |
 
+Başarılı vuruşta **+5 Arcane hasarı** verir.
+
 Kuşanıldığında koşullar uygunsa standart Night Sight verir; aktif etki üst üste eklenmez. Normal zamanlayıcıyla sona erer, silahı çıkarmak tek başına etkiyi kaldırmaz.
 
-Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. İsimler bir drop veya üretim tarifi bulunduğu anlamına gelmez. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.
+Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.

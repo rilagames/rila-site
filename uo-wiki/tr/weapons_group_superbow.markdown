@@ -28,7 +28,7 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 | Ağırlık | 1 |
 | Dayanıklılık | Sınırsız |
 
-Aileye bağlı ilave vuruş hasarı yoktur.
+Yalnız evcil ve summon olmayan NPC yaratıklara vurur. Oyuncular, petler ve summon’lar hedef alınamaz.
 
 ## Evil Super Bow
 
@@ -45,25 +45,6 @@ Aileye bağlı ilave vuruş hasarı yoktur.
 | Ağırlık | 1 |
 | Dayanıklılık | Sınırsız |
 
-Aileye bağlı ilave vuruş hasarı yoktur.
+Yalnız evcil ve summon olmayan NPC yaratıklara vurur. Oyuncular, petler ve summon’lar hedef alınamaz.
 
-## Super xBow
-
-![Super xBow]({{ '/assets/img/weapons-20261201/i_super_xbow.png' | relative_url }})
-
-| Özellik | Değer |
-|---|---|
-| Temel hasar | 70–80 |
-| Gerekli Level | 0 |
-| Gerekli STR | 400 |
-| Skill | Archery |
-| El kullanımı | Çift el |
-| Hız değeri | 26 |
-| Ağırlık | 5.0 |
-| Dayanıklılık | Sınırsız |
-
-Kuşanıldığı sürece **+25 DEX**.
-
-Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt yüklemesinde geri uygulanır.
-
-Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. İsimler bir drop veya üretim tarifi bulunduğu anlamına gelmez. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.
+Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.

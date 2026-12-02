@@ -26,7 +26,7 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 | Weight | 1 |
 | Durability | Unlimited |
 
-No additional on-hit family damage.
+Can hit only uncontrolled, unsummoned NPC creatures. Player characters, pets and summons are excluded.
 
 ## Evil Super Bow
 
@@ -43,25 +43,6 @@ No additional on-hit family damage.
 | Weight | 1 |
 | Durability | Unlimited |
 
-No additional on-hit family damage.
+Can hit only uncontrolled, unsummoned NPC creatures. Player characters, pets and summons are excluded.
 
-## Super xBow
-
-![Super xBow]({{ '/assets/img/weapons-20261201/i_super_xbow.png' | relative_url }})
-
-| Property | Value |
-|---|---|
-| Base damage | 70–80 |
-| Required Level | 0 |
-| Required STR | 400 |
-| Skill | Archery |
-| Hands | Two-handed |
-| Speed rating | 26 |
-| Weight | 5.0 |
-| Durability | Unlimited |
-
-While equipped: **+25 DEX**.
-
-Equipment bonuses are removed on unequip and restored when an equipped item is loaded.
-
-Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Names do not imply a configured drop or crafting recipe. Images are rendered from the current game item art and hue on black.
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Images are rendered from the current game item art and hue on black.
