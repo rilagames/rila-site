@@ -40,6 +40,6 @@ Devil Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shie
 
 **295 XP, kill için verilen toplam ödüldür**; hasar katkısı ve party kurallarıyla paylaşılır. Pay alacak oyuncu hayatta, çevrimiçi, aynı haritada ve 18 tile içinde olmalı; Level gereksinimini karşılamalıdır. Düşük Level party üyesi pay alamaz.
 
-Warrior’ın ekipmanlarını oyuncular giyemez. Bu Warrior için Armor Suit veya özel eşya drop’u tanımlı değildir.
+Warrior’ın ekipmanlarını oyuncular giyemez. Bu Warrior öldüğünde **1 Devil Suit Fragment** düşürür. Üretim için aynı türden beş parça gerekiyor. [Armor Suit üretimi]({{ '/tr/Armors/' | relative_url }}).
 
 [Tüm Warrior türlerini gör]({{ '/tr/Monsters/' | relative_url }}).

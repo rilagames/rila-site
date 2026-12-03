@@ -40,3 +40,7 @@ The screenshots and values below were checked in the live Rila client on **24 Oc
 The current maximum wear levels are: Beginner up to level **25**, and both Twix suits up to level **45**. The other current suits have no maximum-level restriction. Required STR and durability are listed on each suit page.
 
 Rila suits have unlimited durability. Wear does not reduce the listed armor values.
+
+## Armor suit crafting
+
+Collect **5 matching Suit Fragments** from Fire, Earth, Lightning, Acid, Angel, Devil or Arcane Warriors. Open **Craft** from the character window and select the suit. The five fragments are consumed and the completed suit goes into your backpack. The suit’s level and strength requirements apply when equipping it.

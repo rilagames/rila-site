@@ -43,3 +43,7 @@ Aşağıdaki görseller ve değerler **24 Ekim 2026** tarihinde canlı Rila iste
 Mevcut üst giyme sınırları Beginner için **Level 25**, iki Twix Armor Suit için **Level 45** değeridir. Diğer Armor Suitlerde maksimum Level kısıtlaması yoktur. Gerekli STR ve dayanıklılık her eşyanın sayfasında belirtilir.
 
 Rila Armor Suitler sınırsız dayanıklılığa sahiptir. Kullanımla listelenen armor değerleri azalmaz.
+
+## Armor Suit Üretimi
+
+Fire, Earth, Lightning, Acid, Angel, Devil veya Arcane Warrior’dan aynı tür **5 Suit Fragment** topla. Karakter penceresindeki **Craft** menüsünü açıp seti seç. Beş parça tüketilir ve tamamlanan set sırt çantana eklenir. Kuşanırken setin Level ve STR gereksinimleri uygulanır.

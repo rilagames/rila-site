@@ -37,6 +37,6 @@ You may attack at **level 24 or higher**; you do not need to be above that level
 
 **295 XP is the total reward budget for the kill**, shared through damage contribution and party rules. Eligible recipients must be alive, online, on the same map, within 18 tiles and meet the level requirement. An underlevel party member does not receive a share.
 
-The warrior's equipment cannot be worn by players. No armor-suit or special-item drop is configured for this warrior.
+The warrior's equipment cannot be worn by players. This warrior drops **1 Devil Suit Fragment** on death. Crafting requires five matching fragments. [Armor suit crafting]({{ '/Armors/' | relative_url }}).
 
 [See all warrior variants]({{ '/Monsters/' | relative_url }}).

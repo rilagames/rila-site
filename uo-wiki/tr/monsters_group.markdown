@@ -39,6 +39,8 @@ XP sütunu, bir kill için katkı veren uygun oyuncular ve party üyeleri arası
 
 ## Elde Etme ve Drop
 
+Fire, Earth, Lightning, Acid, Angel, Devil ve Arcane Warrior’lar öldüklerinde kendi setlerinden **1 Suit Fragment** düşürür. Aynı türden 5 parça Craft menüsünde bir sete dönüşür. Air Warrior’ın karşılık gelen bir Armor Suit’i yok.
+
 Bu kayıtlar tanımlı Warrior kataloğunu anlatır. Spawn konumları burada yayımlanmamıştır.
 
 Vampire Warrior Lifeleech Sword, Lord Vlad ise Scythe of Life Drain düşürebilir. İki silahın da uygun kill başına düşme olasılığı %5’tir. NPC ekipmanlarını oyuncular giyemez.

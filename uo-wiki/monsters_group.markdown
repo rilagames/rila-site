@@ -36,6 +36,8 @@ The XP column is one reward budget per kill, shared by eligible contributors and
 
 ## Availability and drops
 
+Fire, Earth, Lightning, Acid, Angel, Devil and Arcane Warriors drop **1 fragment** of their matching suit on death. Combine 5 matching fragments in the Craft menu to make the suit. Air Warrior has no matching armor suit.
+
 These entries describe the configured warrior catalog. Spawn locations are not published here.
 
 Vampire Warrior can drop Lifeleech Sword and Lord Vlad can drop Scythe of Life Drain. Each has a 5% chance per eligible kill. NPC equipment cannot be worn by players.
