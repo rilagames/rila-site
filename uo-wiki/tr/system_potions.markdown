@@ -14,7 +14,7 @@ Her karakter **20 Heal, 20 Cure ve 20 Mana hakkıyla** başlar. Haklar karaktere
 
 | Tuş | Potion | Etki |
 | --- | --- | --- |
-| 1 | Heal | İyileşmeye elverişli olduğunda can yeniler. |
+| 1 | Heal | Maksimum canın %20’sini anında doldurur ve can yenilenmesini 3 saniye boyunca ikiye katlar. |
 | 2 | Cure | Zehri gidermeyi dener. Güçlü zehirlerde başarısız olabilir. |
 | 3 | Mana | En fazla mana sınırına kadar, maksimum mananın %30'unu yeniler. |
 

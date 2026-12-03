@@ -12,7 +12,7 @@ Each character starts with **20 Heal, 20 Cure and 20 Mana charges**. Charges bel
 
 | Key | Potion | Effect |
 | --- | --- | --- |
-| 1 | Heal | Restores health when you can be healed. |
+| 1 | Heal | Instantly restores 20% of maximum health and doubles health regeneration for 3 seconds. |
 | 2 | Cure | Attempts to cure poison. Stronger poisons can resist it. |
 | 3 | Mana | Restores 30% of maximum mana, up to your mana cap. |
 
