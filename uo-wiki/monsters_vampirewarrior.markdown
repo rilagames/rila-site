@@ -20,7 +20,9 @@ It uses a sword and shield within two tiles and switches to a bow farther away. 
 | INT | 300 |
 | Armor | 50 |
 | Total kill XP | 295 |
-| Sword / bow base damage | 125 |
+| Sword / bow base damage | 63 |
+
+The warrior’s STR adds no flat damage to its sword or bow hits. Armor can reduce the physical damage taken.
 
 An eligible kill has a **5%** chance to drop [Lifeleech Sword]({{ '/lifedrain-weapons/' | relative_url }}#lifeleech-sword).
 

@@ -25,7 +25,7 @@ Earth Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shie
 | DEX | 1,000 |
 | INT | 300 |
 | Toplam Kill XP | 295 |
-| Sword / bow temel hasarı | 135 |
+| Sword / bow temel hasarı | 68 |
 
 **Level 24 ve üzerinde** saldırabilirsin; Level 24’ü aşman gerekmez. Pet veya summon üzerinden yapılan saldırılarda da aynı koşul geçerlidir. Gereksinimin altında olmak seni Warrior’ın saldırılarından korumaz.
 
@@ -34,7 +34,7 @@ Earth Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shie
 - Kırmızı isimli bir PK NPC’dir. Hedef menziline girersen ilk saldırıyı yapabilir.
 - İki tile içinde sword ve shield kullanır. Daha uzakta bow’a geçer.
 - Bir tile’dan uzaktan hasar aldığında saldırgana teleport olabilir. Aynı haritada olmak, görüş hattı, geçerli varış noktası ve en fazla 12 tile mesafe gerekir. Teleport en sık iki saniyede bir gerçekleşebilir.
-- 135 hasar değeri weaponın temel değeridir; her vuruşun tam 135 can eksilteceği anlamına gelmez.
+- Warrior’ın STR değeri kılıç veya yay vuruşlarına sabit hasar eklemez. Zırh, alınan fiziksel hasarı azaltabilir.
 - Warrior’ın adı ve rengi, aynı adlı Armor Suit’in etkilerini sağlamaz. Bu türe ayrıca elemental saldırı tanımlanmamıştır.
 
 ## XP ve Drop

@@ -22,7 +22,7 @@ Angel Warrior is one of Rila's ten warrior variants. It uses a sword and shield 
 | DEX | 1,000 |
 | INT | 300 |
 | Total kill XP | 345 |
-| Sword / bow base damage | 125 |
+| Sword / bow base damage | 63 |
 
 You may attack at **level 24 or higher**; you do not need to be above that level. The requirement also applies when attacking through pets or summoned creatures. Being below the requirement does not make you safe from the warrior's attacks.
 
@@ -31,7 +31,7 @@ You may attack at **level 24 or higher**; you do not need to be above that level
 - This warrior is a red-named PK NPC. It can attack first if you enter its detection range.
 - Within two tiles, it uses a sword and shield. Farther away, it switches to a bow.
 - After taking damage from farther than one tile, it may teleport to its attacker. This requires the same map, line of sight, a valid destination and a distance of at most 12 tiles. Teleporting cannot occur more often than once every two seconds.
-- The 125 damage value is the weapon's base value. It is not a promise that every hit removes exactly 125 health.
+- The warrior’s STR adds no flat damage to its sword or bow hits. Armor can reduce the physical damage taken.
 - The warrior's name and color do not grant the effects of the similarly named armor suit. No separate elemental attack is assigned to this variant.
 
 ## Experience and drops

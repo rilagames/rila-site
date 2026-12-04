@@ -21,7 +21,7 @@ Air Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shield
 | DEX | 700 |
 | INT | 300 |
 | Toplam Kill XP | 140 |
-| Sword / bow temel hasarı | 115 |
+| Sword / bow temel hasarı | 58 |
 
 **Level 10 ve üzerinde** saldırabilirsin; Level 10’u aşman gerekmez. Pet veya summon üzerinden yapılan saldırılarda da aynı koşul geçerlidir. Gereksinimin altında olmak seni Warrior’ın saldırılarından korumaz.
 
@@ -30,7 +30,7 @@ Air Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shield
 - Kırmızı isimli bir PK NPC’dir. Hedef menziline girersen ilk saldırıyı yapabilir.
 - İki tile içinde sword ve shield kullanır. Daha uzakta bow’a geçer.
 - Bir tile’dan uzaktan hasar aldığında saldırgana teleport olabilir. Aynı haritada olmak, görüş hattı, geçerli varış noktası ve en fazla 12 tile mesafe gerekir. Teleport en sık iki saniyede bir gerçekleşebilir.
-- 115 hasar değeri weaponın temel değeridir; her vuruşun tam 115 can eksilteceği anlamına gelmez.
+- Warrior’ın STR değeri kılıç veya yay vuruşlarına sabit hasar eklemez. Zırh, alınan fiziksel hasarı azaltabilir.
 - Air Warrior’ın ayrıca bir elemental saldırısı yoktur.
 
 ## XP ve Drop
