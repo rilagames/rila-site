@@ -11,7 +11,9 @@ Rila has nine Warrior variants. Lord Vlad is listed under [Bosses]({{ '/Bosses/'
 
 ## Warrior health bar
 
-Drag a Warrior’s health bar out to see its name and exact current and maximum health. The Warrior bar has a dark red frame and an octagonal emblem with crossed axes. Normal NPCs and players use the standard health bar. Masters classified as bosses use the boss health bar.
+Drag a Warrior’s health bar out to see its name and exact current and maximum health. Normal NPCs and players use the standard health bar. Masters classified as bosses use the boss health bar.
+
+![Fire Warrior’s health bar in the Rila client]({{ '/assets/images/warrior-health-bar.png' | relative_url }})
 
 ## Warrior variants
 

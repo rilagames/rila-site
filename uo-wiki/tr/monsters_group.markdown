@@ -14,7 +14,9 @@ Rila’da dokuz Warrior türü var. Lord Vlad [Boss'lar]({{ '/tr/Bosses/' | rela
 
 ## Warrior can barı
 
-Bir Warrior’ın can barını çektiğinde adını, anlık canını ve azami canını görebilirsin. Warrior can barında koyu kırmızı çerçeve ve sekizgen, çapraz baltalı bir rozet bulunur. Normal NPC’ler ve oyuncular standart can barını kullanır. Boss olarak sınıflandırılan Master’larda boss can barı görünür.
+Bir Warrior’ın can barını çektiğinde adını, anlık canını ve azami canını görebilirsin. Normal NPC’ler ve oyuncular standart can barını kullanır. Boss olarak sınıflandırılan Master’larda boss can barı görünür.
+
+![Rila istemcisinde Fire Warrior’ın can barı]({{ '/assets/images/warrior-health-bar.png' | relative_url }})
 
 ## Warrior Türleri
 

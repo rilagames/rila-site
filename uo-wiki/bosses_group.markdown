@@ -12,7 +12,9 @@ Rila bosses are powerful NPCs with defined weapon loot and special abilities. Th
 
 ## Boss health bar
 
-Drag a boss’s health bar out to see its name and exact current and maximum health. The boss bar has a dark red frame and a round dragon emblem.
+Drag a boss’s health bar out to see its name and exact current and maximum health.
+
+![Morgan Gorgola’s health bar in the Rila client]({{ '/assets/images/boss-health-bar.png' | relative_url }})
 
 ## Boss list
 

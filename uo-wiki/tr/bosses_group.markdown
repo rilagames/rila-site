@@ -14,7 +14,9 @@ Rila’daki bosslar, silah ganimeti ve özel yetenekleri tanımlanmış güçlü
 
 ## Boss can barı
 
-Bir boss’un can barını çektiğinde adını, anlık canını ve azami canını görebilirsin. Boss can barı koyu kırmızı çerçevesi ve yuvarlak ejderha rozetiyle ayırt edilir.
+Bir boss’un can barını çektiğinde adını, anlık canını ve azami canını görebilirsin.
+
+![Rila istemcisinde Morgan Gorgola’nın can barı]({{ '/assets/images/boss-health-bar.png' | relative_url }})
 
 ## Boss listesi
 
