@@ -34,7 +34,7 @@ Acid Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shiel
 - Kırmızı isimli bir PK NPC’dir. Hedef menziline girersen ilk saldırıyı yapabilir.
 - İki tile içinde sword ve shield kullanır. Daha uzakta bow’a geçer.
 - Bir tile’dan uzaktan hasar aldığında saldırgana teleport olabilir. Aynı haritada olmak, görüş hattı, geçerli varış noktası ve en fazla 12 tile mesafe gerekir. Teleport en sık iki saniyede bir gerçekleşebilir.
-- Warrior’ın STR değeri kılıç veya yay vuruşlarına sabit hasar eklemez. Warrior’lar Perfect Shot kullanmaz. Normal vuruşun hasarı 10–50 arasında rastgele seçilir ve zırh indirimi uygulanır. Armor Rating 0 ise isabet 500 hasar verir.
+- Warrior’ın STR değeri kılıç veya yay vuruşlarına sabit hasar eklemez. Zırhlı hedefe isabet eden Warrior okları %10 ihtimalle Crit Shot olur ve normal hasar zarının iki katını zırh indirimi uygulamadan verir. Normal vuruşun hasarı 10–50 arasında rastgele seçilir ve zırh indirimi uygulanır. Armor Rating 0 ise isabet 500 hasar verir.
 - Warrior’ın adı ve rengi, aynı adlı Armor Suit’in etkilerini sağlamaz. Bu türe ayrıca elemental saldırı tanımlanmamıştır.
 
 ## XP ve Drop

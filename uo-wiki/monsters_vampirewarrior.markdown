@@ -22,7 +22,7 @@ It uses a sword and shield within two tiles and switches to a bow farther away. 
 | Total kill XP | 295 |
 | Sword / bow base damage | 10–50 |
 
-The warrior’s STR adds no flat damage to its sword or bow hits. Warriors cannot trigger Perfect Shot. Each normal hit rolls 10–50 damage before armor reduction. A hit deals 500 damage when Armor Rating is 0.
+The warrior’s STR adds no flat damage to its sword or bow hits. Warrior arrows that hit an armored target have a 10% Crit Shot chance, dealing twice the normal roll and bypassing armor reduction. Each normal hit rolls 10–50 damage before armor reduction. A hit deals 500 damage when Armor Rating is 0.
 
 An eligible kill has a **5%** chance to drop [Lifeleech Sword]({{ '/lifedrain-weapons/' | relative_url }}#lifeleech-sword).
 
