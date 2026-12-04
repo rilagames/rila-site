@@ -27,7 +27,7 @@ You may attack at **level 10 or higher**; you do not need to be above that level
 - This warrior is a red-named PK NPC. It can attack first if you enter its detection range.
 - Within two tiles, it uses a sword and shield. Farther away, it switches to a bow.
 - After taking damage from farther than one tile, it may teleport to its attacker. This requires the same map, line of sight, a valid destination and a distance of at most 12 tiles. Teleporting cannot occur more often than once every two seconds.
-- The warrior’s STR adds no flat damage to its sword or bow hits. Warrior arrows that hit an armored target have a 10% Crit Shot chance, dealing twice the normal roll and bypassing armor reduction. Each normal hit rolls 10–50 damage before armor reduction. A hit deals 500 damage when Armor Rating is 0.
+- The warrior’s STR adds no flat damage to its sword or bow hits. Warrior bows use the Elven Bow’s speed rating of 50. Warrior arrows that hit an armored target have a 10% Crit Shot chance, dealing twice the normal roll and bypassing armor reduction. Each normal hit rolls 10–50 damage before armor reduction. A hit deals 500 damage when Armor Rating is 0.
 - Air Warrior has no separate elemental attack.
 
 ## Experience and drops
