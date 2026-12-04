@@ -20,12 +20,12 @@ Arcane Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shi
 | Özellik | Değer |
 | --- | ---: |
 | Saldırı için minimum Level | 24 |
-| Can | 3,500 |
+| Can | 1,750 |
 | STR | 1,000 |
 | DEX | 1,000 |
 | INT | 300 |
 | Toplam Kill XP | 295 |
-| Sword / bow temel hasarı | 63 |
+| Sword / bow temel hasarı | 10–50 |
 
 **Level 24 ve üzerinde** saldırabilirsin; Level 24’ü aşman gerekmez. Pet veya summon üzerinden yapılan saldırılarda da aynı koşul geçerlidir. Gereksinimin altında olmak seni Warrior’ın saldırılarından korumaz.
 
@@ -34,7 +34,7 @@ Arcane Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shi
 - Kırmızı isimli bir PK NPC’dir. Hedef menziline girersen ilk saldırıyı yapabilir.
 - İki tile içinde sword ve shield kullanır. Daha uzakta bow’a geçer.
 - Bir tile’dan uzaktan hasar aldığında saldırgana teleport olabilir. Aynı haritada olmak, görüş hattı, geçerli varış noktası ve en fazla 12 tile mesafe gerekir. Teleport en sık iki saniyede bir gerçekleşebilir.
-- Warrior’ın STR değeri kılıç veya yay vuruşlarına sabit hasar eklemez. Zırh, alınan fiziksel hasarı azaltabilir.
+- Warrior’ın STR değeri kılıç veya yay vuruşlarına sabit hasar eklemez. Warrior’lar Perfect Shot kullanmaz. Normal vuruşun hasarı 10–50 arasında rastgele seçilir ve zırh indirimi uygulanır. Armor Rating 0 ise isabet 500 hasar verir.
 - Warrior’ın adı ve rengi, aynı adlı Armor Suit’in etkilerini sağlamaz. Bu türe ayrıca elemental saldırı tanımlanmamıştır.
 
 ## XP ve Drop

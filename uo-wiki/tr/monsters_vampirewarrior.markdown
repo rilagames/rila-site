@@ -16,15 +16,15 @@ Kırmızı isimli bir PK NPC’dir. Hedef menziline girersen ilk saldırıyı ya
 | Özellik | Değer |
 |---|---:|
 | Saldırı için minimum Level | 24 |
-| Can | 3,500 |
+| Can | 1,750 |
 | STR | 1000 |
 | DEX | 1000 |
 | INT | 300 |
 | Armor | 50 |
 | Toplam Kill XP | 295 |
-| Sword / bow temel hasarı | 63 |
+| Sword / bow temel hasarı | 10–50 |
 
-Warrior’ın STR değeri kılıç veya yay vuruşlarına sabit hasar eklemez. Zırh, alınan fiziksel hasarı azaltabilir.
+Warrior’ın STR değeri kılıç veya yay vuruşlarına sabit hasar eklemez. Warrior’lar Perfect Shot kullanmaz. Normal vuruşun hasarı 10–50 arasında rastgele seçilir ve zırh indirimi uygulanır. Armor Rating 0 ise isabet 500 hasar verir.
 
 Uygun bir kill’de [Lifeleech Sword]({{ '/tr/lifedrain-weapons/' | relative_url }}#lifeleech-sword) düşme olasılığı **%5**.
 

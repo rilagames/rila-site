@@ -17,12 +17,12 @@ Earth Warrior is one of Rila's ten warrior variants. It uses a sword and shield 
 | Property | Value |
 |---|---:|
 | Minimum player level to attack | 24 |
-| Health | 3,500 |
+| Health | 1,750 |
 | STR | 1,000 |
 | DEX | 1,000 |
 | INT | 300 |
 | Total kill XP | 295 |
-| Sword / bow base damage | 68 |
+| Sword / bow base damage | 10–50 |
 
 You may attack at **level 24 or higher**; you do not need to be above that level. The requirement also applies when attacking through pets or summoned creatures. Being below the requirement does not make you safe from the warrior's attacks.
 
@@ -31,7 +31,7 @@ You may attack at **level 24 or higher**; you do not need to be above that level
 - This warrior is a red-named PK NPC. It can attack first if you enter its detection range.
 - Within two tiles, it uses a sword and shield. Farther away, it switches to a bow.
 - After taking damage from farther than one tile, it may teleport to its attacker. This requires the same map, line of sight, a valid destination and a distance of at most 12 tiles. Teleporting cannot occur more often than once every two seconds.
-- The warrior’s STR adds no flat damage to its sword or bow hits. Armor can reduce the physical damage taken.
+- The warrior’s STR adds no flat damage to its sword or bow hits. Warriors cannot trigger Perfect Shot. Each normal hit rolls 10–50 damage before armor reduction. A hit deals 500 damage when Armor Rating is 0.
 - The warrior's name and color do not grant the effects of the similarly named armor suit. No separate elemental attack is assigned to this variant.
 
 ## Experience and drops

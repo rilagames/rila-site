@@ -14,15 +14,15 @@ It uses a sword and shield within two tiles and switches to a bow farther away. 
 | Property | Value |
 |---|---:|
 | Minimum player level to attack | 24 |
-| Health | 3,500 |
+| Health | 1,750 |
 | STR | 1000 |
 | DEX | 1000 |
 | INT | 300 |
 | Armor | 50 |
 | Total kill XP | 295 |
-| Sword / bow base damage | 63 |
+| Sword / bow base damage | 10–50 |
 
-The warrior’s STR adds no flat damage to its sword or bow hits. Armor can reduce the physical damage taken.
+The warrior’s STR adds no flat damage to its sword or bow hits. Warriors cannot trigger Perfect Shot. Each normal hit rolls 10–50 damage before armor reduction. A hit deals 500 damage when Armor Rating is 0.
 
 An eligible kill has a **5%** chance to drop [Lifeleech Sword]({{ '/lifedrain-weapons/' | relative_url }}#lifeleech-sword).
 

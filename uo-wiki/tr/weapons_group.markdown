@@ -16,6 +16,8 @@ Aşağıdaki değerler güncel Rila Level kurallarını gösterir. Temel hasar; 
 
 PvP’de hedefin Armor Rating değeri en az 24 ise her tam 10 AR, normal silah vuruşunu 2 hasar azaltır. Kalkan ve Parry çarpanları bu indirime uygulanır. Saldıranın STR değeri normal PvP vuruşlarına sabit hasar eklemez.
 
+Oyuncuların normal silah vuruşları NPC hedeflere karşı savunma hesabından önce 2× hasar alır. Oyuncunun Perfect Shot vuruşu da NPC hedefe karşı 2× PvP Perfect Shot hasarı verir.
+
 - [Earth Weapons]({{ "/tr/earth-weapons/" | relative_url }}): 6
 - [Fire Weapons]({{ "/tr/fire-weapons/" | relative_url }}): 6
 - [Lightning Weapons]({{ "/tr/lightning-weapons/" | relative_url }}): 6
