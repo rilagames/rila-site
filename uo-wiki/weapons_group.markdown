@@ -12,7 +12,7 @@ The current special catalog has **40 weapons in 10 families**. WeaponWear select
 
 Values below describe the current Rila level ruleset. Base damage precedes combat skill calculations, target defenses and special effects. STR is the equipment requirement. Speed is a weapon rating, not attacks per second; DEX changes the actual interval.
 
-In PvP, every full 10 Armor Rating reduces a normal weapon hit by 2 damage once the target has at least 24 AR. A shield multiplies that reduction by 1.6, or by 2 when the shield parries; without a shield, targets with at least 70 AR get a ×1.8 reduction instead. The attacker’s STR does not add flat damage to normal PvP hits.
+In PvP, every full 10 Armor Rating reduces a normal weapon hit by 2 damage once the target has at least 24 AR. Targets with at least 70 AR get a ×1.8 reduction. A shield blocks 30% more than the same armor without a shield; when the shield parries, the base reduction is doubled instead. The attacker’s STR does not add flat damage to normal PvP hits.
 
 Player weapon hits against NPCs get a 2× damage multiplier before defenses. A player’s Perfect Shot also deals twice its PvP damage against NPC targets.
 

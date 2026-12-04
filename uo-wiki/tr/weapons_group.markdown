@@ -14,7 +14,7 @@ Güncel özel katalog **10 ailede 40 silah** içerir. WeaponWear bu 40 silahı s
 
 Aşağıdaki değerler güncel Rila Level kurallarını gösterir. Temel hasar; savaş skill hesaplamaları, hedef savunması ve özel etkilerden önceki değerdir. STR, kuşanma gereksinimidir. Hız bir silah değeridir, saniyedeki saldırı sayısı değildir; gerçek aralığı DEX değiştirir.
 
-PvP’de hedefin Armor Rating değeri en az 24 ise her tam 10 AR, normal silah vuruşunu 2 hasar azaltır. Kalkan bu indirimi 1,6 ile, kalkan bloklarsa 2 ile çarpar; kalkan yoksa ve AR en az 70 ise indirim 1,8 ile çarpılır. Saldıranın STR değeri normal PvP vuruşlarına sabit hasar eklemez.
+PvP’de hedefin Armor Rating değeri en az 24 ise her tam 10 AR, normal silah vuruşunu 2 hasar azaltır. AR en az 70 ise indirim 1,8 ile çarpılır. Kalkan, aynı zırhın kalkansız indiriminden %30 daha fazla hasar düşürür; kalkan bloklarsa bunun yerine temel indirim 2 ile çarpılır. Saldıranın STR değeri normal PvP vuruşlarına sabit hasar eklemez.
 
 Oyuncuların normal silah vuruşları NPC hedeflere karşı savunma hesabından önce 2× hasar alır. Oyuncunun Perfect Shot vuruşu da NPC hedefe karşı 2× PvP Perfect Shot hasarı verir.
 
