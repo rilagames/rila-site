@@ -12,6 +12,10 @@ original_url: /Monsters/
 
 Rila’da dokuz Warrior türü var. Lord Vlad [Boss'lar]({{ '/tr/Bosses/' | relative_url }}) altında listelenir. Tablo, sword ve bow temel hasarına göre sıralanır.
 
+## Warrior can barı
+
+Bir Warrior’ın can barını çektiğinde adını, anlık canını ve azami canını görebilirsin. Warrior can barında koyu kırmızı çerçeve ve sekizgen, çapraz baltalı bir rozet bulunur. Normal NPC’ler ve oyuncular standart can barını kullanır. Boss olarak sınıflandırılan Master’larda boss can barı görünür.
+
 ## Warrior Türleri
 
 | Warrior | Gerekli oyuncu Level değeri | Can | STR | Sword / Bow Temel Hasarı | Toplam Kill XP | Altın ganimeti |

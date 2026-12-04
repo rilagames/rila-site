@@ -10,6 +10,10 @@ nav_order: 25
 
 Rila bosses are powerful NPCs with defined weapon loot and special abilities. The table is sorted by name.
 
+## Boss health bar
+
+Drag a boss’s health bar out to see its name and exact current and maximum health. The boss bar has a dark red frame and a round dragon emblem.
+
 ## Boss list
 
 | Boss | Required player level | Health | Total kill XP | Gold loot | Weapon drops |

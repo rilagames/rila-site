@@ -9,6 +9,10 @@ nav_order: 24
 
 Rila has nine Warrior variants. Lord Vlad is listed under [Bosses]({{ '/Bosses/' | relative_url }}). The table is sorted by sword and bow base damage.
 
+## Warrior health bar
+
+Drag a Warrior’s health bar out to see its name and exact current and maximum health. The Warrior bar has a dark red frame and an octagonal emblem with crossed axes. Normal NPCs and players use the standard health bar. Masters classified as bosses use the boss health bar.
+
 ## Warrior variants
 
 | Warrior | Required player level | Health | STR | Sword / Bow Base Damage | Total kill XP | Gold loot |

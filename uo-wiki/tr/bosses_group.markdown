@@ -12,6 +12,10 @@ original_url: /Bosses/
 
 Rila’daki bosslar, silah ganimeti ve özel yetenekleri tanımlanmış güçlü NPC’lerdir. Tablo ada göre sıralıdır.
 
+## Boss can barı
+
+Bir boss’un can barını çektiğinde adını, anlık canını ve azami canını görebilirsin. Boss can barı koyu kırmızı çerçevesi ve yuvarlak ejderha rozetiyle ayırt edilir.
+
 ## Boss listesi
 
 | Boss | Gerekli oyuncu Level değeri | Can | Toplam Kill XP | Altın ganimeti | Silah ganimeti |
