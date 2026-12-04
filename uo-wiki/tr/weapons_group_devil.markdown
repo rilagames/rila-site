@@ -15,7 +15,7 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 
 ## Düşme kaynağı
 
-Master Devil öldüğünde beş Devil silahından en fazla biri düşer. Devil Bardiche **%5** ihtimalle düşer. Heavy Crossbow, Bow, Sword ve Mace’in her birinin düşme ihtimali **%5**.
+[Master Devil]({{ '/tr/master-devil/' | relative_url }}) öldüğünde beş Devil silahından en fazla biri düşer. Devil Bardiche **%5** ihtimalle düşer. Heavy Crossbow, Bow, Sword ve Mace’in her birinin düşme ihtimali **%5**.
 
 ## Devil Heavy Crossbow
 
@@ -24,7 +24,7 @@ Master Devil öldüğünde beş Devil silahından en fazla biri düşer. Devil B
 | Özellik | Değer |
 |---|---|
 | Temel hasar | 25–25 |
-| Gerekli Level | 0 |
+| Gerekli Level | 10 |
 | Gerekli STR | 300 |
 | Skill | Archery |
 | El kullanımı | Çift el |
@@ -47,7 +47,7 @@ Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt y
 | Özellik | Değer |
 |---|---|
 | Temel hasar | 20–20 |
-| Gerekli Level | 0 |
+| Gerekli Level | 15 |
 | Gerekli STR | 250 |
 | Skill | Archery |
 | El kullanımı | Çift el |
@@ -70,7 +70,7 @@ Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt y
 | Özellik | Değer |
 |---|---|
 | Temel hasar | 20–20 |
-| Gerekli Level | 0 |
+| Gerekli Level | 15 |
 | Gerekli STR | 250 |
 | Skill | Swordsmanship |
 | El kullanımı | Tek el |
@@ -91,7 +91,7 @@ Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt y
 | Özellik | Değer |
 |---|---|
 | Temel hasar | 20–20 |
-| Gerekli Level | 0 |
+| Gerekli Level | 10 |
 | Gerekli STR | 300 |
 | Skill | Macefighting |
 | El kullanımı | Tek el |

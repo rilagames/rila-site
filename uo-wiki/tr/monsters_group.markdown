@@ -10,7 +10,7 @@ original_url: /Monsters/
 
 # Warriors
 
-Rila’da on Warrior türü var. Tablo, sword ve bow temel hasarına göre sıralanır.
+Rila’da dokuz Warrior türü var. Lord Vlad [Bosses]({{ '/tr/Bosses/' | relative_url }}) altında listelenir. Tablo, sword ve bow temel hasarına göre sıralanır.
 
 ## Warrior Türleri
 
@@ -23,13 +23,12 @@ Rila’da on Warrior türü var. Tablo, sword ve bow temel hasarına göre sıra
 | [Arcane Warrior]({{ '/tr/arcane-warrior/' | relative_url }}) | 24 | 1.750 | 1,000 | 125 | 295 | 2.625 |
 | [Devil Warrior]({{ '/tr/devil-warrior/' | relative_url }}) | 24 | 1.750 | 1,000 | 125 | 295 | 2.625 |
 | [Lightning Warrior]({{ '/tr/lightning-warrior/' | relative_url }}) | 24 | 1.750 | 1,000 | 125 | 295 | 2.625 |
-| [Lord Vlad]({{ '/tr/lord-vlad/' | relative_url }}) | 30 | 35.000 | 1,000 | 125 | 450 | 52.500 |
 | [Vampire Warrior]({{ '/tr/vampire-warrior/' | relative_url }}) | 24 | 1.750 | 1,000 | 125 | 295 | 2.625 |
 | [Air Warrior]({{ '/tr/air-warrior/' | relative_url }}) | 10 | 1.000 | 700 | 115 | 140 | 1.500 |
 
 ## Level Gereksinimleri
 
-Air Warrior’a saldırmak için **Level 10**, Lord Vlad için **Level 30**, diğer Warrior’lar için **Level 24** gerekir. Sunucu doğrudan saldırıları, zarar veren spellleri, pet saldırılarını ve sonradan oluşan hasarı kontrol eder. Pet veya düşük Level bir party üyesiyle bu koşul aşılamaz. Oyuncu Level sınırı **60** değeridir.
+Air Warrior’a saldırmak için **Level 10**, diğer Warrior’lar için **Level 24** gerekir. Sunucu doğrudan saldırıları, zarar veren spellleri, pet saldırılarını ve sonradan oluşan hasarı kontrol eder. Pet veya düşük Level bir party üyesiyle bu koşul aşılamaz. Oyuncu Level sınırı **60** değeridir.
 
 ## Savaş ve XP
 
@@ -43,4 +42,4 @@ Fire, Earth, Lightning, Acid, Angel, Devil ve Arcane Warrior’lar öldüklerind
 
 Bu kayıtlar tanımlı Warrior kataloğunu anlatır. Spawn konumları burada yayımlanmamıştır.
 
-Vampire Warrior Lifeleech Sword, Lord Vlad ise Scythe of Life Drain düşürebilir. İki silahın da uygun kill başına düşme olasılığı %5’tir. NPC ekipmanlarını oyuncular giyemez.
+Vampire Warrior uygun kill başına %5 ihtimalle Lifeleech Sword düşürür. NPC ekipmanlarını oyuncular giyemez.

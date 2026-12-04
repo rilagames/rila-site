@@ -18,7 +18,7 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 | Property | Value |
 |---|---|
 | Base damage | 25–25 |
-| Required Level | 0 |
+| Required Level | 20 |
 | Required STR | 175 |
 | Skill | Swordsmanship |
 | Hands | One-handed |
@@ -30,7 +30,7 @@ Successful hits restore **3 health** to the wielder, up to maximum health. This 
 
 [Vampire Warrior]({{ '/vampire-warrior/' | relative_url }}) can drop this weapon on death (5%).
 
-Lord Vlad also has a **20%** chance to drop Lifeleech Sword. Each Lord Vlad kill can drop at most one weapon.
+[Lord Vlad]({{ '/lord-vlad/' | relative_url }}) also has a **20%** chance to drop Lifeleech Sword. Each Lord Vlad kill can drop at most one weapon.
 
 ## Scythe of Life Drain
 

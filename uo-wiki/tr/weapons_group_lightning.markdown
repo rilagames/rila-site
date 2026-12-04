@@ -15,7 +15,7 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 
 ## Düşme kaynağı
 
-Voltaris öldüğünde altı Lightning silahından en fazla biri düşer. Lightning Elemental Scythe **%5** ihtimalle düşer. Sword, Kryss, Bow, Mace ve Crossbow’un her birinin düşme ihtimali **%4**.
+[Voltaris]({{ '/tr/voltaris/' | relative_url }}) öldüğünde altı Lightning silahından en fazla biri düşer. Lightning Elemental Scythe **%5** ihtimalle düşer. Sword, Kryss, Bow, Mace ve Crossbow’un her birinin düşme ihtimali **%4**.
 
 ## Lightning Elemental Sword
 

@@ -15,7 +15,7 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 
 ## Düşme kaynağı
 
-Morgan Gorgola öldüğünde altı Fire silahından en fazla biri düşer. Fire Elemental Scythe **%5** ihtimalle düşer. Sword, Kryss, Bow, Mace ve Crossbow’un her birinin düşme ihtimali **%4**.
+[Morgan Gorgola]({{ '/tr/morgan-gorgola/' | relative_url }}) öldüğünde altı Fire silahından en fazla biri düşer. Fire Elemental Scythe **%5** ihtimalle düşer. Sword, Kryss, Bow, Mace ve Crossbow’un her birinin düşme ihtimali **%4**.
 
 ## Fire Elemental Sword
 

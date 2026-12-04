@@ -13,7 +13,7 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 
 ## Drop source
 
-Master Arcane can drop at most one Arcane weapon per kill. The Arcane Bow, Kryss, Crossbow and Spear each have a **5%** chance to drop.
+[Master Arcane]({{ '/master-arcane/' | relative_url }}) can drop at most one Arcane weapon per kill. The Arcane Bow, Kryss, Crossbow and Spear each have a **5%** chance to drop.
 
 ## Arcane Bow
 
@@ -41,7 +41,7 @@ Equipping grants standard Night Sight when allowed; an active effect is not stac
 | Property | Value |
 |---|---|
 | Base damage | 10–25 |
-| Required Level | 6 |
+| Required Level | 15 |
 | Required STR | 100 |
 | Skill | Fencing |
 | Hands | One-handed |
@@ -60,7 +60,7 @@ Equipping grants standard Night Sight when allowed; an active effect is not stac
 | Property | Value |
 |---|---|
 | Base damage | 15–30 |
-| Required Level | 6 |
+| Required Level | 15 |
 | Required STR | 100 |
 | Skill | Archery |
 | Hands | Two-handed |
@@ -79,7 +79,7 @@ Equipping grants standard Night Sight when allowed; an active effect is not stac
 | Property | Value |
 |---|---|
 | Base damage | 15–30 |
-| Required Level | 6 |
+| Required Level | 15 |
 | Required STR | 100 |
 | Skill | Fencing |
 | Hands | Two-handed |

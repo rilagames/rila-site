@@ -18,7 +18,7 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 | Property | Value |
 |---|---|
 | Base damage | 10–10 |
-| Required Level | 0 |
+| Required Level | 10 |
 | Required STR | 150 |
 | Skill | Fencing |
 | Hands | One-handed |
@@ -28,6 +28,6 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 
 Applies poison power **400** on a successful hit if the target has no poison or poison no stronger than Regular. Normal immunity and poison application rules apply.
 
-**Drop source** · Medusa has a **20%** chance to drop Acid Kryss on death.
+**Drop source** · [Medusa]({{ '/medusa/' | relative_url }}) has a **20%** chance to drop Acid Kryss on death.
 
 Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Images are rendered from the current game item art and hue on black.

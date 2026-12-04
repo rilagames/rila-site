@@ -20,7 +20,7 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 | Özellik | Değer |
 |---|---|
 | Temel hasar | 10–10 |
-| Gerekli Level | 0 |
+| Gerekli Level | 10 |
 | Gerekli STR | 150 |
 | Skill | Fencing |
 | El kullanımı | Tek el |
@@ -30,6 +30,6 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 
 Hedef zehirsizse veya zehri Regular seviyesinden güçlü değilse başarılı vuruşta **400 poison power** ile zehir uygular. Normal zehir bağışıklığı ve uygulama kuralları geçerlidir.
 
-**Düşme kaynağı** · Medusa öldüğünde **%20** şansla Acid Kryss düşer.
+**Düşme kaynağı** · [Medusa]({{ '/tr/medusa/' | relative_url }}) öldüğünde **%20** şansla Acid Kryss düşer.
 
 Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.

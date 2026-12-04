@@ -11,6 +11,10 @@ Values below describe the current Rila level ruleset. Base damage precedes comba
 
 All listed special weapons have unlimited durability. Ranged entries consume no arrows or bolts.
 
+## Drop source
+
+[Centaur King]({{ '/centaur-king/' | relative_url }}) can drop at most one Super Bow per kill. Super Bow has a **20%** chance to drop; Evil Super Bow is very rare at **2%**.
+
 ## Super Bow
 
 ![Super Bow]({{ '/assets/img/weapons-20261201/i_super_bow.png' | relative_url }})

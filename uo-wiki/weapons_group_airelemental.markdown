@@ -13,7 +13,7 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 
 ## Drop source
 
-Doriath can drop at most one Air weapon per kill. The Air Elemental Scythe has a **5%** chance to drop. The Sword, Kryss, Mace, Crossbow and Air Bow each have a **4%** chance to drop.
+[Doriath]({{ '/doriath/' | relative_url }}) can drop at most one Air weapon per kill. The Air Elemental Scythe has a **5%** chance to drop. The Sword, Kryss, Mace, Crossbow and Air Bow each have a **4%** chance to drop.
 
 ## Air Elemental Sword
 

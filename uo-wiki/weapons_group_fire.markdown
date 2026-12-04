@@ -13,7 +13,7 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 
 ## Drop source
 
-Morgan Gorgola can drop at most one Fire weapon per kill. The Fire Elemental Scythe has a **5%** chance to drop. The Sword, Kryss, Bow, Mace and Crossbow each have a **4%** chance to drop.
+[Morgan Gorgola]({{ '/morgan-gorgola/' | relative_url }}) can drop at most one Fire weapon per kill. The Fire Elemental Scythe has a **5%** chance to drop. The Sword, Kryss, Bow, Mace and Crossbow each have a **4%** chance to drop.
 
 ## Fire Elemental Sword
 

@@ -13,7 +13,7 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 
 ## Drop source
 
-Voltaris can drop at most one Lightning weapon per kill. The Lightning Elemental Scythe has a **5%** chance to drop. The Sword, Kryss, Bow, Mace and Crossbow each have a **4%** chance to drop.
+[Voltaris]({{ '/voltaris/' | relative_url }}) can drop at most one Lightning weapon per kill. The Lightning Elemental Scythe has a **5%** chance to drop. The Sword, Kryss, Bow, Mace and Crossbow each have a **4%** chance to drop.
 
 ## Lightning Elemental Sword
 

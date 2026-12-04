@@ -57,28 +57,28 @@ Sorted by maximum base damage, then minimum base damage, highest first. Select a
 | [Fire Elemental Scythe]({{ "/fire-weapons/" | relative_url }}#fire-elemental-scythe) | 40 | 400 | 30–30 | 26 |
 | [Scythe of Life Drain]({{ "/lifedrain-weapons/" | relative_url }}#scythe-of-life-drain) | 40 | 300 | 30–30 | 38 |
 | [Super Bow]({{ "/super-bows/" | relative_url }}#super-bow) | 27 | 75 | 30–30 | 50 |
-| [Arcane Crossbow]({{ "/arcane-weapons/" | relative_url }}#arcane-crossbow) | 6 | 100 | 15–30 | 50 |
-| [Arcane Spear]({{ "/arcane-weapons/" | relative_url }}#arcane-spear) | 6 | 100 | 15–30 | 26 |
+| [Arcane Crossbow]({{ "/arcane-weapons/" | relative_url }}#arcane-crossbow) | 15 | 100 | 15–30 | 50 |
+| [Arcane Spear]({{ "/arcane-weapons/" | relative_url }}#arcane-spear) | 15 | 100 | 15–30 | 26 |
 | [Air Elemental Mace]({{ "/air-elemental/" | relative_url }}#air-elemental-mace) | 10 | 400 | 25–25 | 32 |
-| [Angel Heavy Crossbow]({{ "/angel-weapons/" | relative_url }}#angel-heavy-crossbow) | 0 | 300 | 25–25 | 50 |
-| [Devil Heavy Crossbow]({{ "/devil-weapons/" | relative_url }}#devil-heavy-crossbow) | 0 | 300 | 25–25 | 50 |
-| [Lifeleech Sword]({{ "/lifedrain-weapons/" | relative_url }}#lifeleech-sword) | 0 | 175 | 25–25 | 32 |
+| [Angel Heavy Crossbow]({{ "/angel-weapons/" | relative_url }}#angel-heavy-crossbow) | 10 | 300 | 25–25 | 50 |
+| [Devil Heavy Crossbow]({{ "/devil-weapons/" | relative_url }}#devil-heavy-crossbow) | 10 | 300 | 25–25 | 50 |
+| [Lifeleech Sword]({{ "/lifedrain-weapons/" | relative_url }}#lifeleech-sword) | 20 | 175 | 25–25 | 32 |
 | [Lightning Elemental Bow]({{ "/lightning-weapons/" | relative_url }}#lightning-elemental-bow) | 20 | 250 | 25–25 | 50 |
 | [Lightning Elemental Kryss]({{ "/lightning-weapons/" | relative_url }}#lightning-elemental-kryss) | 20 | 150 | 25–25 | 44 |
 | [Lightning Elemental Sword]({{ "/lightning-weapons/" | relative_url }}#lightning-elemental-sword) | 20 | 250 | 25–25 | 32 |
 | [Arcane Bow]({{ "/arcane-weapons/" | relative_url }}#arcane-bow) | 6 | 100 | 10–25 | 50 |
-| [Arcane Kryss]({{ "/arcane-weapons/" | relative_url }}#arcane-kryss) | 6 | 100 | 10–25 | 44 |
-| [Angel Bow]({{ "/angel-weapons/" | relative_url }}#angel-bow) | 0 | 250 | 20–20 | 50 |
+| [Arcane Kryss]({{ "/arcane-weapons/" | relative_url }}#arcane-kryss) | 15 | 100 | 10–25 | 44 |
+| [Angel Bow]({{ "/angel-weapons/" | relative_url }}#angel-bow) | 15 | 250 | 20–20 | 50 |
 | [Angel Mace]({{ "/angel-weapons/" | relative_url }}#angel-mace) | 60 | 300 | 20–20 | 36 |
-| [Angel Sword]({{ "/angel-weapons/" | relative_url }}#angel-sword) | 0 | 250 | 20–20 | 32 |
-| [Devil Bow]({{ "/devil-weapons/" | relative_url }}#devil-bow) | 0 | 250 | 20–20 | 50 |
-| [Devil Mace]({{ "/devil-weapons/" | relative_url }}#devil-mace) | 0 | 300 | 20–20 | 36 |
-| [Devil Sword]({{ "/devil-weapons/" | relative_url }}#devil-sword) | 0 | 250 | 20–20 | 32 |
+| [Angel Sword]({{ "/angel-weapons/" | relative_url }}#angel-sword) | 15 | 250 | 20–20 | 32 |
+| [Devil Bow]({{ "/devil-weapons/" | relative_url }}#devil-bow) | 15 | 250 | 20–20 | 50 |
+| [Devil Mace]({{ "/devil-weapons/" | relative_url }}#devil-mace) | 10 | 300 | 20–20 | 36 |
+| [Devil Sword]({{ "/devil-weapons/" | relative_url }}#devil-sword) | 15 | 250 | 20–20 | 32 |
 | [Lightning Elemental Scythe]({{ "/lightning-weapons/" | relative_url }}#lightning-elemental-scythe) | 20 | 400 | 20–20 | 26 |
 | [Air Bow]({{ "/air-elemental/" | relative_url }}#air-bow) | 10 | 100 | 15–15 | 50 |
 | [Air Elemental Kryss]({{ "/air-elemental/" | relative_url }}#air-elemental-kryss) | 10 | 1 | 15–15 | 44 |
 | [Air Elemental Sword]({{ "/air-elemental/" | relative_url }}#air-elemental-sword) | 10 | 150 | 15–15 | 32 |
-| [Acid Kryss]({{ "/acid-weapons/" | relative_url }}#acid-kryss) | 0 | 150 | 10–10 | 60 |
+| [Acid Kryss]({{ "/acid-weapons/" | relative_url }}#acid-kryss) | 10 | 150 | 10–10 | 60 |
 | [Air Elemental Scythe]({{ "/air-elemental/" | relative_url }}#air-elemental-scythe) | 10 | 400 | 10–10 | 38 |
 
 WeaponWear equips a matching weapon from your own backpack and follows the normal STR, Level, ownership and equipment checks. A successful weapon change starts a 2-second WeaponWear cooldown. Repeating the already equipped weapon does not unequip it.

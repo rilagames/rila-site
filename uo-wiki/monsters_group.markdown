@@ -7,7 +7,7 @@ nav_order: 24
 ---
 # Warriors
 
-Rila has ten Warrior variants. The table is sorted by sword and bow base damage.
+Rila has nine Warrior variants. Lord Vlad is listed under [Bosses]({{ '/Bosses/' | relative_url }}). The table is sorted by sword and bow base damage.
 
 ## Warrior variants
 
@@ -20,13 +20,12 @@ Rila has ten Warrior variants. The table is sorted by sword and bow base damage.
 | [Arcane Warrior]({{ '/arcane-warrior/' | relative_url }}) | 24 | 1,750 | 1,000 | 125 | 295 | 2,625 |
 | [Devil Warrior]({{ '/devil-warrior/' | relative_url }}) | 24 | 1,750 | 1,000 | 125 | 295 | 2,625 |
 | [Lightning Warrior]({{ '/lightning-warrior/' | relative_url }}) | 24 | 1,750 | 1,000 | 125 | 295 | 2,625 |
-| [Lord Vlad]({{ '/lord-vlad/' | relative_url }}) | 30 | 35,000 | 1,000 | 125 | 450 | 52,500 |
 | [Vampire Warrior]({{ '/vampire-warrior/' | relative_url }}) | 24 | 1,750 | 1,000 | 125 | 295 | 2,625 |
 | [Air Warrior]({{ '/air-warrior/' | relative_url }}) | 10 | 1,000 | 700 | 115 | 140 | 1,500 |
 
 ## Level requirements
 
-Air Warrior requires **level 10** to attack. Lord Vlad requires **level 30**. The other warriors require **level 24**. The server checks direct attacks, harmful spells, pet attacks and later damage. You cannot use a pet or an underlevel party member to bypass the requirement. The player level cap is **60**.
+Air Warrior requires **level 10** to attack. The other warriors require **level 24**. The server checks direct attacks, harmful spells, pet attacks and later damage. You cannot use a pet or an underlevel party member to bypass the requirement. The player level cap is **60**.
 
 ## Combat and experience
 
@@ -40,4 +39,4 @@ Fire, Earth, Lightning, Acid, Angel, Devil and Arcane Warriors drop **1 fragment
 
 These entries describe the configured warrior catalog. Spawn locations are not published here.
 
-Vampire Warrior can drop Lifeleech Sword and Lord Vlad can drop Scythe of Life Drain. Each has a 5% chance per eligible kill. NPC equipment cannot be worn by players.
+Vampire Warrior has a 5% chance per eligible kill to drop Lifeleech Sword. NPC equipment cannot be worn by players.

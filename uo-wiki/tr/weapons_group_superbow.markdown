@@ -13,6 +13,10 @@ Aşağıdaki değerler güncel Rila Level kurallarını gösterir. Temel hasar; 
 
 Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow veya bolt tüketmez.
 
+## Düşme kaynağı
+
+[Centaur King]({{ '/tr/centaur-king/' | relative_url }}) öldüğünde iki Super Bow’dan en fazla biri düşer. Super Bow **%20**, Evil Super Bow ise çok nadir olarak **%2** ihtimalle düşer.
+
 ## Super Bow
 
 ![Super Bow]({{ '/assets/img/weapons-20261201/i_super_bow.png' | relative_url }})

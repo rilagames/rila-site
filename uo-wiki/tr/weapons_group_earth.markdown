@@ -15,7 +15,7 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 
 ## Düşme kaynağı
 
-Kharzug, the Gilded Colossus öldüğünde altı Earth silahından en fazla biri düşer. Earth Elemental Halberd **%5** ihtimalle düşer. Sword, Kryss, Bow, Mace ve Crossbow’un her birinin düşme ihtimali **%4**.
+[Kharzug, the Gilded Colossus]({{ '/tr/kharzug/' | relative_url }}) öldüğünde altı Earth silahından en fazla biri düşer. Earth Elemental Halberd **%5** ihtimalle düşer. Sword, Kryss, Bow, Mace ve Crossbow’un her birinin düşme ihtimali **%4**.
 
 ## Earth Elemental Sword
 

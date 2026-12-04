@@ -20,7 +20,7 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 | Özellik | Değer |
 |---|---|
 | Temel hasar | 25–25 |
-| Gerekli Level | 0 |
+| Gerekli Level | 20 |
 | Gerekli STR | 175 |
 | Skill | Swordsmanship |
 | El kullanımı | Tek el |
@@ -32,7 +32,7 @@ Başarılı vuruşta kullanıcıya **3 can** kazandırır; maksimum can aşılma
 
 [Vampire Warrior]({{ '/tr/vampire-warrior/' | relative_url }}) öldüğünde bu silah %5 olasılıkla düşer.
 
-Lord Vlad öldüğünde Lifeleech Sword **%20** ihtimalle düşer. Lord Vlad’dan her öldürmede en fazla bir silah düşebilir.
+[Lord Vlad]({{ '/tr/lord-vlad/' | relative_url }}) öldüğünde Lifeleech Sword **%20** ihtimalle düşer. Lord Vlad’dan her öldürmede en fazla bir silah düşebilir.
 
 ## Scythe of Life Drain
 

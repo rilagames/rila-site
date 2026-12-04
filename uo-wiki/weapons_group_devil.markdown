@@ -13,7 +13,7 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 
 ## Drop source
 
-Master Devil can drop at most one Devil weapon per kill. The Devil Bardiche has a **5%** chance to drop. The Heavy Crossbow, Bow, Sword and Mace each have a **5%** chance to drop.
+[Master Devil]({{ '/master-devil/' | relative_url }}) can drop at most one Devil weapon per kill. The Devil Bardiche has a **5%** chance to drop. The Heavy Crossbow, Bow, Sword and Mace each have a **5%** chance to drop.
 
 ## Devil Heavy Crossbow
 
@@ -22,7 +22,7 @@ Master Devil can drop at most one Devil weapon per kill. The Devil Bardiche has 
 | Property | Value |
 |---|---|
 | Base damage | 25–25 |
-| Required Level | 0 |
+| Required Level | 10 |
 | Required STR | 300 |
 | Skill | Archery |
 | Hands | Two-handed |
@@ -45,7 +45,7 @@ Equipment bonuses are removed on unequip and restored when an equipped item is l
 | Property | Value |
 |---|---|
 | Base damage | 20–20 |
-| Required Level | 0 |
+| Required Level | 15 |
 | Required STR | 250 |
 | Skill | Archery |
 | Hands | Two-handed |
@@ -68,7 +68,7 @@ Equipment bonuses are removed on unequip and restored when an equipped item is l
 | Property | Value |
 |---|---|
 | Base damage | 20–20 |
-| Required Level | 0 |
+| Required Level | 15 |
 | Required STR | 250 |
 | Skill | Swordsmanship |
 | Hands | One-handed |
@@ -89,7 +89,7 @@ Equipment bonuses are removed on unequip and restored when an equipped item is l
 | Property | Value |
 |---|---|
 | Base damage | 20–20 |
-| Required Level | 0 |
+| Required Level | 10 |
 | Required STR | 300 |
 | Skill | Macefighting |
 | Hands | One-handed |

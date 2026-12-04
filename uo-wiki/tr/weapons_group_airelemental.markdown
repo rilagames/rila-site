@@ -15,7 +15,7 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 
 ## Düşme kaynağı
 
-Doriath öldüğünde altı Air silahından en fazla biri düşer. Air Elemental Scythe **%5** ihtimalle düşer. Sword, Kryss, Mace, Crossbow ve Air Bow’un her birinin düşme ihtimali **%4**.
+[Doriath]({{ '/tr/doriath/' | relative_url }}) öldüğünde altı Air silahından en fazla biri düşer. Air Elemental Scythe **%5** ihtimalle düşer. Sword, Kryss, Mace, Crossbow ve Air Bow’un her birinin düşme ihtimali **%4**.
 
 ## Air Elemental Sword
 

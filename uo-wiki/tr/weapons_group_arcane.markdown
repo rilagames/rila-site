@@ -15,7 +15,7 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 
 ## Düşme kaynağı
 
-Master Arcane öldüğünde dört Arcane silahından en fazla biri düşer. Arcane Bow, Kryss, Crossbow ve Spear’in her birinin düşme ihtimali **%5**.
+[Master Arcane]({{ '/tr/master-arcane/' | relative_url }}) öldüğünde dört Arcane silahından en fazla biri düşer. Arcane Bow, Kryss, Crossbow ve Spear’in her birinin düşme ihtimali **%5**.
 
 ## Arcane Bow
 
@@ -43,7 +43,7 @@ Kuşanıldığında koşullar uygunsa standart Night Sight verir; aktif etki üs
 | Özellik | Değer |
 |---|---|
 | Temel hasar | 10–25 |
-| Gerekli Level | 6 |
+| Gerekli Level | 15 |
 | Gerekli STR | 100 |
 | Skill | Fencing |
 | El kullanımı | Tek el |
@@ -62,7 +62,7 @@ Kuşanıldığında koşullar uygunsa standart Night Sight verir; aktif etki üs
 | Özellik | Değer |
 |---|---|
 | Temel hasar | 15–30 |
-| Gerekli Level | 6 |
+| Gerekli Level | 15 |
 | Gerekli STR | 100 |
 | Skill | Archery |
 | El kullanımı | Çift el |
@@ -81,7 +81,7 @@ Kuşanıldığında koşullar uygunsa standart Night Sight verir; aktif etki üs
 | Özellik | Değer |
 |---|---|
 | Temel hasar | 15–30 |
-| Gerekli Level | 6 |
+| Gerekli Level | 15 |
 | Gerekli STR | 100 |
 | Skill | Fencing |
 | El kullanımı | Çift el |
