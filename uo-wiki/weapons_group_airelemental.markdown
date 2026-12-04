@@ -79,7 +79,7 @@ Successful hits play the Air sound and particle effect.
 | Required STR | 100 |
 | Skill | Archery |
 | Hands | Two-handed |
-| Speed rating | 36 |
+| Speed rating | 50 |
 | Weight | 0.1 |
 | Durability | Unlimited |
 
@@ -117,7 +117,7 @@ Successful hits play the Air sound and particle effect.
 | Required STR | 75 |
 | Skill | Archery |
 | Hands | Two-handed |
-| Speed rating | 26 |
+| Speed rating | 50 |
 | Weight | 5.0 |
 | Durability | Unlimited |
 

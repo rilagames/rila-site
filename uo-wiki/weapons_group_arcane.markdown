@@ -22,7 +22,7 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 | Required STR | 100 |
 | Skill | Archery |
 | Hands | Two-handed |
-| Speed rating | 36 |
+| Speed rating | 50 |
 | Weight | 0.1 |
 | Durability | Unlimited |
 

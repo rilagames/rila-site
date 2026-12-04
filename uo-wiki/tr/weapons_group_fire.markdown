@@ -58,7 +58,7 @@ Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) ekleni
 | Gerekli STR | 250 |
 | Skill | Archery |
 | El kullanımı | Çift el |
-| Hız değeri | 36 |
+| Hız değeri | 50 |
 | Ağırlık | 0.1 |
 | Dayanıklılık | Sınırsız |
 
@@ -109,7 +109,7 @@ Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) ekleni
 | Gerekli STR | 75 |
 | Skill | Archery |
 | El kullanımı | Çift el |
-| Hız değeri | 26 |
+| Hız değeri | 50 |
 | Ağırlık | 1.5 |
 | Dayanıklılık | Sınırsız |
 

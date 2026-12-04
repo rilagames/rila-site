@@ -22,7 +22,7 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 | Required STR | 75 |
 | Skill | Archery |
 | Hands | Two-handed |
-| Speed rating | 26 |
+| Speed rating | 50 |
 | Weight | 1 |
 | Durability | Unlimited |
 
@@ -39,7 +39,7 @@ Can hit only uncontrolled, unsummoned NPC creatures. Player characters, pets and
 | Required STR | 30 |
 | Skill | Archery |
 | Hands | Two-handed |
-| Speed rating | 30 |
+| Speed rating | 50 |
 | Weight | 1 |
 | Durability | Unlimited |
 

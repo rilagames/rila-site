@@ -24,7 +24,7 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 | Gerekli STR | 75 |
 | Skill | Archery |
 | El kullanımı | Çift el |
-| Hız değeri | 26 |
+| Hız değeri | 50 |
 | Ağırlık | 1 |
 | Dayanıklılık | Sınırsız |
 
@@ -41,7 +41,7 @@ Yalnız evcil ve summon olmayan NPC yaratıklara vurur. Oyuncular, petler ve sum
 | Gerekli STR | 30 |
 | Skill | Archery |
 | El kullanımı | Çift el |
-| Hız değeri | 30 |
+| Hız değeri | 50 |
 | Ağırlık | 1 |
 | Dayanıklılık | Sınırsız |
 

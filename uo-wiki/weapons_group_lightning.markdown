@@ -56,7 +56,7 @@ A successful hit adds **20% of the damage dealt**, rounded down, unless the targ
 | Required STR | 250 |
 | Skill | Archery |
 | Hands | Two-handed |
-| Speed rating | 36 |
+| Speed rating | 50 |
 | Weight | 0.1 |
 | Durability | Unlimited |
 
@@ -107,7 +107,7 @@ A successful hit adds **20% of the damage dealt**, rounded down, unless the targ
 | Required STR | 75 |
 | Skill | Archery |
 | Hands | Two-handed |
-| Speed rating | 26 |
+| Speed rating | 50 |
 | Weight | 1.5 |
 | Durability | Unlimited |
 

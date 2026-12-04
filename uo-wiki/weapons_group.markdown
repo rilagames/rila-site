@@ -16,6 +16,8 @@ In PvP, every full 10 Armor Rating reduces a normal weapon hit by 2 damage once 
 
 Player weapon hits against NPCs get a 2× damage multiplier before defenses. A player’s Perfect Shot also deals twice its PvP damage against NPC targets.
 
+All bows and crossbows use the Elven Bow’s speed rating of 50. This includes standard, Heavy and Repeating Crossbows, Water Elemental Crossbow and Super xBow. At 100 Dexterity while stationary, a shot releases after about 1.1 seconds and the interval between shots is 1.8 seconds.
+
 - [Earth Weapons]({{ "/earth-weapons/" | relative_url }}): 6
 - [Fire Weapons]({{ "/fire-weapons/" | relative_url }}): 6
 - [Lightning Weapons]({{ "/lightning-weapons/" | relative_url }}): 6
@@ -33,42 +35,42 @@ Sorted by maximum base damage, then minimum base damage, highest first. Select a
 
 | Weapon | Required Level | Required STR | Base damage | Speed |
 |---|---:|---:|---:|---:|
-| [Earth Elemental Crossbow]({{ "/earth-weapons/" | relative_url }}#earth-elemental-crossbow) | 40 | 75 | 50–50 | 26 |
-| [Fire Elemental Crossbow]({{ "/fire-weapons/" | relative_url }}#fire-elemental-crossbow) | 40 | 75 | 50–50 | 26 |
+| [Earth Elemental Crossbow]({{ "/earth-weapons/" | relative_url }}#earth-elemental-crossbow) | 40 | 75 | 50–50 | 50 |
+| [Fire Elemental Crossbow]({{ "/fire-weapons/" | relative_url }}#fire-elemental-crossbow) | 40 | 75 | 50–50 | 50 |
 | [Earth Elemental Mace]({{ "/earth-weapons/" | relative_url }}#earth-elemental-mace) | 40 | 400 | 45–45 | 32 |
-| [Evil Super Bow]({{ "/super-bows/" | relative_url }}#evil-super-bow) | 36 | 30 | 45–45 | 30 |
+| [Evil Super Bow]({{ "/super-bows/" | relative_url }}#evil-super-bow) | 36 | 30 | 45–45 | 50 |
 | [Fire Elemental Mace]({{ "/fire-weapons/" | relative_url }}#fire-elemental-mace) | 40 | 400 | 45–45 | 32 |
-| [Lightning Elemental Crossbow]({{ "/lightning-weapons/" | relative_url }}#lightning-elemental-crossbow) | 20 | 75 | 40–40 | 26 |
-| [Earth Elemental Bow]({{ "/earth-weapons/" | relative_url }}#earth-elemental-bow) | 40 | 250 | 35–35 | 36 |
+| [Lightning Elemental Crossbow]({{ "/lightning-weapons/" | relative_url }}#lightning-elemental-crossbow) | 20 | 75 | 40–40 | 50 |
+| [Earth Elemental Bow]({{ "/earth-weapons/" | relative_url }}#earth-elemental-bow) | 40 | 250 | 35–35 | 50 |
 | [Earth Elemental Kryss]({{ "/earth-weapons/" | relative_url }}#earth-elemental-kryss) | 40 | 150 | 35–35 | 44 |
 | [Earth Elemental Sword]({{ "/earth-weapons/" | relative_url }}#earth-elemental-sword) | 40 | 150 | 35–35 | 32 |
-| [Fire Elemental Bow]({{ "/fire-weapons/" | relative_url }}#fire-elemental-bow) | 40 | 250 | 35–35 | 36 |
+| [Fire Elemental Bow]({{ "/fire-weapons/" | relative_url }}#fire-elemental-bow) | 40 | 250 | 35–35 | 50 |
 | [Fire Elemental Kryss]({{ "/fire-weapons/" | relative_url }}#fire-elemental-kryss) | 40 | 150 | 35–35 | 44 |
 | [Fire Elemental Sword]({{ "/fire-weapons/" | relative_url }}#fire-elemental-sword) | 40 | 150 | 35–35 | 32 |
 | [Lightning Elemental Mace]({{ "/lightning-weapons/" | relative_url }}#lightning-elemental-mace) | 20 | 400 | 35–35 | 32 |
-| [Air Elemental Crossbow]({{ "/air-elemental/" | relative_url }}#air-elemental-crossbow) | 10 | 75 | 30–30 | 26 |
+| [Air Elemental Crossbow]({{ "/air-elemental/" | relative_url }}#air-elemental-crossbow) | 10 | 75 | 30–30 | 50 |
 | [Angel Bardiche]({{ "/angel-weapons/" | relative_url }}#angel-bardiche) | 18 | 400 | 30–30 | 28 |
 | [Devil Bardiche]({{ "/devil-weapons/" | relative_url }}#devil-bardiche) | 18 | 400 | 30–30 | 28 |
 | [Earth Elemental Halberd]({{ "/earth-weapons/" | relative_url }}#earth-elemental-halberd) | 40 | 400 | 30–30 | 26 |
 | [Fire Elemental Scythe]({{ "/fire-weapons/" | relative_url }}#fire-elemental-scythe) | 40 | 400 | 30–30 | 26 |
 | [Scythe of Life Drain]({{ "/lifedrain-weapons/" | relative_url }}#scythe-of-life-drain) | 40 | 300 | 30–30 | 38 |
-| [Super Bow]({{ "/super-bows/" | relative_url }}#super-bow) | 27 | 75 | 30–30 | 26 |
+| [Super Bow]({{ "/super-bows/" | relative_url }}#super-bow) | 27 | 75 | 30–30 | 50 |
 | [Air Elemental Mace]({{ "/air-elemental/" | relative_url }}#air-elemental-mace) | 10 | 400 | 25–25 | 32 |
-| [Angel Heavy Crossbow]({{ "/angel-weapons/" | relative_url }}#angel-heavy-crossbow) | 0 | 300 | 25–25 | 35 |
-| [Devil Heavy Crossbow]({{ "/devil-weapons/" | relative_url }}#devil-heavy-crossbow) | 0 | 300 | 25–25 | 35 |
+| [Angel Heavy Crossbow]({{ "/angel-weapons/" | relative_url }}#angel-heavy-crossbow) | 0 | 300 | 25–25 | 50 |
+| [Devil Heavy Crossbow]({{ "/devil-weapons/" | relative_url }}#devil-heavy-crossbow) | 0 | 300 | 25–25 | 50 |
 | [Lifeleech Sword]({{ "/lifedrain-weapons/" | relative_url }}#lifeleech-sword) | 0 | 175 | 25–25 | 32 |
-| [Lightning Elemental Bow]({{ "/lightning-weapons/" | relative_url }}#lightning-elemental-bow) | 20 | 250 | 25–25 | 36 |
+| [Lightning Elemental Bow]({{ "/lightning-weapons/" | relative_url }}#lightning-elemental-bow) | 20 | 250 | 25–25 | 50 |
 | [Lightning Elemental Kryss]({{ "/lightning-weapons/" | relative_url }}#lightning-elemental-kryss) | 20 | 150 | 25–25 | 44 |
 | [Lightning Elemental Sword]({{ "/lightning-weapons/" | relative_url }}#lightning-elemental-sword) | 20 | 250 | 25–25 | 32 |
-| [Arcane Bow]({{ "/arcane-weapons/" | relative_url }}#arcane-bow) | 6 | 100 | 10–25 | 36 |
-| [Angel Bow]({{ "/angel-weapons/" | relative_url }}#angel-bow) | 0 | 250 | 20–20 | 35 |
+| [Arcane Bow]({{ "/arcane-weapons/" | relative_url }}#arcane-bow) | 6 | 100 | 10–25 | 50 |
+| [Angel Bow]({{ "/angel-weapons/" | relative_url }}#angel-bow) | 0 | 250 | 20–20 | 50 |
 | [Angel Mace]({{ "/angel-weapons/" | relative_url }}#angel-mace) | 60 | 300 | 20–20 | 36 |
 | [Angel Sword]({{ "/angel-weapons/" | relative_url }}#angel-sword) | 0 | 250 | 20–20 | 32 |
-| [Devil Bow]({{ "/devil-weapons/" | relative_url }}#devil-bow) | 0 | 250 | 20–20 | 35 |
+| [Devil Bow]({{ "/devil-weapons/" | relative_url }}#devil-bow) | 0 | 250 | 20–20 | 50 |
 | [Devil Mace]({{ "/devil-weapons/" | relative_url }}#devil-mace) | 0 | 300 | 20–20 | 36 |
 | [Devil Sword]({{ "/devil-weapons/" | relative_url }}#devil-sword) | 0 | 250 | 20–20 | 32 |
 | [Lightning Elemental Scythe]({{ "/lightning-weapons/" | relative_url }}#lightning-elemental-scythe) | 20 | 400 | 20–20 | 26 |
-| [Air Bow]({{ "/air-elemental/" | relative_url }}#air-bow) | 10 | 100 | 15–15 | 36 |
+| [Air Bow]({{ "/air-elemental/" | relative_url }}#air-bow) | 10 | 100 | 15–15 | 50 |
 | [Air Elemental Kryss]({{ "/air-elemental/" | relative_url }}#air-elemental-kryss) | 10 | 1 | 15–15 | 44 |
 | [Air Elemental Sword]({{ "/air-elemental/" | relative_url }}#air-elemental-sword) | 10 | 150 | 15–15 | 32 |
 | [Acid Kryss]({{ "/acid-weapons/" | relative_url }}#acid-kryss) | 0 | 150 | 10–10 | 60 |

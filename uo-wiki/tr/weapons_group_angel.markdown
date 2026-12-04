@@ -24,7 +24,7 @@ Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow 
 | Gerekli STR | 300 |
 | Skill | Archery |
 | El kullanımı | Çift el |
-| Hız değeri | 35 |
+| Hız değeri | 50 |
 | Ağırlık | 5.0 |
 | Dayanıklılık | Sınırsız |
 
@@ -47,7 +47,7 @@ Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt y
 | Gerekli STR | 250 |
 | Skill | Archery |
 | El kullanımı | Çift el |
-| Hız değeri | 35 |
+| Hız değeri | 50 |
 | Ağırlık | 0.5 |
 | Dayanıklılık | Sınırsız |
 

@@ -81,7 +81,7 @@ Başarılı vuruşta Air ses ve parçacık efekti oynar.
 | Gerekli STR | 100 |
 | Skill | Archery |
 | El kullanımı | Çift el |
-| Hız değeri | 36 |
+| Hız değeri | 50 |
 | Ağırlık | 0.1 |
 | Dayanıklılık | Sınırsız |
 
@@ -119,7 +119,7 @@ Başarılı vuruşta Air ses ve parçacık efekti oynar.
 | Gerekli STR | 75 |
 | Skill | Archery |
 | El kullanımı | Çift el |
-| Hız değeri | 26 |
+| Hız değeri | 50 |
 | Ağırlık | 5.0 |
 | Dayanıklılık | Sınırsız |
 
