@@ -8,7 +8,7 @@ nav_order: 21
 
 # Weapons
 
-The current special catalog has **40 weapons in 10 families**. WeaponWear selects these 40 weapons; it does not include normal or magical weapons.
+The current special catalog has **43 weapons in 10 families**. WeaponWear selects these 43 weapons; it does not include normal or magical weapons.
 
 Values below describe the current Rila level ruleset. Base damage precedes combat skill calculations, target defenses and special effects. STR is the equipment requirement. Speed is a weapon rating, not attacks per second; DEX changes the actual interval.
 
@@ -27,7 +27,7 @@ All bows and crossbows use the Elven Bow’s speed rating of 50. This includes s
 - [Air Elemental Weapons]({{ "/air-elemental/" | relative_url }}): 6
 - [Angel Weapons]({{ "/angel-weapons/" | relative_url }}): 5
 - [Devil Weapons]({{ "/devil-weapons/" | relative_url }}): 5
-- [Arcane Weapons]({{ "/arcane-weapons/" | relative_url }}): 1
+- [Arcane Weapons]({{ "/arcane-weapons/" | relative_url }}): 4
 - [Life Drain Weapons]({{ "/lifedrain-weapons/" | relative_url }}): 2
 - [Super Bows]({{ "/super-bows/" | relative_url }}): 2
 
@@ -57,6 +57,8 @@ Sorted by maximum base damage, then minimum base damage, highest first. Select a
 | [Fire Elemental Scythe]({{ "/fire-weapons/" | relative_url }}#fire-elemental-scythe) | 40 | 400 | 30–30 | 26 |
 | [Scythe of Life Drain]({{ "/lifedrain-weapons/" | relative_url }}#scythe-of-life-drain) | 40 | 300 | 30–30 | 38 |
 | [Super Bow]({{ "/super-bows/" | relative_url }}#super-bow) | 27 | 75 | 30–30 | 50 |
+| [Arcane Crossbow]({{ "/arcane-weapons/" | relative_url }}#arcane-crossbow) | 6 | 100 | 15–30 | 50 |
+| [Arcane Spear]({{ "/arcane-weapons/" | relative_url }}#arcane-spear) | 6 | 100 | 15–30 | 26 |
 | [Air Elemental Mace]({{ "/air-elemental/" | relative_url }}#air-elemental-mace) | 10 | 400 | 25–25 | 32 |
 | [Angel Heavy Crossbow]({{ "/angel-weapons/" | relative_url }}#angel-heavy-crossbow) | 0 | 300 | 25–25 | 50 |
 | [Devil Heavy Crossbow]({{ "/devil-weapons/" | relative_url }}#devil-heavy-crossbow) | 0 | 300 | 25–25 | 50 |
@@ -65,6 +67,7 @@ Sorted by maximum base damage, then minimum base damage, highest first. Select a
 | [Lightning Elemental Kryss]({{ "/lightning-weapons/" | relative_url }}#lightning-elemental-kryss) | 20 | 150 | 25–25 | 44 |
 | [Lightning Elemental Sword]({{ "/lightning-weapons/" | relative_url }}#lightning-elemental-sword) | 20 | 250 | 25–25 | 32 |
 | [Arcane Bow]({{ "/arcane-weapons/" | relative_url }}#arcane-bow) | 6 | 100 | 10–25 | 50 |
+| [Arcane Kryss]({{ "/arcane-weapons/" | relative_url }}#arcane-kryss) | 6 | 100 | 10–25 | 44 |
 | [Angel Bow]({{ "/angel-weapons/" | relative_url }}#angel-bow) | 0 | 250 | 20–20 | 50 |
 | [Angel Mace]({{ "/angel-weapons/" | relative_url }}#angel-mace) | 60 | 300 | 20–20 | 36 |
 | [Angel Sword]({{ "/angel-weapons/" | relative_url }}#angel-sword) | 0 | 250 | 20–20 | 32 |

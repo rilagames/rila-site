@@ -10,7 +10,7 @@ original_url: /Weapons/
 
 # Silahlar
 
-Güncel özel katalog **10 ailede 40 silah** içerir. WeaponWear bu 40 silahı seçer; normal ve magical silahlar bu listede bulunmaz.
+Güncel özel katalog **10 ailede 43 silah** içerir. WeaponWear bu 43 silahı seçer; normal ve magical silahlar bu listede bulunmaz.
 
 Aşağıdaki değerler güncel Rila Level kurallarını gösterir. Temel hasar; savaş skill hesaplamaları, hedef savunması ve özel etkilerden önceki değerdir. STR, kuşanma gereksinimidir. Hız bir silah değeridir, saniyedeki saldırı sayısı değildir; gerçek aralığı DEX değiştirir.
 
@@ -29,7 +29,7 @@ Tüm bow ve crossbow’lar Elven Bow ile aynı 50 hız değerini kullanır. Bu k
 - [Air Elemental Weapons]({{ "/tr/air-elemental/" | relative_url }}): 6
 - [Angel Weapons]({{ "/tr/angel-weapons/" | relative_url }}): 5
 - [Devil Weapons]({{ "/tr/devil-weapons/" | relative_url }}): 5
-- [Arcane Weapons]({{ "/tr/arcane-weapons/" | relative_url }}): 1
+- [Arcane Weapons]({{ "/tr/arcane-weapons/" | relative_url }}): 4
 - [Life Drain Weapons]({{ "/tr/lifedrain-weapons/" | relative_url }}): 2
 - [Super Bows]({{ "/tr/super-bows/" | relative_url }}): 2
 
@@ -59,6 +59,8 @@ Silahlar önce azami, sonra asgari temel hasara göre yüksekten düşüğe sır
 | [Fire Elemental Scythe]({{ "/tr/fire-weapons/" | relative_url }}#fire-elemental-scythe) | 40 | 400 | 30–30 | 26 |
 | [Scythe of Life Drain]({{ "/tr/lifedrain-weapons/" | relative_url }}#scythe-of-life-drain) | 40 | 300 | 30–30 | 38 |
 | [Super Bow]({{ "/tr/super-bows/" | relative_url }}#super-bow) | 27 | 75 | 30–30 | 50 |
+| [Arcane Crossbow]({{ "/tr/arcane-weapons/" | relative_url }}#arcane-crossbow) | 6 | 100 | 15–30 | 50 |
+| [Arcane Spear]({{ "/tr/arcane-weapons/" | relative_url }}#arcane-spear) | 6 | 100 | 15–30 | 26 |
 | [Air Elemental Mace]({{ "/tr/air-elemental/" | relative_url }}#air-elemental-mace) | 10 | 400 | 25–25 | 32 |
 | [Angel Heavy Crossbow]({{ "/tr/angel-weapons/" | relative_url }}#angel-heavy-crossbow) | 0 | 300 | 25–25 | 50 |
 | [Devil Heavy Crossbow]({{ "/tr/devil-weapons/" | relative_url }}#devil-heavy-crossbow) | 0 | 300 | 25–25 | 50 |
@@ -67,6 +69,7 @@ Silahlar önce azami, sonra asgari temel hasara göre yüksekten düşüğe sır
 | [Lightning Elemental Kryss]({{ "/tr/lightning-weapons/" | relative_url }}#lightning-elemental-kryss) | 20 | 150 | 25–25 | 44 |
 | [Lightning Elemental Sword]({{ "/tr/lightning-weapons/" | relative_url }}#lightning-elemental-sword) | 20 | 250 | 25–25 | 32 |
 | [Arcane Bow]({{ "/tr/arcane-weapons/" | relative_url }}#arcane-bow) | 6 | 100 | 10–25 | 50 |
+| [Arcane Kryss]({{ "/tr/arcane-weapons/" | relative_url }}#arcane-kryss) | 6 | 100 | 10–25 | 44 |
 | [Angel Bow]({{ "/tr/angel-weapons/" | relative_url }}#angel-bow) | 0 | 250 | 20–20 | 50 |
 | [Angel Mace]({{ "/tr/angel-weapons/" | relative_url }}#angel-mace) | 60 | 300 | 20–20 | 36 |
 | [Angel Sword]({{ "/tr/angel-weapons/" | relative_url }}#angel-sword) | 0 | 250 | 20–20 | 32 |
