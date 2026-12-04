@@ -23,7 +23,7 @@ permalink: /tr/
   <title>{{ page.title }}</title>
   <link rel="icon" type="image/webp" href="{{ '/assets/imgs/rila-logo-bronze.webp' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/rila.css' | relative_url }}?v=20261128-i18n">
-  <script src="{{ '/assets/js/hero-slideshow.js' | relative_url }}?v=20261128-i18n" defer></script>
+  <script src="{{ '/assets/js/hero-slideshow.js' | relative_url }}?v=20261204-dots" defer></script>
   <link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
   <link rel="alternate" hreflang="tr" href="{{ tr_url | absolute_url }}">
   <script src="{{ '/assets/js/site-language.js' | relative_url }}?v=20261128-i18n" defer></script>
@@ -41,20 +41,16 @@ permalink: /tr/
       <div class="hero-shade" aria-hidden="true"></div>
       <div class="hero-copy">
         <p class="eyebrow"><span class="small-cross" aria-hidden="true">✦</span> Ultima Online Level sunucusu</p>
-        <h1 id="hero-title">Ultima Online.<br><em>Rila'da yolculuğun.</em></h1>
+        <h1 id="hero-title">Rila Ultima Online<br><em>Yepyeni Bir Deneyim</em></h1>
         <p class="hero-description">60 Level. Keşfedilecek bir dünya. Ustalıkla kullanacağın ekipmanlar.<br class="desktop-break"> Karakterini geliştir, ava birlikte çık ve sıradaki mücadeleni keşfet.</p>
         <div class="hero-actions"><a class="button" href="{{ '/wiki/tr/new-player-helper/' | relative_url }}">Yolculuğa Başla →</a><a class="text-link" href="{{ '/wiki/tr/' | relative_url }}">Rehberi İncele <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
-        <p class="hero-note">Karakter gelişimi. Birlikte avlar. Kalıcı bir dünya.</p>
       </div>
       <div class="hero-controls" hidden>
-        <button class="hero-arrow" type="button" data-hero-prev aria-label="{{ ui.previous_slide }}">&#8249;</button>
         <div class="hero-dots" role="group" aria-label="{{ ui.background_slides }}">
           <button type="button" data-hero-dot="0" aria-label="{{ ui.show_slide }} 1" aria-pressed="true"></button>
           <button type="button" data-hero-dot="1" aria-label="{{ ui.show_slide }} 2" aria-pressed="false"></button>
           <button type="button" data-hero-dot="2" aria-label="{{ ui.show_slide }} 3" aria-pressed="false"></button>
         </div>
-        <button class="hero-arrow" type="button" data-hero-next aria-label="{{ ui.next_slide }}">&#8250;</button>
-        <button class="hero-pause" type="button" data-hero-pause data-play-label="{{ ui.play }}" data-pause-label="{{ ui.pause }}" aria-pressed="false">{{ ui.pause }}</button>
       </div>
     </section>
     <div class="world-strip"><div class="wrap strip-inner pvp-summary-strip"><span>Çevrimiçi Oyuncu: <b>&mdash;</b></span><span>Durum: <b>Geliştirme Aşamasında</b></span><span>Ruleset: <b>Level</b></span><span>Maximum Level: <b>60</b></span></div></div>
