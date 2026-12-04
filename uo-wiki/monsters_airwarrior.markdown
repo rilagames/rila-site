@@ -24,6 +24,7 @@ You may attack at **level 10 or higher**; you do not need to be above that level
 
 ## Fighting the warrior
 
+- This warrior is a red-named PK NPC. It can attack first if you enter its detection range.
 - Within two tiles, it uses a sword and shield. Farther away, it switches to a bow.
 - After taking damage from farther than one tile, it may teleport to its attacker. This requires the same map, line of sight, a valid destination and a distance of at most 12 tiles. Teleporting cannot occur more often than once every two seconds.
 - The 115 damage value is the weapon's base value. It is not a promise that every hit removes exactly 115 health.

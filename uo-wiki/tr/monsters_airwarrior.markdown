@@ -27,6 +27,7 @@ Air Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shield
 
 ## Warrior ile Savaş
 
+- Kırmızı isimli bir PK NPC’dir. Hedef menziline girersen ilk saldırıyı yapabilir.
 - İki tile içinde sword ve shield kullanır. Daha uzakta bow’a geçer.
 - Bir tile’dan uzaktan hasar aldığında saldırgana teleport olabilir. Aynı haritada olmak, görüş hattı, geçerli varış noktası ve en fazla 12 tile mesafe gerekir. Teleport en sık iki saniyede bir gerçekleşebilir.
 - 115 hasar değeri weaponın temel değeridir; her vuruşun tam 115 can eksilteceği anlamına gelmez.
