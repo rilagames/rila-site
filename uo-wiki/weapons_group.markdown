@@ -16,6 +16,8 @@ In PvP, every full 10 Armor Rating reduces a normal weapon hit by 2 damage once 
 
 Player weapon hits against NPCs get a 2× damage multiplier before defenses. A player’s Perfect Shot also deals twice its PvP damage against NPC targets.
 
+All standard and special bows and crossbows, including Super Bow and Evil Super Bow, fire without arrows or bolts. Missed shots do not drop ammunition.
+
 All bows and crossbows use the Elven Bow’s speed rating of 50. This includes standard, Heavy and Repeating Crossbows, the four active Elemental Crossbows, and the Super Bow family. At 100 Dexterity while stationary, a shot releases after about 1.1 seconds and the interval between shots is 1.8 seconds.
 
 - [Earth Weapons]({{ "/earth-weapons/" | relative_url }}): 6

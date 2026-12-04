@@ -18,7 +18,9 @@ PvP’de hedefin Armor Rating değeri en az 24 ise her tam 10 AR, normal silah v
 
 Oyuncuların normal silah vuruşları NPC hedeflere karşı savunma hesabından önce 2× hasar alır. Oyuncunun Perfect Shot vuruşu da NPC hedefe karşı 2× PvP Perfect Shot hasarı verir.
 
-Tüm bow ve crossbow’lar Elven Bow ile aynı 50 hız değerini kullanır. Bu kural standart, Heavy ve Repeating Crossbow’ları, dört aktif Elemental Crossbow’u ve Super Bow ailesini da kapsar. 100 DEX’te yerinde dururken ok veya bolt yaklaşık 1,1 saniyede bırakılır ve atış aralığı 1,8 saniyedir.
+Standart ve özel tüm bow ve crossbow’lar, Super Bow ve Evil Super Bow dahil, ok veya bolt gerektirmeden ateş eder. İsabetsiz atışlar yere mühimmat bırakmaz.
+
+Tüm bow ve crossbow’lar Elven Bow ile aynı 50 hız değerini kullanır. Bu kural standart, Heavy ve Repeating Crossbow’ları, dört aktif Elemental Crossbow’u ve Super Bow ailesini de kapsar. 100 DEX’te yerinde dururken ok veya bolt yaklaşık 1,1 saniyede bırakılır ve atış aralığı 1,8 saniyedir.
 
 - [Earth Weapons]({{ "/tr/earth-weapons/" | relative_url }}): 6
 - [Fire Weapons]({{ "/tr/fire-weapons/" | relative_url }}): 6
