@@ -17,6 +17,7 @@ Kırmızı isimli bir PK NPC’dir. Hedef menziline girersen ilk saldırıyı ya
 |---|---:|
 | Saldırı için minimum Level | 24 |
 | Can | 1,750 |
+| Altın ganimeti | 2.625 |
 | STR | 1000 |
 | DEX | 1000 |
 | INT | 300 |

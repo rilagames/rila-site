@@ -18,6 +18,7 @@ Fire Warrior is one of Rila's ten warrior variants. It uses a sword and shield a
 |---|---:|
 | Minimum player level to attack | 24 |
 | Health | 1,750 |
+| Gold loot | 2,625 |
 | STR | 1,000 |
 | DEX | 1,000 |
 | INT | 300 |

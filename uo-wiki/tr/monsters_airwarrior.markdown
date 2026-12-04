@@ -17,6 +17,7 @@ Air Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shield
 | --- | ---: |
 | Saldırı için minimum Level | 10 |
 | Can | 1,000 |
+| Altın ganimeti | 1.500 |
 | STR | 700 |
 | DEX | 700 |
 | INT | 300 |

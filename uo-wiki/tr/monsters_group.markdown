@@ -14,18 +14,18 @@ Rila’da on Warrior türü var. Tablo, sword ve bow temel hasarına göre sıra
 
 ## Warrior Türleri
 
-| Warrior | Gerekli oyuncu Level değeri | Can | STR | Sword / Bow Temel Hasarı | Toplam Kill XP |
-| --- | ---: | ---: | ---: | ---: |---:|
-| [Earth Warrior]({{ '/tr/earth-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 135 | 295 |
-| [Fire Warrior]({{ '/tr/fire-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 135 | 295 |
-| [Acid Warrior]({{ '/tr/acid-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
-| [Angel Warrior]({{ '/tr/angel-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 345 |
-| [Arcane Warrior]({{ '/tr/arcane-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
-| [Devil Warrior]({{ '/tr/devil-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
-| [Lightning Warrior]({{ '/tr/lightning-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
-| [Lord Vlad]({{ '/tr/lord-vlad/' | relative_url }}) | 30 | 3,000 | 1,000 | 125 | 450 |
-| [Vampire Warrior]({{ '/tr/vampire-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
-| [Air Warrior]({{ '/tr/air-warrior/' | relative_url }}) | 10 | 2,000 | 700 | 115 | 140 |
+| Warrior | Gerekli oyuncu Level değeri | Can | STR | Sword / Bow Temel Hasarı | Toplam Kill XP | Altın ganimeti |
+| --- | ---: | ---: | ---: | ---: |---:| ---: |
+| [Earth Warrior]({{ '/tr/earth-warrior/' | relative_url }}) | 24 | 1.750 | 1,000 | 135 | 295 | 2.625 |
+| [Fire Warrior]({{ '/tr/fire-warrior/' | relative_url }}) | 24 | 1.750 | 1,000 | 135 | 295 | 2.625 |
+| [Acid Warrior]({{ '/tr/acid-warrior/' | relative_url }}) | 24 | 1.750 | 1,000 | 125 | 295 | 2.625 |
+| [Angel Warrior]({{ '/tr/angel-warrior/' | relative_url }}) | 24 | 1.750 | 1,000 | 125 | 345 | 2.625 |
+| [Arcane Warrior]({{ '/tr/arcane-warrior/' | relative_url }}) | 24 | 1.750 | 1,000 | 125 | 295 | 2.625 |
+| [Devil Warrior]({{ '/tr/devil-warrior/' | relative_url }}) | 24 | 1.750 | 1,000 | 125 | 295 | 2.625 |
+| [Lightning Warrior]({{ '/tr/lightning-warrior/' | relative_url }}) | 24 | 1.750 | 1,000 | 125 | 295 | 2.625 |
+| [Lord Vlad]({{ '/tr/lord-vlad/' | relative_url }}) | 30 | 35.000 | 1,000 | 125 | 450 | 52.500 |
+| [Vampire Warrior]({{ '/tr/vampire-warrior/' | relative_url }}) | 24 | 1.750 | 1,000 | 125 | 295 | 2.625 |
+| [Air Warrior]({{ '/tr/air-warrior/' | relative_url }}) | 10 | 1.000 | 700 | 115 | 140 | 1.500 |
 
 ## Level Gereksinimleri
 

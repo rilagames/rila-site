@@ -11,18 +11,18 @@ Rila has ten Warrior variants. The table is sorted by sword and bow base damage.
 
 ## Warrior variants
 
-| Warrior | Required player level | Health | STR | Sword / Bow Base Damage | Total kill XP |
-|---|---:|---:|---:|---:|---:|
-| [Earth Warrior]({{ '/earth-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 135 | 295 |
-| [Fire Warrior]({{ '/fire-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 135 | 295 |
-| [Acid Warrior]({{ '/acid-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
-| [Angel Warrior]({{ '/angel-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 345 |
-| [Arcane Warrior]({{ '/arcane-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
-| [Devil Warrior]({{ '/devil-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
-| [Lightning Warrior]({{ '/lightning-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
-| [Lord Vlad]({{ '/lord-vlad/' | relative_url }}) | 30 | 3,000 | 1,000 | 125 | 450 |
-| [Vampire Warrior]({{ '/vampire-warrior/' | relative_url }}) | 24 | 3,500 | 1,000 | 125 | 295 |
-| [Air Warrior]({{ '/air-warrior/' | relative_url }}) | 10 | 2,000 | 700 | 115 | 140 |
+| Warrior | Required player level | Health | STR | Sword / Bow Base Damage | Total kill XP | Gold loot |
+|---|---:|---:|---:|---:|---:| ---: |
+| [Earth Warrior]({{ '/earth-warrior/' | relative_url }}) | 24 | 1,750 | 1,000 | 135 | 295 | 2,625 |
+| [Fire Warrior]({{ '/fire-warrior/' | relative_url }}) | 24 | 1,750 | 1,000 | 135 | 295 | 2,625 |
+| [Acid Warrior]({{ '/acid-warrior/' | relative_url }}) | 24 | 1,750 | 1,000 | 125 | 295 | 2,625 |
+| [Angel Warrior]({{ '/angel-warrior/' | relative_url }}) | 24 | 1,750 | 1,000 | 125 | 345 | 2,625 |
+| [Arcane Warrior]({{ '/arcane-warrior/' | relative_url }}) | 24 | 1,750 | 1,000 | 125 | 295 | 2,625 |
+| [Devil Warrior]({{ '/devil-warrior/' | relative_url }}) | 24 | 1,750 | 1,000 | 125 | 295 | 2,625 |
+| [Lightning Warrior]({{ '/lightning-warrior/' | relative_url }}) | 24 | 1,750 | 1,000 | 125 | 295 | 2,625 |
+| [Lord Vlad]({{ '/lord-vlad/' | relative_url }}) | 30 | 35,000 | 1,000 | 125 | 450 | 52,500 |
+| [Vampire Warrior]({{ '/vampire-warrior/' | relative_url }}) | 24 | 1,750 | 1,000 | 125 | 295 | 2,625 |
+| [Air Warrior]({{ '/air-warrior/' | relative_url }}) | 10 | 1,000 | 700 | 115 | 140 | 1,500 |
 
 ## Level requirements
 

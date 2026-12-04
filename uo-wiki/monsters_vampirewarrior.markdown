@@ -15,6 +15,7 @@ It uses a sword and shield within two tiles and switches to a bow farther away. 
 |---|---:|
 | Minimum player level to attack | 24 |
 | Health | 1,750 |
+| Gold loot | 2,625 |
 | STR | 1000 |
 | DEX | 1000 |
 | INT | 300 |

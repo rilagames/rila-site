@@ -21,6 +21,7 @@ Lightning Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve 
 | --- | ---: |
 | Saldırı için minimum Level | 24 |
 | Can | 1,750 |
+| Altın ganimeti | 2.625 |
 | STR | 1,000 |
 | DEX | 1,000 |
 | INT | 300 |

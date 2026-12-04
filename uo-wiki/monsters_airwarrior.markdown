@@ -14,6 +14,7 @@ Air Warrior is one of Rila's ten warrior variants. It uses a sword and shield at
 |---|---:|
 | Minimum player level to attack | 10 |
 | Health | 1,000 |
+| Gold loot | 1,500 |
 | STR | 700 |
 | DEX | 700 |
 | INT | 300 |
