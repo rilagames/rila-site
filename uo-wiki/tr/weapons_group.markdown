@@ -14,6 +14,8 @@ Güncel özel katalog **10 ailede 40 silah** içerir. WeaponWear bu 40 silahı s
 
 Aşağıdaki değerler güncel Rila Level kurallarını gösterir. Temel hasar; savaş skill hesaplamaları, hedef savunması ve özel etkilerden önceki değerdir. STR, kuşanma gereksinimidir. Hız bir silah değeridir, saniyedeki saldırı sayısı değildir; gerçek aralığı DEX değiştirir.
 
+PvP’de hedefin Armor Rating değeri en az 24 ise her tam 10 AR, normal silah vuruşunu 2 hasar azaltır. Kalkan ve Parry çarpanları bu indirime uygulanır. Saldıranın STR değeri normal PvP vuruşlarına sabit hasar eklemez.
+
 - [Earth Weapons]({{ "/tr/earth-weapons/" | relative_url }}): 6
 - [Fire Weapons]({{ "/tr/fire-weapons/" | relative_url }}): 6
 - [Lightning Weapons]({{ "/tr/lightning-weapons/" | relative_url }}): 6

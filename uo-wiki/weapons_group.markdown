@@ -12,6 +12,8 @@ The current special catalog has **40 weapons in 10 families**. WeaponWear select
 
 Values below describe the current Rila level ruleset. Base damage precedes combat skill calculations, target defenses and special effects. STR is the equipment requirement. Speed is a weapon rating, not attacks per second; DEX changes the actual interval.
 
+In PvP, every full 10 Armor Rating reduces a normal weapon hit by 2 damage once the target has at least 24 AR. Shield and Parry modifiers apply to that reduction. The attacker’s STR does not add flat damage to normal PvP hits.
+
 - [Earth Weapons]({{ "/earth-weapons/" | relative_url }}): 6
 - [Fire Weapons]({{ "/fire-weapons/" | relative_url }}): 6
 - [Lightning Weapons]({{ "/lightning-weapons/" | relative_url }}): 6
