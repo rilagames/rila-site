@@ -44,10 +44,45 @@
       <details class="wiki-navigation" open>
         <summary>{{ ui.browse }}</summary>
         <nav aria-label="{{ ui.categories }}">
-          <a class="wiki-overview" href="{{ locale_prefix | append: '/' | relative_url }}"{% if page.layout == 'home' %} aria-current="page"{% endif %} >{{ ui.overview }}</a>
+          {%- assign starting_pages = '/,/new-player-helper/,/interface/,/help-menu/,/backpack/,/market/,/party-system/,/player-profile/,/emotes/,/exploration/' | split: ',' -%}
+          {%- assign progression_pages = '/level-system/,/stat_system/,/potion-system/,/loot-system/,/damageableitems-system/,/itemrepair-system/,/sockets/' | split: ',' -%}
+          {%- assign categorized_pages = starting_pages | concat: progression_pages -%}
+          {%- if locale == 'tr' -%}
+            {%- assign starting_title = 'Başlangıç' -%}
+            {%- assign progression_title = 'Karakter Gelişimi' -%}
+          {%- else -%}
+            {%- assign starting_title = 'Getting Started' -%}
+            {%- assign progression_title = 'Character Progression' -%}
+          {%- endif -%}
           <ul class="wiki-tree">
+          {%- for group in (1..2) -%}
+            {%- if forloop.first -%}
+              {%- assign group_title = starting_title -%}
+              {%- assign group_pages = starting_pages -%}
+            {%- else -%}
+              {%- assign group_title = progression_title -%}
+              {%- assign group_pages = progression_pages -%}
+            {%- endif -%}
+            <li>
+              <details class="wiki-group"{% if group_pages contains en_url %} open{% endif %}>
+                <summary>{{ group_title | escape }}</summary>
+                <ul>
+                {%- for path in group_pages -%}
+                  {%- assign local_path = path | prepend: locale_prefix -%}
+                  {%- assign guide = localized_pages | where: 'url', local_path | first -%}
+                  {%- if guide -%}
+                    {%- assign guide_title = guide.title -%}
+                    {%- if path == '/' -%}{%- assign guide_title = ui.overview -%}{%- endif -%}
+                    <li><a href="{{ guide.url | relative_url }}"{% if page.url == guide.url %} aria-current="page"{% endif %}>{{ guide_title | escape }}</a></li>
+                  {%- endif -%}
+                {%- endfor -%}
+                </ul>
+              </details>
+            </li>
+          {%- endfor -%}
           {%- for node in navigation -%}
-            {%- unless node.parent -%}
+            {%- assign node_path = node.original_url | default: node.url -%}
+            {%- unless node.parent or categorized_pages contains node_path -%}
               {%- if node.has_children -%}
               <li><details class="wiki-group"{% if page.parent == node.title or page.url == node.url %} open{% endif %}><summary>{{ node.title | escape }}</summary><a class="category-overview" href="{{ node.url | relative_url }}"{% if page.url == node.url %} aria-current="page"{% endif %}>{{ ui.about_before }}{{ node.title | escape }}{{ ui.about_after }}</a><ul>
                 {%- assign children = localized_pages | where: 'parent', node.title | sort: 'title' -%}
