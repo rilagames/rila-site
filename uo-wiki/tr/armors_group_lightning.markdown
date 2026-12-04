@@ -2,7 +2,7 @@
 layout: default
 title: Lightning Armor Suit
 permalink: /tr/lightning-armor/
-parent: Armors
+parent: Zırhlar
 lang: tr
 original_url: /lightning-armor/
 ---

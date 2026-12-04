@@ -2,7 +2,7 @@
 layout: default
 title: Acid Warrior
 permalink: /tr/acid-warrior/
-parent: Monsters
+parent: Yaratıklar
 lang: tr
 original_url: /acid-warrior/
 ---

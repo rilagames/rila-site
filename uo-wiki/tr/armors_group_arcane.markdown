@@ -2,7 +2,7 @@
 layout: default
 title: Arcane Armor Suit
 permalink: /tr/arcane-armor/
-parent: Armors
+parent: Zırhlar
 lang: tr
 original_url: /arcane-armor/
 ---

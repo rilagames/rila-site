@@ -2,7 +2,7 @@
 layout: default
 title: Voltaris
 permalink: /tr/voltaris/
-parent: Bosses
+parent: Boss'lar
 lang: tr
 original_url: /voltaris/
 ---

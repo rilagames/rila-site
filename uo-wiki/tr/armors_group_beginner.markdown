@@ -2,7 +2,7 @@
 layout: default
 title: Beginner Armor Suit
 permalink: /tr/beginner-armor/
-parent: Armors
+parent: Zırhlar
 lang: tr
 original_url: /beginner-armor/
 ---

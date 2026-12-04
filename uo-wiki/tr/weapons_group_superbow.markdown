@@ -2,7 +2,7 @@
 layout: default
 title: Super Bows
 permalink: /tr/super-bows/
-parent: Weapons
+parent: Silahlar
 lang: tr
 original_url: /super-bows/
 ---

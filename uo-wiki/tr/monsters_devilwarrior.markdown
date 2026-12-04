@@ -2,7 +2,7 @@
 layout: default
 title: Devil Warrior
 permalink: /tr/devil-warrior/
-parent: Monsters
+parent: Yaratıklar
 lang: tr
 original_url: /devil-warrior/
 ---

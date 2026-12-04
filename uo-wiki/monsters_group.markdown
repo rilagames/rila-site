@@ -23,6 +23,15 @@ Rila has nine Warrior variants. Lord Vlad is listed under [Bosses]({{ '/Bosses/'
 | [Vampire Warrior]({{ '/vampire-warrior/' | relative_url }}) | 24 | 1,750 | 1,000 | 125 | 295 | 2,625 |
 | [Air Warrior]({{ '/air-warrior/' | relative_url }}) | 10 | 1,000 | 700 | 115 | 140 | 1,500 |
 
+## Masters
+
+Master Angel and Master Devil are listed with the warriors, but their strength and loot are boss level. See their own pages for details.
+
+| Master | Required player Level | Hits | Total Kill XP | Gold loot | Weapon loot |
+|---|---:|---:|---:|---:|---|
+| [Master Angel]({{ '/master-angel/' | relative_url }}) | 30 | 7,000 | 295 | 10,500 | [Angel]({{ '/angel-weapons/' | relative_url }}) |
+| [Master Devil]({{ '/master-devil/' | relative_url }}) | 30 | 7,000 | 1,350 | 10,500 | [Devil]({{ '/devil-weapons/' | relative_url }}) |
+
 ## Level requirements
 
 Air Warrior requires **level 10** to attack. The other warriors require **level 24**. The server checks direct attacks, harmful spells, pet attacks and later damage. You cannot use a pet or an underlevel party member to bypass the requirement. The player level cap is **60**.

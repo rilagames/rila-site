@@ -2,7 +2,7 @@
 layout: default
 title: Vampiric Armor Suit
 permalink: /tr/vampiric-armor/
-parent: Armors
+parent: Zırhlar
 lang: tr
 original_url: /vampiric-armor/
 ---

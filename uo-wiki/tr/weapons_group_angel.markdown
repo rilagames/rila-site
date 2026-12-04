@@ -2,7 +2,7 @@
 layout: default
 title: Angel Weapons
 permalink: /tr/angel-weapons/
-parent: Weapons
+parent: Silahlar
 lang: tr
 original_url: /angel-weapons/
 ---

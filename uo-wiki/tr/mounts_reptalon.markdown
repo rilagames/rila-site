@@ -2,7 +2,7 @@
 layout: default
 title: Ethereal Reptalon
 permalink: /tr/mount-reptalon/
-parent: Mounts
+parent: Binekler
 lang: tr
 original_url: /mount-reptalon/
 ---

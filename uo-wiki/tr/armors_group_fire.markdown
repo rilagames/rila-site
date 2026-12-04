@@ -2,7 +2,7 @@
 layout: default
 title: Fire Armor Suit
 permalink: /tr/fire-armor/
-parent: Armors
+parent: Zırhlar
 lang: tr
 original_url: /fire-armor/
 ---

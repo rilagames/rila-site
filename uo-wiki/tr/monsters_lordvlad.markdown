@@ -2,7 +2,7 @@
 layout: default
 title: Lord Vlad
 permalink: /tr/lord-vlad/
-parent: Bosses
+parent: Boss'lar
 lang: tr
 original_url: /lord-vlad/
 ---

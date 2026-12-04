@@ -2,7 +2,7 @@
 layout: default
 title: Arcane Weapons
 permalink: /tr/arcane-weapons/
-parent: Weapons
+parent: Silahlar
 lang: tr
 original_url: /arcane-weapons/
 ---

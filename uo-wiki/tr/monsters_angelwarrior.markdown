@@ -2,7 +2,7 @@
 layout: default
 title: Angel Warrior
 permalink: /tr/angel-warrior/
-parent: Monsters
+parent: Yaratıklar
 lang: tr
 original_url: /angel-warrior/
 ---

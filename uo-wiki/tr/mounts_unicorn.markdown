@@ -2,7 +2,7 @@
 layout: default
 title: Ethereal Unicorn
 permalink: /tr/mount-unicorn/
-parent: Mounts
+parent: Binekler
 lang: tr
 original_url: /mount-unicorn/
 ---

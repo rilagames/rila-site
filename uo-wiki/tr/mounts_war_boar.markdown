@@ -2,7 +2,7 @@
 layout: default
 title: Ethereal War Boar
 permalink: /tr/mount-war-boar/
-parent: Mounts
+parent: Binekler
 lang: tr
 original_url: /mount-war-boar/
 ---

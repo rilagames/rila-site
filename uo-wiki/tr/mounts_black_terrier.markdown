@@ -2,7 +2,7 @@
 layout: default
 title: Ethereal Black Terrier
 permalink: /tr/mount-black-terrier/
-parent: Mounts
+parent: Binekler
 lang: tr
 original_url: /mount-black-terrier/
 ---

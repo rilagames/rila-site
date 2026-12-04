@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Bosses
+title: Boss'lar
 permalink: /tr/Bosses/
 has_children: true
 nav_order: 25
@@ -8,7 +8,7 @@ lang: tr
 original_url: /Bosses/
 ---
 
-# Bosses
+# Boss'lar
 
 Rila’daki bosslar, silah ganimeti ve özel yetenekleri tanımlanmış güçlü NPC’lerdir. Tablo ada göre sıralıdır.
 
@@ -20,9 +20,7 @@ Rila’daki bosslar, silah ganimeti ve özel yetenekleri tanımlanmış güçlü
 | [Doriath]({{ '/tr/doriath/' | relative_url }}) | 60 | 7.000 | 1.550 | 10.500 | [Air]({{ '/tr/air-elemental/' | relative_url }}) |
 | [Kharzug, the Gilded Colossus]({{ '/tr/kharzug/' | relative_url }}) | 60 | 7.000 | 1.550 | 10.500 | [Earth]({{ '/tr/earth-weapons/' | relative_url }}) |
 | [Lord Vlad]({{ '/tr/lord-vlad/' | relative_url }}) | 30 | 7.000 | 450 | 10.500 | [Lifedrain]({{ '/tr/lifedrain-weapons/' | relative_url }}) |
-| [Master Angel]({{ '/tr/master-angel/' | relative_url }}) | 30 | 7.000 | 295 | 10.500 | [Angel]({{ '/tr/angel-weapons/' | relative_url }}) |
 | [Master Arcane]({{ '/tr/master-arcane/' | relative_url }}) | 30 | 7.000 | 1.350 | 10.500 | [Arcane]({{ '/tr/arcane-weapons/' | relative_url }}) |
-| [Master Devil]({{ '/tr/master-devil/' | relative_url }}) | 30 | 7.000 | 1.350 | 10.500 | [Devil]({{ '/tr/devil-weapons/' | relative_url }}) |
 | [Medusa]({{ '/tr/medusa/' | relative_url }}) | 60 | 7.000 | 1.550 | 10.500 | [Acid]({{ '/tr/acid-weapons/' | relative_url }}) |
 | [Morgan Gorgola]({{ '/tr/morgan-gorgola/' | relative_url }}) | 60 | 7.000 | 1.550 | 10.500 | [Fire]({{ '/tr/fire-weapons/' | relative_url }}) |
 | [Voltaris]({{ '/tr/voltaris/' | relative_url }}) | 60 | 7.000 | 1.550 | 10.500 | [Lightning]({{ '/tr/lightning-weapons/' | relative_url }}) |

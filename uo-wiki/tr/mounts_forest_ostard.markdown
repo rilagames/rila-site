@@ -2,7 +2,7 @@
 layout: default
 title: Ethereal Forest Ostard
 permalink: /tr/mount-forest-ostard/
-parent: Mounts
+parent: Binekler
 lang: tr
 original_url: /mount-forest-ostard/
 ---

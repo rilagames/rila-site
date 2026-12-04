@@ -2,7 +2,7 @@
 layout: default
 title: Ethereal Rottweiler
 permalink: /tr/mount-rottweiler/
-parent: Mounts
+parent: Binekler
 lang: tr
 original_url: /mount-rottweiler/
 ---

@@ -2,7 +2,7 @@
 layout: default
 title: Lightning Warrior
 permalink: /tr/lightning-warrior/
-parent: Monsters
+parent: Yaratıklar
 lang: tr
 original_url: /lightning-warrior/
 ---

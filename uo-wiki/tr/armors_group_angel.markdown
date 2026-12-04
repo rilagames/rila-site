@@ -2,7 +2,7 @@
 layout: default
 title: Angel Armor Suit
 permalink: /tr/angel-armor/
-parent: Armors
+parent: Zırhlar
 lang: tr
 original_url: /angel-armor/
 ---

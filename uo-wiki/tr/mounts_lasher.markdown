@@ -2,7 +2,7 @@
 layout: default
 title: Ethereal Lasher
 permalink: /tr/mount-lasher/
-parent: Mounts
+parent: Binekler
 lang: tr
 original_url: /mount-lasher/
 ---

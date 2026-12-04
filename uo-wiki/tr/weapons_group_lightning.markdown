@@ -2,7 +2,7 @@
 layout: default
 title: Lightning Weapons
 permalink: /tr/lightning-weapons/
-parent: Weapons
+parent: Silahlar
 lang: tr
 original_url: /lightning-weapons/
 ---

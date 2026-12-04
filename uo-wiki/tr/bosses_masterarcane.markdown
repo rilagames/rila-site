@@ -2,7 +2,7 @@
 layout: default
 title: Master Arcane
 permalink: /tr/master-arcane/
-parent: Bosses
+parent: Boss'lar
 lang: tr
 original_url: /master-arcane/
 ---

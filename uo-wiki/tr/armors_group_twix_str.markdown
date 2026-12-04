@@ -2,7 +2,7 @@
 layout: default
 title: Twix STR Armor Suit
 permalink: /tr/twix-str-armor/
-parent: Armors
+parent: Zırhlar
 lang: tr
 original_url: /twix-str-armor/
 ---

@@ -2,7 +2,7 @@
 layout: default
 title: Kharzug, the Gilded Colossus
 permalink: /tr/kharzug/
-parent: Bosses
+parent: Boss'lar
 lang: tr
 original_url: /kharzug/
 ---

@@ -2,7 +2,7 @@
 layout: default
 title: Master Devil
 permalink: /tr/master-devil/
-parent: Bosses
+parent: Yaratıklar
 lang: tr
 original_url: /master-devil/
 ---

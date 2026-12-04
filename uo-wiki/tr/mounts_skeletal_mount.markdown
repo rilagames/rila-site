@@ -2,7 +2,7 @@
 layout: default
 title: Ethereal Skeletal Mount
 permalink: /tr/mount-skeletal-mount/
-parent: Mounts
+parent: Binekler
 lang: tr
 original_url: /mount-skeletal-mount/
 ---

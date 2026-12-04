@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Monsters
+title: Yaratıklar
 permalink: /tr/Monsters/
 has_children: true
 nav_order: 24
@@ -8,9 +8,9 @@ lang: tr
 original_url: /Monsters/
 ---
 
-# Warriors
+# Yaratıklar
 
-Rila’da dokuz Warrior türü var. Lord Vlad [Bosses]({{ '/tr/Bosses/' | relative_url }}) altında listelenir. Tablo, sword ve bow temel hasarına göre sıralanır.
+Rila’da dokuz Warrior türü var. Lord Vlad [Boss'lar]({{ '/tr/Bosses/' | relative_url }}) altında listelenir. Tablo, sword ve bow temel hasarına göre sıralanır.
 
 ## Warrior Türleri
 
@@ -25,6 +25,15 @@ Rila’da dokuz Warrior türü var. Lord Vlad [Bosses]({{ '/tr/Bosses/' | relati
 | [Lightning Warrior]({{ '/tr/lightning-warrior/' | relative_url }}) | 24 | 1.750 | 1,000 | 125 | 295 | 2.625 |
 | [Vampire Warrior]({{ '/tr/vampire-warrior/' | relative_url }}) | 24 | 1.750 | 1,000 | 125 | 295 | 2.625 |
 | [Air Warrior]({{ '/tr/air-warrior/' | relative_url }}) | 10 | 1.000 | 700 | 115 | 140 | 1.500 |
+
+## Master'lar
+
+Master Angel ve Master Devil Warrior listesinde yer alır ama güçleri ve ganimetleri boss düzeyindedir. Ayrıntılar kendi sayfalarındadır.
+
+| Master | Gerekli oyuncu Level değeri | Can | Toplam Kill XP | Altın ganimeti | Silah ganimeti |
+|---|---:|---:|---:|---:|---|
+| [Master Angel]({{ '/tr/master-angel/' | relative_url }}) | 30 | 7.000 | 295 | 10.500 | [Angel]({{ '/tr/angel-weapons/' | relative_url }}) |
+| [Master Devil]({{ '/tr/master-devil/' | relative_url }}) | 30 | 7.000 | 1.350 | 10.500 | [Devil]({{ '/tr/devil-weapons/' | relative_url }}) |
 
 ## Level Gereksinimleri
 

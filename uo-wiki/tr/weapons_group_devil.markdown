@@ -2,7 +2,7 @@
 layout: default
 title: Devil Weapons
 permalink: /tr/devil-weapons/
-parent: Weapons
+parent: Silahlar
 lang: tr
 original_url: /devil-weapons/
 ---

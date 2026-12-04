@@ -2,7 +2,7 @@
 layout: default
 title: Vampire Warrior
 permalink: /tr/vampire-warrior/
-parent: Monsters
+parent: Yaratıklar
 lang: tr
 original_url: /vampire-warrior/
 ---

@@ -2,7 +2,7 @@
 layout: default
 title: Ethereal Ridgeback
 permalink: /tr/mount-ridgeback/
-parent: Mounts
+parent: Binekler
 lang: tr
 original_url: /mount-ridgeback/
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Mounts
+title: Binekler
 permalink: /tr/mounts/
 has_children: true
 nav_order: 8

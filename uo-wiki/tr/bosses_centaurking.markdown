@@ -2,7 +2,7 @@
 layout: default
 title: Centaur King
 permalink: /tr/centaur-king/
-parent: Bosses
+parent: Boss'lar
 lang: tr
 original_url: /centaur-king/
 ---

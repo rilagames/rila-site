@@ -2,7 +2,7 @@
 layout: default
 title: Earth Weapons
 permalink: /tr/earth-weapons/
-parent: Weapons
+parent: Silahlar
 lang: tr
 original_url: /earth-weapons/
 ---

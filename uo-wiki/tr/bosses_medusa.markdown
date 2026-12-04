@@ -2,7 +2,7 @@
 layout: default
 title: Medusa
 permalink: /tr/medusa/
-parent: Bosses
+parent: Boss'lar
 lang: tr
 original_url: /medusa/
 ---

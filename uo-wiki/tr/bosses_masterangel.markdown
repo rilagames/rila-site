@@ -2,7 +2,7 @@
 layout: default
 title: Master Angel
 permalink: /tr/master-angel/
-parent: Bosses
+parent: Yaratıklar
 lang: tr
 original_url: /master-angel/
 ---

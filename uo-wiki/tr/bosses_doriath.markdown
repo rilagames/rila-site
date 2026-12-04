@@ -2,7 +2,7 @@
 layout: default
 title: Doriath
 permalink: /tr/doriath/
-parent: Bosses
+parent: Boss'lar
 lang: tr
 original_url: /doriath/
 ---

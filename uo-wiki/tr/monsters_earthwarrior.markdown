@@ -2,7 +2,7 @@
 layout: default
 title: Earth Warrior
 permalink: /tr/earth-warrior/
-parent: Monsters
+parent: Yaratıklar
 lang: tr
 original_url: /earth-warrior/
 ---

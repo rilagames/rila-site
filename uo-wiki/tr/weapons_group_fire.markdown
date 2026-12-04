@@ -2,7 +2,7 @@
 layout: default
 title: Fire Weapons
 permalink: /tr/fire-weapons/
-parent: Weapons
+parent: Silahlar
 lang: tr
 original_url: /fire-weapons/
 ---

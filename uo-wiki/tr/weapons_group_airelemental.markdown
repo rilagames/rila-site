@@ -2,7 +2,7 @@
 layout: default
 title: Air Elemental Weapons
 permalink: /tr/air-elemental/
-parent: Weapons
+parent: Silahlar
 lang: tr
 original_url: /air-elemental/
 ---

@@ -2,7 +2,7 @@
 layout: default
 title: Arcane Warrior
 permalink: /tr/arcane-warrior/
-parent: Monsters
+parent: Yaratıklar
 lang: tr
 original_url: /arcane-warrior/
 ---

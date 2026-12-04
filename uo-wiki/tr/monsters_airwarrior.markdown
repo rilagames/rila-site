@@ -2,7 +2,7 @@
 layout: default
 title: Air Warrior
 permalink: /tr/air-warrior/
-parent: Monsters
+parent: Yaratıklar
 lang: tr
 original_url: /air-warrior/
 ---

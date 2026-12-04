@@ -2,7 +2,7 @@
 layout: default
 title: Fire Warrior
 permalink: /tr/fire-warrior/
-parent: Monsters
+parent: Yaratıklar
 lang: tr
 original_url: /fire-warrior/
 ---

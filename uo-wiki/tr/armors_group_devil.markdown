@@ -2,7 +2,7 @@
 layout: default
 title: Devil Armor Suit
 permalink: /tr/devil-armor/
-parent: Armors
+parent: Zırhlar
 lang: tr
 original_url: /devil-armor/
 ---

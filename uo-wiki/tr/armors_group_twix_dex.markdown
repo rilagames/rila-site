@@ -2,7 +2,7 @@
 layout: default
 title: Twix DEX Armor Suit
 permalink: /tr/twix-dex-armor/
-parent: Armors
+parent: Zırhlar
 lang: tr
 original_url: /twix-dex-armor/
 ---

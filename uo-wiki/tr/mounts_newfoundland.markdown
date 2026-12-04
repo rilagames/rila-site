@@ -2,7 +2,7 @@
 layout: default
 title: Ethereal Newfoundland
 permalink: /tr/mount-newfoundland/
-parent: Mounts
+parent: Binekler
 lang: tr
 original_url: /mount-newfoundland/
 ---

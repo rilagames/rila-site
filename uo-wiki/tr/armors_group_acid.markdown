@@ -2,7 +2,7 @@
 layout: default
 title: Acid Armor Suit
 permalink: /tr/acid-armor/
-parent: Armors
+parent: Zırhlar
 lang: tr
 original_url: /acid-armor/
 ---

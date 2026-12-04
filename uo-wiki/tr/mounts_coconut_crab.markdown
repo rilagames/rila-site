@@ -2,7 +2,7 @@
 layout: default
 title: Ethereal Coconut Crab
 permalink: /tr/mount-coconut-crab/
-parent: Mounts
+parent: Binekler
 lang: tr
 original_url: /mount-coconut-crab/
 ---

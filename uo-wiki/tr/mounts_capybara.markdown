@@ -2,7 +2,7 @@
 layout: default
 title: Ethereal Capybara
 permalink: /tr/mount-capybara/
-parent: Mounts
+parent: Binekler
 lang: tr
 original_url: /mount-capybara/
 ---

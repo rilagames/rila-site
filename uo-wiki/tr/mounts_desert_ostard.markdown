@@ -2,7 +2,7 @@
 layout: default
 title: Ethereal Desert Ostard
 permalink: /tr/mount-desert-ostard/
-parent: Mounts
+parent: Binekler
 lang: tr
 original_url: /mount-desert-ostard/
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Weapons
+title: Silahlar
 permalink: /tr/Weapons/
 has_children: true
 nav_order: 21

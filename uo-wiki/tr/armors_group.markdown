@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Armors
+title: Zırhlar
 permalink: /tr/Armors/
 has_children: true
 nav_order: 20

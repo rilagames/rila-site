@@ -2,7 +2,7 @@
 layout: default
 title: Ethereal Cu Sidhe
 permalink: /tr/mount-cu-sidhe/
-parent: Mounts
+parent: Binekler
 lang: tr
 original_url: /mount-cu-sidhe/
 ---

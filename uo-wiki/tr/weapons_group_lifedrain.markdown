@@ -2,7 +2,7 @@
 layout: default
 title: Life Drain Weapons
 permalink: /tr/lifedrain-weapons/
-parent: Weapons
+parent: Silahlar
 lang: tr
 original_url: /lifedrain-weapons/
 ---

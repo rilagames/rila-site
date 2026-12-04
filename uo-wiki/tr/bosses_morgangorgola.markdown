@@ -2,7 +2,7 @@
 layout: default
 title: Morgan Gorgola
 permalink: /tr/morgan-gorgola/
-parent: Bosses
+parent: Boss'lar
 lang: tr
 original_url: /morgan-gorgola/
 ---

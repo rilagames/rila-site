@@ -2,7 +2,7 @@
 layout: default
 title: Ethereal Kirin
 permalink: /tr/mount-kirin/
-parent: Mounts
+parent: Binekler
 lang: tr
 original_url: /mount-kirin/
 ---

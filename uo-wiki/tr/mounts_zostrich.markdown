@@ -2,7 +2,7 @@
 layout: default
 title: Ethereal Zostrich
 permalink: /tr/mount-zostrich/
-parent: Mounts
+parent: Binekler
 lang: tr
 original_url: /mount-zostrich/
 ---

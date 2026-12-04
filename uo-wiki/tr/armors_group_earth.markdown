@@ -2,7 +2,7 @@
 layout: default
 title: Earth Armor Suit
 permalink: /tr/earth-armor/
-parent: Armors
+parent: Zırhlar
 lang: tr
 original_url: /earth-armor/
 ---

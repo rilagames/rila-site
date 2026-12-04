@@ -2,7 +2,7 @@
 layout: default
 title: Ethereal Armor Steed
 permalink: /tr/mount-armor-steed/
-parent: Mounts
+parent: Binekler
 lang: tr
 original_url: /mount-armor-steed/
 ---

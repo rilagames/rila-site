@@ -2,7 +2,7 @@
 layout: default
 title: Acid Weapons
 permalink: /tr/acid-weapons/
-parent: Weapons
+parent: Silahlar
 lang: tr
 original_url: /acid-weapons/
 ---
