@@ -12,7 +12,9 @@ Mute, seçtiğin karakterin normal konuşmalarını kendi ekranında ve Journal�
 
 ## Bir karakteri sustur
 
-Diğer karakterin Paperdoll penceresini aç ve **Mute** düğmesine tıkla. Düğme **Unmute** olarak değişir. Aynı düğmeye tekrar tıklayarak engeli kaldırabilirsin.
+Diğer karaktere çift tıklayarak Paperdoll penceresini aç ve **Engelle** düğmesine tıkla. Engeli kaldırmak için aynı yerdeki **Engeli kaldır** düğmesini kullan.
+
+![Başka bir karakterin Paperdoll penceresinde Profil düğmesinin altındaki Engelle düğmesi]({{ '/assets/img/mute/paperdoll-tr.png' | relative_url }})
 
 ## Engel listesini kullan
 

@@ -10,7 +10,9 @@ Mute hides a selected character's normal speech on your screen and in your Journ
 
 ## Mute a character
 
-Open the other character's Paperdoll and click **Mute**. The button changes to **Unmute**. Click it again to hear that character's speech.
+Double-click the other character to open their Paperdoll, then click **Mute**. The button changes to **Unmute**. Click it again to hear that character's speech.
+
+![Mute button below Profile in another character's Paperdoll]({{ '/assets/img/mute/paperdoll-en.png' | relative_url }})
 
 ## Use the Mute List
 
