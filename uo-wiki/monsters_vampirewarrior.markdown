@@ -7,7 +7,7 @@ parent: Monsters
 
 # Vampire Warrior
 
-This warrior is a red-named PK NPC. It can attack first if you enter its detection range.
+This warrior is a red-named PK NPC. It can attack first if you enter its detection range. The warrior fires its bow without consuming ammunition and drops no arrows.
 
 It uses a sword and shield within two tiles and switches to a bow farther away. After taking damage at range, it can teleport to an eligible attacker.
 

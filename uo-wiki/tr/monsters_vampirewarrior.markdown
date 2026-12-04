@@ -9,7 +9,7 @@ original_url: /vampire-warrior/
 
 # Vampire Warrior
 
-Kırmızı isimli bir PK NPC’dir. Hedef menziline girersen ilk saldırıyı yapabilir.
+Kırmızı isimli bir PK NPC’dir. Hedef menziline girersen ilk saldırıyı yapabilir. Warrior yay kullanırken cephane tüketmez ve cesedinden Arrow düşmez.
 
 İki tile içinde sword ve shield kullanır, daha uzakta bow’a geçer. Uzaktan hasar aldığında geçerli bir saldırgana teleport olabilir.
 
