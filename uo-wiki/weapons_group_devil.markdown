@@ -122,4 +122,4 @@ Equipment bonuses are removed on unequip and restored when an equipped item is l
 
 After armor, the hit deals **twice its damage** to a target wearing the Angel Armor Suit.
 
-Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Images are rendered from the current game item art and hue on black.
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking.

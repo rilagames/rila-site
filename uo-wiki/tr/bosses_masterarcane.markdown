@@ -11,8 +11,6 @@ original_url: /master-arcane/
 
 ![Master Arcane oyun verisinden]({{ '/assets/img/boss_master-arcane_render.webp' | relative_url }})
 
-*Görsel, oyunun animasyon verisindeki duruş karesinden siyah zemine renderlanmıştır.*
-
 ## Güncel değerler
 
 | Özellik | Değer |

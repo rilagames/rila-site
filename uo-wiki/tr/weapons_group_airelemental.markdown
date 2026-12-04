@@ -131,4 +131,4 @@ Başarılı vuruşta verilen hasarın **%10’u** (aşağı yuvarlanır) eklenir
 
 Başarılı vuruşta Air ses ve parçacık efekti oynar.
 
-Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.
+Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir.

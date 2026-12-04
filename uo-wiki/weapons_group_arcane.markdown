@@ -91,4 +91,4 @@ A successful hit adds **5 Arcane damage**. Against NPCs and bosses not owned by 
 
 Equipping grants standard Night Sight when allowed; an active effect is not stacked.
 
-Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Images are rendered from the current game item art and hue on black.
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking.

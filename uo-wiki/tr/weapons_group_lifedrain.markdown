@@ -53,4 +53,4 @@ Başarılı vuruşta kullanıcıya **15 can** kazandırır; maksimum can aşılm
 
 [Lord Vlad]({{ '/tr/lord-vlad/' | relative_url }}) öldüğünde bu silah %5 olasılıkla düşer.
 
-Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.
+Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir.

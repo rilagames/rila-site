@@ -11,8 +11,6 @@ original_url: /doriath/
 
 ![Doriath oyun verisinden]({{ '/assets/img/boss_doriath_render.webp' | relative_url }})
 
-*Görsel, oyunun animasyon verisindeki duruş karesinden siyah zemine renderlanmıştır.*
-
 ## Güncel değerler
 
 | Özellik | Değer |

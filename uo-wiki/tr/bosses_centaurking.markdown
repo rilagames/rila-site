@@ -11,8 +11,6 @@ original_url: /centaur-king/
 
 ![Centaur King oyun verisinden]({{ '/assets/img/boss_centaur-king_render.webp' | relative_url }})
 
-*Görsel, oyunun animasyon verisindeki duruş karesinden siyah zemine renderlanmıştır.*
-
 ## Güncel değerler
 
 | Özellik | Değer |

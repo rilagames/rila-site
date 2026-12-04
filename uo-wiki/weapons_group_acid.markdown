@@ -30,4 +30,4 @@ Applies poison power **400** on a successful hit if the target has no poison or 
 
 **Drop source** · [Medusa]({{ '/medusa/' | relative_url }}) has a **20%** chance to drop Acid Kryss on death.
 
-Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Images are rendered from the current game item art and hue on black.
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking.

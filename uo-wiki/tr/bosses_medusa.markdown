@@ -11,8 +11,6 @@ original_url: /medusa/
 
 ![Medusa oyun verisinden]({{ '/assets/img/boss_medusa_render.webp' | relative_url }})
 
-*Görsel, oyunun animasyon verisindeki duruş karesinden siyah zemine renderlanmıştır.*
-
 ## Güncel değerler
 
 | Özellik | Değer |

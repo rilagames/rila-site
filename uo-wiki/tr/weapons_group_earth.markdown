@@ -119,4 +119,4 @@ Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) ekleni
 
 Başarılı vuruşta verilen hasarın **%20’si** (aşağı yuvarlanır) eklenir. Hedef Earth Armor Suit giyiyorsa ek hasar uygulanmaz.
 
-Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.
+Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir.

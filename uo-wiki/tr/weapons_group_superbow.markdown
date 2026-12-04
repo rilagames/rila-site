@@ -51,4 +51,4 @@ Yalnız evcil ve summon olmayan NPC yaratıklara vurur. Oyuncular, petler ve sum
 
 Yalnız evcil ve summon olmayan NPC yaratıklara vurur. Oyuncular, petler ve summon’lar hedef alınamaz.
 
-Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.
+Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir.

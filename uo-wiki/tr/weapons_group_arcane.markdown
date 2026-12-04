@@ -93,4 +93,4 @@ Başarılı vuruşta **+5 Arcane hasarı** verir. Oyuncuya ait olmayan NPC ve bo
 
 Kuşanıldığında koşullar uygunsa standart Night Sight verir; aktif etki üst üste eklenmez.
 
-Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.
+Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir.

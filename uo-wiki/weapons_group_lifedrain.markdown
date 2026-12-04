@@ -51,4 +51,4 @@ Successful hits restore **15 health** to the wielder, up to maximum health. This
 
 [Lord Vlad]({{ '/lord-vlad/' | relative_url }}) can drop this weapon on death (5%).
 
-Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Images are rendered from the current game item art and hue on black.
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking.

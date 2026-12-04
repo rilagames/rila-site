@@ -49,4 +49,4 @@ Can hit only uncontrolled, unsummoned NPC creatures. Player characters, pets and
 
 Can hit only uncontrolled, unsummoned NPC creatures. Player characters, pets and summons are excluded.
 
-Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Images are rendered from the current game item art and hue on black.
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking.

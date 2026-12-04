@@ -9,8 +9,6 @@ parent: Bosses
 
 ![Medusa from the game data]({{ '/assets/img/boss_medusa_render.webp' | relative_url }})
 
-*Rendered from the standing frame in the game animation data on black.*
-
 ## Current values
 
 | Property | Value |

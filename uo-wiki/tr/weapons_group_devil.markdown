@@ -124,4 +124,4 @@ Kuşanma bonusları silah çıkarılınca kaldırılır, takılı eşya kayıt y
 
 Angel Armor Suit giyen hedefe zırh hesabından sonra **iki kat hasar** verir.
 
-Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir. Görseller güncel oyun item art ve hue verisinden siyah zeminde renderlanmıştır.
+Level 0, ek seviye şartı olmadığını belirtir. STR kuşanırken; Level kuşanırken ve saldırırken kontrol edilir.

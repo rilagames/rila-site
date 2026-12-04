@@ -9,8 +9,6 @@ parent: Bosses
 
 ![Voltaris from the game data]({{ '/assets/img/boss_voltaris_render.webp' | relative_url }})
 
-*Rendered from the standing frame in the game animation data on black.*
-
 ## Current values
 
 | Property | Value |
