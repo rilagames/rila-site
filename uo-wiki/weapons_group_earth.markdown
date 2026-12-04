@@ -11,6 +11,10 @@ Values below describe the current Rila level ruleset. Base damage precedes comba
 
 All listed special weapons have unlimited durability. Ranged entries consume no arrows or bolts.
 
+## Drop source
+
+Kharzug, the Gilded Colossus can drop at most one Earth weapon per kill. The Earth Elemental Halberd has a **5%** chance to drop. The Sword, Kryss, Bow, Mace and Crossbow each have a **4%** chance to drop.
+
 ## Earth Elemental Sword
 
 ![Earth Elemental Sword]({{ '/assets/img/weapons-20261201/i_earth_ele_sword.png' | relative_url }})

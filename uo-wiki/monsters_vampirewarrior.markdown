@@ -21,3 +21,5 @@ It uses a sword and shield within two tiles and switches to a bow farther away. 
 | Sword / bow base damage | 125 |
 
 An eligible kill has a **5%** chance to drop [Lifeleech Sword]({{ '/lifedrain-weapons/' | relative_url }}#lifeleech-sword).
+
+Each kill also has a separate **10%** chance to drop one Vampiric Suit Fragment.

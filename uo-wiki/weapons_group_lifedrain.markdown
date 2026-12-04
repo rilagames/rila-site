@@ -30,6 +30,8 @@ Successful hits restore **3 health** to the wielder, up to maximum health. This 
 
 [Vampire Warrior]({{ '/vampire-warrior/' | relative_url }}) can drop this weapon on death (5%).
 
+Lord Vlad also has a **20%** chance to drop Lifeleech Sword. Each Lord Vlad kill can drop at most one weapon.
+
 ## Scythe of Life Drain
 
 ![Scythe of Life Drain]({{ '/assets/img/weapons-20261201/i_life_drain_scythe.png' | relative_url }})

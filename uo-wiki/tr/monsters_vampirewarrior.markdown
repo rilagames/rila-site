@@ -23,3 +23,5 @@ original_url: /vampire-warrior/
 | Sword / bow temel hasarı | 125 |
 
 Uygun bir kill’de [Lifeleech Sword]({{ '/tr/lifedrain-weapons/' | relative_url }}#lifeleech-sword) düşme olasılığı **%5**.
+
+Vampiric Suit Fragment düşme olasılığı **%10**. Fragment ile Lifeleech Sword için ayrı ayrı zar atılır.

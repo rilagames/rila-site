@@ -28,4 +28,6 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 
 Applies poison power **400** on a successful hit if the target has no poison or poison no stronger than Regular. Normal immunity and poison application rules apply.
 
-Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Names do not imply a configured drop or crafting recipe. Images are rendered from the current game item art and hue on black.
+**Drop source** · Medusa has a **20%** chance to drop Acid Kryss on death.
+
+Level 0 means no extra level requirement. STR is checked when equipping; Level is checked when equipping and attacking. Images are rendered from the current game item art and hue on black.

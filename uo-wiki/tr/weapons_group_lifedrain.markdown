@@ -32,6 +32,8 @@ Başarılı vuruşta kullanıcıya **3 can** kazandırır; maksimum can aşılma
 
 [Vampire Warrior]({{ '/tr/vampire-warrior/' | relative_url }}) öldüğünde bu silah %5 olasılıkla düşer.
 
+Lord Vlad öldüğünde Lifeleech Sword **%20** ihtimalle düşer. Lord Vlad’dan her öldürmede en fazla bir silah düşebilir.
+
 ## Scythe of Life Drain
 
 ![Scythe of Life Drain]({{ '/assets/img/weapons-20261201/i_life_drain_scythe.png' | relative_url }})
