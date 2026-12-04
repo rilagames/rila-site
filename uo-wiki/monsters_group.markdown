@@ -42,6 +42,8 @@ Warriors switch between a sword and shield at close range and a bow at longer ra
 
 The XP column is one reward budget per kill, shared by eligible contributors and party members. It is not the reward for every person in the party. Players below the required level do not receive a share.
 
+See [Weapons]({{ '/Weapons/' | relative_url }}) for the player hit effects on special weapons dropped by Warriors.
+
 ## Availability and drops
 
 Fire, Earth, Lightning, Acid, Angel, Devil and Arcane Warriors drop **1 fragment** of their matching suit on death. Combine 5 matching fragments in the Craft menu to make the suit. Air Warrior has no matching armor suit.

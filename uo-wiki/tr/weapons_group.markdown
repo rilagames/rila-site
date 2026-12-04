@@ -33,6 +33,10 @@ Tüm bow ve crossbow’lar Elven Bow ile aynı 50 hız değerini kullanır. Bu k
 - [Life Drain Weapons]({{ "/tr/lifedrain-weapons/" | relative_url }}): 2
 - [Super Bows]({{ "/tr/super-bows/" | relative_url }}): 2
 
+## Vuruş efektleri
+
+Fire Bow ve tüm Fire silahları, hedefin ayaklarından Kal Vas Flam alev sütunu yükseltir. Lightning silahları hedefe şimşek düşürür. Air, Earth, Acid, Water, Angel, Devil, Arcane, Lifeleech ve Super Bow silahlarının kendilerine özgü vuruş efektleri vardır. Vuruş element bonusu vermediğinde de görsel efekt çıkabilir.
+
 ## Silah Tablosu
 
 Silahlar önce azami, sonra asgari temel hasara göre yüksekten düşüğe sıralanır. Ayrıntılı özellik ve etkiler için silah adına tıklayabilirsin. Level 0 ek seviye şartı olmadığını belirtir.

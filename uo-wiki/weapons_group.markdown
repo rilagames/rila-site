@@ -31,6 +31,10 @@ All bows and crossbows use the Elven Bow’s speed rating of 50. This includes s
 - [Life Drain Weapons]({{ "/lifedrain-weapons/" | relative_url }}): 2
 - [Super Bows]({{ "/super-bows/" | relative_url }}): 2
 
+## Hit effects
+
+Fire Bow and all Fire weapons raise a Kal Vas Flam flame column at the target’s feet. Lightning weapons call down a lightning bolt. Air, Earth, Acid, Water, Angel, Devil, Arcane, Lifeleech and Super Bow weapons each have their own hit effect. These visuals can play even when a hit deals no elemental bonus damage.
+
 ## Weapon Table
 
 Sorted by maximum base damage, then minimum base damage, highest first. Select a weapon name for its full stats and effects. Level 0 means no extra level requirement.

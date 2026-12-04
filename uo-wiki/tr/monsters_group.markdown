@@ -45,6 +45,8 @@ Warriorlar yakında sword ve shield, uzakta bow kullanır. Hasar aldıktan sonra
 
 XP sütunu, bir kill için katkı veren uygun oyuncular ve party üyeleri arasında paylaşılan toplam ödülü gösterir. Party’deki herkese ayrı ayrı bu miktar verilmez. Gerekli Level değerinin altındaki oyuncular pay alamaz.
 
+Warrior ganimeti olarak düşen özel silahların oyuncu vuruş efektleri [Silahlar]({{ '/tr/Weapons/' | relative_url }}) sayfasında açıklanır.
+
 ## Elde Etme ve Drop
 
 Fire, Earth, Lightning, Acid, Angel, Devil ve Arcane Warrior’lar öldüklerinde kendi setlerinden **1 Suit Fragment** düşürür. Aynı türden 5 parça Craft menüsünde bir sete dönüşür. Air Warrior’ın karşılık gelen bir Armor Suit’i yok.
