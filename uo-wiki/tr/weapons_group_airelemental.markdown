@@ -13,6 +13,10 @@ Aşağıdaki değerler güncel Rila Level kurallarını gösterir. Temel hasar; 
 
 Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow veya bolt tüketmez.
 
+## Düşme kaynağı
+
+Doriath öldüğünde altı Air silahından en fazla biri düşer. Air Elemental Scythe **%5** ihtimalle düşer. Sword, Kryss, Mace, Crossbow ve Air Bow’un her birinin düşme ihtimali **%4**.
+
 ## Air Elemental Sword
 
 ![Air Elemental Sword]({{ '/assets/img/weapons-20261201/i_air_ele_sword.png' | relative_url }})

@@ -11,6 +11,10 @@ Values below describe the current Rila level ruleset. Base damage precedes comba
 
 All listed special weapons have unlimited durability. Ranged entries consume no arrows or bolts.
 
+## Drop source
+
+Master Devil can drop at most one Devil weapon per kill. The Devil Bardiche has a **5%** chance to drop. The Heavy Crossbow, Bow, Sword and Mace each have a **5%** chance to drop.
+
 ## Devil Heavy Crossbow
 
 ![Devil Heavy Crossbow]({{ '/assets/img/weapons-20261201/i_devil_hxbow.png' | relative_url }})

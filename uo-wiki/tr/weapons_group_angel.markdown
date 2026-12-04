@@ -13,6 +13,10 @@ Aşağıdaki değerler güncel Rila Level kurallarını gösterir. Temel hasar; 
 
 Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow veya bolt tüketmez.
 
+## Düşme kaynağı
+
+Master Angel öldüğünde beş Angel silahından en fazla biri düşer. Angel Bardiche **%5** ihtimalle düşer. Heavy Crossbow, Bow, Sword ve Mace’in her birinin düşme ihtimali **%5**.
+
 ## Angel Heavy Crossbow
 
 ![Angel Heavy Crossbow]({{ '/assets/img/weapons-20261201/i_angel_hxbow.png' | relative_url }})

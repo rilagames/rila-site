@@ -13,6 +13,10 @@ Aşağıdaki değerler güncel Rila Level kurallarını gösterir. Temel hasar; 
 
 Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow veya bolt tüketmez.
 
+## Düşme kaynağı
+
+Morgan Gorgola öldüğünde altı Fire silahından en fazla biri düşer. Fire Elemental Scythe **%5** ihtimalle düşer. Sword, Kryss, Bow, Mace ve Crossbow’un her birinin düşme ihtimali **%4**.
+
 ## Fire Elemental Sword
 
 ![Fire Elemental Sword]({{ '/assets/img/weapons-20261201/i_fire_ele_sword.png' | relative_url }})

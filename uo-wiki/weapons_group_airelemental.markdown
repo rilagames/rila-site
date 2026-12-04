@@ -11,6 +11,10 @@ Values below describe the current Rila level ruleset. Base damage precedes comba
 
 All listed special weapons have unlimited durability. Ranged entries consume no arrows or bolts.
 
+## Drop source
+
+Doriath can drop at most one Air weapon per kill. The Air Elemental Scythe has a **5%** chance to drop. The Sword, Kryss, Mace, Crossbow and Air Bow each have a **4%** chance to drop.
+
 ## Air Elemental Sword
 
 ![Air Elemental Sword]({{ '/assets/img/weapons-20261201/i_air_ele_sword.png' | relative_url }})

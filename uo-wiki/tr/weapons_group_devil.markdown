@@ -13,6 +13,10 @@ Aşağıdaki değerler güncel Rila Level kurallarını gösterir. Temel hasar; 
 
 Bu özel silahların dayanıklılığı sınırsızdır. Menzilli olanlar arrow veya bolt tüketmez.
 
+## Düşme kaynağı
+
+Master Devil öldüğünde beş Devil silahından en fazla biri düşer. Devil Bardiche **%5** ihtimalle düşer. Heavy Crossbow, Bow, Sword ve Mace’in her birinin düşme ihtimali **%5**.
+
 ## Devil Heavy Crossbow
 
 ![Devil Heavy Crossbow]({{ '/assets/img/weapons-20261201/i_devil_hxbow.png' | relative_url }})

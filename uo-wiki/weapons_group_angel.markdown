@@ -11,6 +11,10 @@ Values below describe the current Rila level ruleset. Base damage precedes comba
 
 All listed special weapons have unlimited durability. Ranged entries consume no arrows or bolts.
 
+## Drop source
+
+Master Angel can drop at most one Angel weapon per kill. The Angel Bardiche has a **5%** chance to drop. The Heavy Crossbow, Bow, Sword and Mace each have a **5%** chance to drop.
+
 ## Angel Heavy Crossbow
 
 ![Angel Heavy Crossbow]({{ '/assets/img/weapons-20261201/i_angel_hxbow.png' | relative_url }})

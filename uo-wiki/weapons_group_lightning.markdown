@@ -11,6 +11,10 @@ Values below describe the current Rila level ruleset. Base damage precedes comba
 
 All listed special weapons have unlimited durability. Ranged entries consume no arrows or bolts.
 
+## Drop source
+
+Boss 24 can drop at most one Lightning weapon per kill. The Lightning Elemental Scythe has a **5%** chance to drop. The Sword, Kryss, Bow, Mace and Crossbow each have a **4%** chance to drop.
+
 ## Lightning Elemental Sword
 
 ![Lightning Elemental Sword]({{ '/assets/img/weapons-20261201/i_lightning_ele_sword.png' | relative_url }})

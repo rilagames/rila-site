@@ -11,6 +11,10 @@ Values below describe the current Rila level ruleset. Base damage precedes comba
 
 All listed special weapons have unlimited durability. Ranged entries consume no arrows or bolts.
 
+## Drop source
+
+Master Arcane has a **20%** chance to drop the Arcane Bow on death.
+
 ## Arcane Bow
 
 ![Arcane Bow]({{ '/assets/img/weapons-20261201/i_arcane_bow.png' | relative_url }})
@@ -26,7 +30,7 @@ All listed special weapons have unlimited durability. Ranged entries consume no 
 | Weight | 0.1 |
 | Durability | Unlimited |
 
-A successful hit adds **5 Arcane damage**.
+A successful hit adds **5 Arcane damage**. Against NPCs and bosses not owned by a player (PvM) the bonus is **25%** of the hit damage instead, never less than 5.
 
 Equipping grants standard Night Sight when allowed; an active effect is not stacked. It follows the normal timer and is not removed just by unequipping.
 
