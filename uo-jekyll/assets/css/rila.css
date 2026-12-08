@@ -325,3 +325,40 @@ h2 { font: 400 clamp(30px,3vw,42px)/1.2 var(--serif); letter-spacing: -.025em; m
 @media(max-width:360px) {
   .pvp-feature { grid-template-columns:1fr; }
 }
+
+.site-map-menu { position: relative; }
+.site-map-menu summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 8px 12px;
+  cursor: pointer;
+  list-style: none;
+}
+.site-map-menu summary::-webkit-details-marker { display: none; }
+.site-map-menu summary::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-right: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  transform: rotate(45deg) translateY(-2px);
+}
+.site-map-menu[open] summary, .site-map-menu summary:hover { color: #ffe1a0; }
+.site-map-menu > ul {
+  position: absolute;
+  z-index: 8;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: max-content;
+  margin: 0;
+  padding: 5px;
+  list-style: none;
+  background: #2b150f;
+  border: 1px solid #896338;
+  box-shadow: 0 6px 16px #100b0980;
+}
+.site-header nav .site-map-menu li a { display: flex; justify-content: flex-start; padding-inline: 12px; }
