@@ -17,7 +17,7 @@ Adlandırılmış bir bölgeye girdiğinde tanımlı alanı açılır. Ayrı par
 
 ## Açık Arazi
 
-Adlandırılmış bölge olmayan yerlerde çevrende yaklaşık **18 tile** alan açılır. Teleport, iki konum arasındaki yolu değil, yalnız vardığın alanı açar.
+Adlandırılmış bölge olmayan yerlerde çevrende yaklaşık **72 karo yarıçapındaki** alan açılır. Işınlandığında yalnızca vardığın yerin çevresi açılır.
 
 ## Trade Island
 
