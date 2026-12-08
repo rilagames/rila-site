@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Britannia Map
+title: Sosaria Map
 permalink: /britannia-map/
 nav_order: 91
 ---
-# Britannia Map
+# Sosaria Map
