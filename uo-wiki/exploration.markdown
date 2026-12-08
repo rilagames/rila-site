@@ -14,7 +14,7 @@ Entering a named region reveals its defined area. Separate pieces of a region ar
 
 ## Open terrain
 
-Where no named region applies, exploration reveals an area of roughly **18 tiles** around you. Teleporting reveals your destination, not the path between the two locations.
+Outside named regions, exploration reveals the area within roughly **72 tiles** of your character. Teleporting only reveals the area around your destination.
 
 ## Trade Island
 
