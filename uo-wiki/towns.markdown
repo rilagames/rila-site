@@ -24,7 +24,7 @@ Sosaria’s towns and ruins after the cataclysm.
 
 <section class="town-card" aria-labelledby="britain">
   <h2 id="britain">Britain</h2>
-  <img src="{{ '/assets/img/towns/britain.webp' | relative_url }}" alt="Britain’s roofless bank beside the river" width="1200" height="675" loading="lazy" decoding="async">
+  <img src="{{ '/assets/img/towns/britain-town-20261209.webp' | relative_url }}" alt="Britain’s roofless bank beside the river" width="1200" height="675" loading="lazy" decoding="async">
   <p>The ruined bank walls and surrounding stone streets are still visible beside the river.</p>
 </section>
 
