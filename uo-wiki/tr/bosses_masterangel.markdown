@@ -2,7 +2,7 @@
 layout: default
 title: Master Angel
 permalink: /tr/master-angel/
-parent: Yaratıklar
+parent: Warrior'lar
 lang: tr
 original_url: /master-angel/
 ---

@@ -2,7 +2,7 @@
 layout: default
 title: Air Warrior
 permalink: /tr/air-warrior/
-parent: Yaratıklar
+parent: Warrior'lar
 lang: tr
 original_url: /air-warrior/
 ---
@@ -40,4 +40,4 @@ Air Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shield
 
 Warrior’ın ekipmanlarını oyuncular giyemez. Bu Warrior için Armor Suit veya özel eşya drop’u tanımlı değildir.
 
-[Tüm Warrior türlerini gör]({{ '/tr/Monsters/' | relative_url }}).
+[Tüm Warrior türlerini gör]({{ '/tr/Warriors/' | relative_url }}).

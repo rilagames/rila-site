@@ -2,7 +2,7 @@
 layout: default
 title: Vampire Warrior
 permalink: /vampire-warrior/
-parent: Monsters
+parent: Warriors
 ---
 
 # Vampire Warrior

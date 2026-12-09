@@ -2,7 +2,7 @@
 layout: default
 title: Master Angel
 permalink: /master-angel/
-parent: Monsters
+parent: Warriors
 ---
 
 # Master Angel

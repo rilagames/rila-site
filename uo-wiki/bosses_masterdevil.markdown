@@ -2,7 +2,7 @@
 layout: default
 title: Master Devil
 permalink: /master-devil/
-parent: Monsters
+parent: Warriors
 ---
 
 # Master Devil

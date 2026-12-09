@@ -22,7 +22,8 @@ Build your character from level 1 to 60. Find the rules for progression, equipme
 - [Armor]({{ '/Armors/' | relative_url }}): sets, requirements and effects.
 - [Weapons]({{ '/Weapons/' | relative_url }}): special weapon families.
 - [Special Items]({{ '/special-items/' | relative_url }}): eleven accessories.
-- [Monsters]({{ '/Monsters/' | relative_url }}): warrior requirements and combat notes.
+- [Warriors]({{ '/Warriors/' | relative_url }}): Warrior requirements and combat notes.
+- [Monsters]({{ '/Monsters/' | relative_url }}): Fire Dungeon creatures.
 - [Mounts]({{ '/mounts/' | relative_url }}): 268 ethereal mount types.
 - [Equipment Durability]({{ '/damageableitems-system/' | relative_url }}): unlimited durability on Rila special equipment.
 

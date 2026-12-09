@@ -2,7 +2,7 @@
 layout: default
 title: Air Warrior
 permalink: /air-warrior/
-parent: Monsters
+parent: Warriors
 ---
 # Air Warrior
 
@@ -37,4 +37,4 @@ You may attack at **level 10 or higher**; you do not need to be above that level
 
 The warrior's equipment cannot be worn by players. No armor-suit or special-item drop is configured for this warrior.
 
-[See all warrior variants]({{ '/Monsters/' | relative_url }}).
+[See all warrior variants]({{ '/Warriors/' | relative_url }}).

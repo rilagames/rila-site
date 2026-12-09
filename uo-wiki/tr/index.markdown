@@ -26,7 +26,8 @@ Karakterini Level 1’den 60’a taşı. Gelişim, ekipman, yaratık ve keşif k
 - [Armor]({{ '/tr/Armors/' | relative_url }}): setler, gereksinimler ve etkiler.
 - [Weapons]({{ '/tr/Weapons/' | relative_url }}): özel weapon grupları.
 - [Özel Eşyalar]({{ '/tr/special-items/' | relative_url }}): on bir aksesuar.
-- [Monsters]({{ '/tr/Monsters/' | relative_url }}): Warrior gereksinimleri ve savaş notları.
+- [Warrior'lar]({{ '/tr/Warriors/' | relative_url }}): Warrior gereksinimleri ve savaş notları.
+- [Yaratıklar]({{ '/tr/Monsters/' | relative_url }}): Fire Dungeon yaratıkları.
 - [Mounts]({{ '/tr/mounts/' | relative_url }}): 268 ethereal mount türü.
 - [Ekipman Dayanıklılığı]({{ '/tr/damageableitems-system/' | relative_url }}): özel Rila ekipmanlarında sınırsız dayanıklılık.
 

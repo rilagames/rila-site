@@ -2,7 +2,7 @@
 layout: default
 title: Devil Warrior
 permalink: /tr/devil-warrior/
-parent: Yaratıklar
+parent: Warrior'lar
 lang: tr
 original_url: /devil-warrior/
 ---
@@ -44,4 +44,4 @@ Devil Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shie
 
 Warrior’ın ekipmanlarını oyuncular giyemez. Bu Warrior öldüğünde **%10** ihtimalle 1 Devil Suit Fragment düşürür. Üretim için aynı türden beş parça gerekiyor. [Armor Suit üretimi]({{ '/tr/Armors/' | relative_url }}).
 
-[Tüm Warrior türlerini gör]({{ '/tr/Monsters/' | relative_url }}).
+[Tüm Warrior türlerini gör]({{ '/tr/Warriors/' | relative_url }}).

@@ -2,7 +2,7 @@
 layout: default
 title: Arcane Warrior
 permalink: /arcane-warrior/
-parent: Monsters
+parent: Warriors
 ---
 # Arcane Warrior
 
@@ -41,4 +41,4 @@ You may attack at **level 24 or higher**; you do not need to be above that level
 
 The warrior's equipment cannot be worn by players. Each kill has a **10%** chance to drop one Arcane Suit Fragment. Crafting requires five matching fragments. [Armor suit crafting]({{ '/Armors/' | relative_url }}).
 
-[See all warrior variants]({{ '/Monsters/' | relative_url }}).
+[See all warrior variants]({{ '/Warriors/' | relative_url }}).

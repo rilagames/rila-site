@@ -2,7 +2,7 @@
 layout: default
 title: Lightning Warrior
 permalink: /tr/lightning-warrior/
-parent: Yaratıklar
+parent: Warrior'lar
 lang: tr
 original_url: /lightning-warrior/
 ---
@@ -44,4 +44,4 @@ Lightning Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve 
 
 Warrior’ın ekipmanlarını oyuncular giyemez. Bu Warrior öldüğünde **%10** ihtimalle 1 Lightning Suit Fragment düşürür. Üretim için aynı türden beş parça gerekiyor. [Armor Suit üretimi]({{ '/tr/Armors/' | relative_url }}).
 
-[Tüm Warrior türlerini gör]({{ '/tr/Monsters/' | relative_url }}).
+[Tüm Warrior türlerini gör]({{ '/tr/Warriors/' | relative_url }}).
