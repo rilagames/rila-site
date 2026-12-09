@@ -5,21 +5,21 @@
   </header>
   <div class="atlas-body">
     <div class="atlas-map" id="atlas-map" tabindex="0" role="region" aria-label="{{ page.title | escape }}" aria-describedby="atlas-help">
-      <img class="atlas-terrain" src="{{ '/assets/imgs/sosaria-felucca-ocllo.webp' | relative_url }}" width="5120" height="4096" alt="{% if locale == 'tr' %}Sosaria'nın güncel Felucca haritası{% else %}Current Felucca map of Sosaria{% endif %}" draggable="false">
+      <img class="atlas-terrain" src="{{ '/assets/imgs/sosaria-felucca-ocllo.webp' | relative_url }}" width="5120" height="4096" alt="{% if page.lang == 'tr' %}Sosaria'nın güncel Felucca haritası{% else %}Current Felucca map of Sosaria{% endif %}" draggable="false">
       <div class="atlas-markers" aria-hidden="true"></div>
     </div>
-    <div class="atlas-tools" role="group" aria-label="{% if locale == 'tr' %}Harita kontrolleri{% else %}Map controls{% endif %}">
-      <button type="button" data-zoom="in" aria-label="{% if locale == 'tr' %}Yakınlaştır{% else %}Zoom in{% endif %}">+</button>
-      <button type="button" data-zoom="out" aria-label="{% if locale == 'tr' %}Uzaklaştır{% else %}Zoom out{% endif %}">−</button>
-      <button type="button" data-zoom="fit" aria-label="{% if locale == 'tr' %}Tüm haritayı göster{% else %}Fit map{% endif %}">⊡</button>
+    <div class="atlas-tools" role="group" aria-label="{% if page.lang == 'tr' %}Harita kontrolleri{% else %}Map controls{% endif %}">
+      <button type="button" data-zoom="in" aria-label="{% if page.lang == 'tr' %}Yakınlaştır{% else %}Zoom in{% endif %}">+</button>
+      <button type="button" data-zoom="out" aria-label="{% if page.lang == 'tr' %}Uzaklaştır{% else %}Zoom out{% endif %}">−</button>
+      <button type="button" data-zoom="fit" aria-label="{% if page.lang == 'tr' %}Tüm haritayı göster{% else %}Fit map{% endif %}">⊡</button>
     </div>
     <output class="atlas-coordinates" aria-hidden="true"></output>
   </div>
   <div class="atlas-bottom">
-    <p id="atlas-help">{% if locale == 'tr' %}Haritayı sürükle. Tekerlek, iki parmak veya + / − ile yakınlaştırıp uzaklaştır.{% else %}Drag to pan. Use the wheel, pinch, or + / − to zoom.{% endif %}</p>
-    <label class="atlas-jump">{% if locale == 'tr' %}Konuma git{% else %}Jump to{% endif %}
+    <p id="atlas-help">{% if page.lang == 'tr' %}Haritayı sürükle. Tekerlek, iki parmak veya + / − ile yakınlaştırıp uzaklaştır.{% else %}Drag to pan. Use the wheel, pinch, or + / − to zoom.{% endif %}</p>
+    <label class="atlas-jump">{% if page.lang == 'tr' %}Konuma git{% else %}Jump to{% endif %}
       <select id="atlas-place" aria-controls="atlas-map">
-        <option value="">{% if locale == 'tr' %}Tüm Sosaria{% else %}All Sosaria{% endif %}</option>
+        <option value="">{% if page.lang == 'tr' %}Tüm Sosaria{% else %}All Sosaria{% endif %}</option>
         {% for place in site.data.sosaria_places %}
         <option value="{{ forloop.index }}" data-x="{{ place.x }}" data-y="{{ place.y }}">{{ place.name | escape }}</option>
         {% endfor %}
