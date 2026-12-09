@@ -15,7 +15,8 @@
 html { scroll-behavior: smooth; scroll-padding-top: 30px; }
 body {
   margin: 12px;
-  background: #301b10 var(--map) center top / cover fixed;
+  background: #301b10 linear-gradient(#190e0b66, #190e0b99) center top / cover fixed,
+    url('../imgs/hero/sosaria-cataclysm.webp') center top / cover fixed;
   color: var(--ink);
   font: 15px/1.65 var(--sans);
   border: 5px ridge #926e34;
@@ -258,11 +259,6 @@ h2 { font: 400 clamp(30px,3vw,42px)/1.2 var(--serif); letter-spacing: -.025em; m
   .header-actions { gap: 0; }
   .header-social { width: 36px; }
   .site-header .header-actions .header-join { margin-left: 4px; padding-left: 10px; gap: 5px; font-size: 11px; }
-}
-
-.home-page {
-  background-image: linear-gradient(#190e0b66, #190e0b99), url('../imgs/hero/sosaria-cataclysm.webp');
-  background-size: cover;
 }
 
 /* Wide, centred introduction over Rila's rotating world imagery. */
