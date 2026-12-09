@@ -465,7 +465,7 @@ h2 { font: 400 clamp(30px,3vw,42px)/1.2 var(--serif); letter-spacing: -.025em; m
 @media (max-width: 760px) {
   .nav-side { display: contents; }
 }
-@media (min-width: 761px) and (max-width: 1200px) {
+@media (min-width: 761px) and (max-width: 1360px) {
   .site-header { padding-inline: 12px; }
   .header-social { width: 32px; }
   .site-header .header-actions .header-join { margin-left: 4px; padding-left: 12px; gap: 8px; }
@@ -477,4 +477,12 @@ h2 { font: 400 clamp(30px,3vw,42px)/1.2 var(--serif); letter-spacing: -.025em; m
   .site-header nav .nav-side a { padding-inline: 4px; }
   .site-header nav a.header-play { padding-inline: 9px; }
   .header-social { width: 26px; }
+}
+/* With four social items on the right, trim both sides so Play Now stays in the exact centre. */
+@media (min-width: 1361px) {
+  .header-social { width: 34px; }
+  .site-header nav .nav-side a { padding-inline: 10px; }
+}
+@media (min-width: 1081px) and (max-width: 1200px) {
+  .site-header nav .nav-side a { padding-inline: 6px; }
 }
