@@ -442,3 +442,8 @@ h2 { font: 400 clamp(30px,3vw,42px)/1.2 var(--serif); letter-spacing: -.025em; m
   .site-header nav a.header-play { padding: 0 10px; }
 }
 
+
+/* Play Now sits in the middle of the desktop menu; on phones it gets its own row below the links. */
+@media (max-width: 760px) {
+  .site-header nav a.header-play { grid-column: 1 / -1; order: 1; justify-self: center; margin-block: 6px 4px; }
+}
