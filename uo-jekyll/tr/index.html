@@ -23,7 +23,8 @@ permalink: /tr/
   <meta name="theme-color" content="#301b10">
   <title>{{ page.title }}</title>
   <link rel="icon" type="image/webp" href="{{ '/assets/imgs/rila-logo-bronze.webp' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/rila.css' | relative_url }}?v=20261209-sosaria-art">
+  <link rel="stylesheet" href="{{ '/assets/css/rila.css' | relative_url }}?v=20261209-sosaria-slides">
+  <script src="{{ '/assets/js/hero-slideshow.js' | relative_url }}?v=20261204-dots" defer></script>
   <link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
   <link rel="alternate" hreflang="tr" href="{{ tr_url | absolute_url }}">
   <script src="{{ '/assets/js/site-language.js' | relative_url }}?v=20261128-i18n" defer></script>
@@ -32,13 +33,25 @@ permalink: /tr/
   <a class="skip-link" href="#main">{{ ui.skip }}</a>
   {% include header.html %}
   <main id="main">
-    <section class="hero home-hero" aria-labelledby="hero-title">
+    <section class="hero hero-slideshow" aria-labelledby="hero-title" aria-roledescription="{{ ui.carousel }}" data-hero-slideshow>
+      <div class="hero-slides" aria-hidden="true">
+        <img class="hero-slide is-active" src="{{ '/assets/imgs/hero/britain-bank-20261209.webp' | relative_url }}" alt="" width="1600" height="900" fetchpriority="high" decoding="async">
+        <img class="hero-slide" src="{{ '/assets/imgs/hero/minoc-bank.webp' | relative_url }}" alt="" width="1600" height="900" loading="lazy" decoding="async">
+        <img class="hero-slide" src="{{ '/assets/imgs/hero/trade-island.webp' | relative_url }}" alt="" width="1600" height="900" loading="lazy" decoding="async">
+      </div>
       <div class="hero-shade" aria-hidden="true"></div>
       <div class="hero-copy">
         <p class="eyebrow"><span class="small-cross" aria-hidden="true">✦</span> Ultima Online Level sunucusu</p>
         <h1 id="hero-title">Rila Ultima Online<br><em>Yepyeni Bir Deneyim</em></h1>
         <p class="hero-description">Büyük felaketten sonra Sosaria’nın kıyıları değişti, şehirleri harabeye döndü.<br class="desktop-break"> Bu yeni dünyayı keşfet ve felaketin ardındaki gizemin izini sür.</p>
         <div class="hero-actions"><a class="button" href="{{ '/tr/download/' | relative_url }}">Yolculuğa Başla →</a><a class="text-link" href="{{ '/wiki/tr/' | relative_url }}">Rehberi İncele <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+      </div>
+      <div class="hero-controls" hidden>
+        <div class="hero-dots" role="group" aria-label="{{ ui.background_slides }}">
+          <button type="button" data-hero-dot="0" aria-label="{{ ui.show_slide }} 1" aria-pressed="true"></button>
+          <button type="button" data-hero-dot="1" aria-label="{{ ui.show_slide }} 2" aria-pressed="false"></button>
+          <button type="button" data-hero-dot="2" aria-label="{{ ui.show_slide }} 3" aria-pressed="false"></button>
+        </div>
       </div>
     </section>
     <div class="world-strip"><div class="wrap strip-inner pvp-summary-strip"><span>Çevrimiçi Oyuncu: <b>&mdash;</b></span><span>Durum: <b>Geliştirme Aşamasında</b></span><span>Ruleset: <b>Level</b></span><span>Maximum Level: <b>60</b></span></div></div>
