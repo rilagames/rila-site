@@ -10,9 +10,9 @@ original_url: /phoenix/
 
 # Phoenix
 
-Phoenix, Fire Dungeon’da karşılaşabileceğin bir yaratıktır.
+![Phoenix oyun animasyonundan render]({{ '/assets/img/fire-dungeon-phoenix.webp' | relative_url }})
 
-![NPC galerisinde Phoenix]({{ '/assets/img/fire-dungeon-phoenix.png' | relative_url }})
+Phoenix, Fire Dungeon’da karşılaşabileceğin bir yaratıktır.
 
 | Yaratık | Gerekli seviye | Azami can | Toplam öldürme XP’si |
 |---|---:|---:|---:|

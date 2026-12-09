@@ -8,9 +8,9 @@ nav_order: 2
 
 # Runik
 
-Runik is a creature found in Fire Dungeon.
+![Runik rendered from the game animation]({{ '/assets/img/fire-dungeon-runik.webp' | relative_url }})
 
-![Runik in the game client]({{ '/assets/img/fire-dungeon-runik.png' | relative_url }})
+Runik is a creature found in Fire Dungeon.
 
 | Creature | Required level | Max health | Total kill XP |
 |---|---:|---:|---:|

@@ -10,9 +10,9 @@ original_url: /magma-giant/
 
 # Magma Giant
 
-Magma Giant, Fire Dungeon’da karşılaşabileceğin bir yaratıktır.
+![Magma Giant oyun animasyonundan render]({{ '/assets/img/fire-dungeon-magma-giant.webp' | relative_url }})
 
-![Magma Giant animasyon önizlemesi, Vrark]({{ '/assets/img/fire-dungeon-magma-giant.png' | relative_url }})
+Magma Giant, Fire Dungeon’da karşılaşabileceğin bir yaratıktır.
 
 | Yaratık | Gerekli seviye | Azami can | Toplam öldürme XP’si |
 |---|---:|---:|---:|

@@ -10,9 +10,9 @@ original_url: /fire-demon/
 
 # Fire Demon
 
-Fire Demon, Fire Dungeon’da karşılaşabileceğin bir yaratıktır.
+![Fire Demon oyun animasyonundan render]({{ '/assets/img/fire-dungeon-fire-demon.webp' | relative_url }})
 
-![NPC galerisinde Fire Demon]({{ '/assets/img/fire-dungeon-fire-demon.png' | relative_url }})
+Fire Demon, Fire Dungeon’da karşılaşabileceğin bir yaratıktır.
 
 | Yaratık | Gerekli seviye | Azami can | Toplam öldürme XP’si |
 |---|---:|---:|---:|

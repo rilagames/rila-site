@@ -8,9 +8,9 @@ nav_order: 3
 
 # Phoenix
 
-Phoenix is a creature found in Fire Dungeon.
+![Phoenix rendered from the game animation]({{ '/assets/img/fire-dungeon-phoenix.webp' | relative_url }})
 
-![Phoenix NPC gallery preview]({{ '/assets/img/fire-dungeon-phoenix.png' | relative_url }})
+Phoenix is a creature found in Fire Dungeon.
 
 | Creature | Required level | Max health | Total kill XP |
 |---|---:|---:|---:|

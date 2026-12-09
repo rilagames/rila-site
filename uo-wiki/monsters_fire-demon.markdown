@@ -8,9 +8,9 @@ nav_order: 1
 
 # Fire Demon
 
-Fire Demon is a creature found in Fire Dungeon.
+![Fire Demon rendered from the game animation]({{ '/assets/img/fire-dungeon-fire-demon.webp' | relative_url }})
 
-![Fire Demon NPC gallery preview]({{ '/assets/img/fire-dungeon-fire-demon.png' | relative_url }})
+Fire Demon is a creature found in Fire Dungeon.
 
 | Creature | Required level | Max health | Total kill XP |
 |---|---:|---:|---:|

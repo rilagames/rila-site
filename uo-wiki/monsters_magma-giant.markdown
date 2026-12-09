@@ -8,9 +8,9 @@ nav_order: 4
 
 # Magma Giant
 
-Magma Giant is a creature found in Fire Dungeon.
+![Magma Giant rendered from the game animation]({{ '/assets/img/fire-dungeon-magma-giant.webp' | relative_url }})
 
-![Magma Giant animation preview by Vrark]({{ '/assets/img/fire-dungeon-magma-giant.png' | relative_url }})
+Magma Giant is a creature found in Fire Dungeon.
 
 | Creature | Required level | Max health | Total kill XP |
 |---|---:|---:|---:|
