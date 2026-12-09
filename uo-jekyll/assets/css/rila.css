@@ -362,3 +362,37 @@ h2 { font: 400 clamp(30px,3vw,42px)/1.2 var(--serif); letter-spacing: -.025em; m
   box-shadow: 0 6px 16px #100b0980;
 }
 .site-header nav .site-map-menu li a { display: flex; justify-content: flex-start; padding-inline: 12px; }
+
+.site-header nav a.header-play {
+  min-height: 44px;
+  padding: 7px 15px;
+  border: 1px solid #efcf8c;
+  border-radius: 4px;
+  color: #29170c;
+  background: linear-gradient(180deg, #f0d394 0%, #d8a65e 56%, #bf8b47 100%);
+  box-shadow: inset 0 0 0 2px #82542750, 0 2px 5px #24130cb3;
+  text-shadow: 0 1px #f4dca3;
+  font-weight: 800;
+  white-space: nowrap;
+}
+.site-header nav a.header-play::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  background: #613c20;
+  transform: rotate(45deg);
+}
+.site-header nav a.header-play:hover,
+.site-header nav a.header-play[aria-current] {
+  color: #29170c;
+  border-color: #fff0ba;
+  background: linear-gradient(180deg, #ffe6af 0%, #e4b877 64%, #cf9b57 100%);
+}
+.site-header nav a.header-play:focus-visible {
+  outline: 2px solid #fff0ba;
+  outline-offset: 3px;
+}
+@media (max-width: 760px) {
+  .site-header nav a.header-play { padding-inline: 8px; margin-inline: 3px; }
+}
