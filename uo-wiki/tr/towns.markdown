@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Şehirler
-description: Felaketten sonra Sosaria’nın şehirleri, kalıntıları ve Kayıp Topraklar’daki yerleşimler.
+description: Felaketten sonra Sosaria’nın şehirleri ve kalıntıları.
 permalink: /tr/towns/
 nav_order: 92
 lang: tr
@@ -10,7 +10,7 @@ original_url: /towns/
 
 # Sosaria’nın şehirleri
 
-Felaketten sonra Sosaria’nın şehirleri, kalıntıları ve Kayıp Topraklar’daki yerleşimler.
+Felaketten sonra Sosaria’nın şehirleri ve kalıntıları.
 
 {% assign map_base = site.baseurl | remove: '/wiki' %}
 
@@ -58,24 +58,6 @@ Felaketten sonra Sosaria’nın şehirleri, kalıntıları ve Kayıp Topraklar�
   <h2 id="ocllo">Ocllo</h2>
   <img src="{{ '/assets/img/towns/ocllo.webp' | relative_url }}" alt="Ocllo’nun kül zemini üzerindeki yanmış yapı temelleri" width="1200" height="675" loading="lazy" decoding="async">
   <p>Ocllo’dan geriye kalan kara parçasında, Ocllo’nun yanmış binalarının temelleri ve kiriş yığınları duruyor.</p>
-</section>
-
-<section class="town-card" aria-labelledby="wind">
-  <h2 id="wind">Wind</h2>
-  <img src="{{ '/assets/img/towns/wind.webp' | relative_url }}" alt="Wind’in mağara içindeki mermer yapısı" width="1200" height="675" loading="lazy" decoding="async">
-  <p>Yüzeydeki giriş yapısı çöktü. Yeraltı kentinde mermer odalar ve mağara duvarları arasında uzanan geçitler bulunuyor.</p>
-</section>
-
-<section class="town-card" aria-labelledby="delucia">
-  <h2 id="delucia">Delucia</h2>
-  <img src="{{ '/assets/img/towns/delucia.webp' | relative_url }}" alt="Delucia’da kaya yamacının dibindeki taş yapı" width="1200" height="675" loading="lazy" decoding="async">
-  <p>Kayıp Topraklar’daki Delucia’da taş yapılar, ağaçlar ve kayalık yamaçlar yan yana duruyor.</p>
-</section>
-
-<section class="town-card" aria-labelledby="papua">
-  <h2 id="papua">Papua</h2>
-  <img src="{{ '/assets/img/towns/papua.webp' | relative_url }}" alt="Papua’nın saz çatılı ve ahşap yapıları" width="1200" height="675" loading="lazy" decoding="async">
-  <p>Kayıp Topraklar’ın bataklık yerleşimi. Ahşap yapılar su yollarının ve yoğun bitki örtüsünün yanında yükseliyor.</p>
 </section>
 
 </div>

@@ -1,14 +1,14 @@
 ---
 layout: default
 title: Towns
-description: Sosaria’s towns and ruins after the cataclysm, including settlements in the Lost Lands.
+description: Sosaria’s towns and ruins after the cataclysm.
 permalink: /towns/
 nav_order: 92
 ---
 
 # Towns of Sosaria
 
-Sosaria’s towns and ruins after the cataclysm, including settlements in the Lost Lands.
+Sosaria’s towns and ruins after the cataclysm.
 
 {% assign map_base = site.baseurl | remove: '/wiki' %}
 
@@ -56,24 +56,6 @@ Sosaria’s towns and ruins after the cataclysm, including settlements in the Lo
   <h2 id="ocllo">Ocllo</h2>
   <img src="{{ '/assets/img/towns/ocllo.webp' | relative_url }}" alt="Burned foundations on Ocllo’s ash-covered ground" width="1200" height="675" loading="lazy" decoding="async">
   <p>On the land that remains, Ocllo’s burned foundations and piles of timbers trace the old town.</p>
-</section>
-
-<section class="town-card" aria-labelledby="wind">
-  <h2 id="wind">Wind</h2>
-  <img src="{{ '/assets/img/towns/wind.webp' | relative_url }}" alt="A marble building inside the caverns of Wind" width="1200" height="675" loading="lazy" decoding="async">
-  <p>The surface entrance collapsed. Below ground, passages run between marble rooms and cavern walls.</p>
-</section>
-
-<section class="town-card" aria-labelledby="delucia">
-  <h2 id="delucia">Delucia</h2>
-  <img src="{{ '/assets/img/towns/delucia.webp' | relative_url }}" alt="A stone building against the rocky slopes of Delucia" width="1200" height="675" loading="lazy" decoding="async">
-  <p>In the Lost Lands, Delucia’s stone buildings stand among trees and rocky slopes.</p>
-</section>
-
-<section class="town-card" aria-labelledby="papua">
-  <h2 id="papua">Papua</h2>
-  <img src="{{ '/assets/img/towns/papua.webp' | relative_url }}" alt="Papua’s timber buildings and thatched roofs" width="1200" height="675" loading="lazy" decoding="async">
-  <p>A swamp settlement in the Lost Lands, with timber buildings beside waterways and dense vegetation.</p>
 </section>
 
 </div>
