@@ -234,6 +234,7 @@ h2 { font: 400 clamp(30px,3vw,42px)/1.2 var(--serif); letter-spacing: -.025em; m
 .site-footer p { display: block; color: #dcc6a2; font-size: 13px; }
 .site-footer nav { flex-wrap: wrap; gap: 20px; }
 .site-footer nav a { color: #f1e3c6; font-size: 14px; font-weight: 600; padding: 8px 4px; }
+.site-footer nav .footer-social { display: inline-flex; align-items: center; gap: 5px; }
 .site-footer>span { color: #dcc6a2; font-size: 12px; }
 .site-footer a:hover { color: #fff2cc; }
 @media(max-width:760px) {
@@ -468,4 +469,12 @@ h2 { font: 400 clamp(30px,3vw,42px)/1.2 var(--serif); letter-spacing: -.025em; m
   .site-header { padding-inline: 12px; }
   .header-social { width: 32px; }
   .site-header .header-actions .header-join { margin-left: 4px; padding-left: 12px; gap: 8px; }
+}
+
+@media (min-width: 761px) and (max-width: 830px) {
+  .site-header { padding-inline: 8px; }
+  .site-header .brand { min-width: 90px; padding-inline: 8px; }
+  .site-header nav .nav-side a { padding-inline: 4px; }
+  .site-header nav a.header-play { padding-inline: 9px; }
+  .header-social { width: 26px; }
 }
