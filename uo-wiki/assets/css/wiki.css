@@ -83,3 +83,10 @@ layout: null
 
 /* Compact item renders shared by both wiki languages. */
 .wiki-prose img[src*="/assets/img/weapons-20261201/"] { width: 104px; height: auto; image-rendering: auto; }
+
+/* Town gallery */
+.towns-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1.25rem; margin-block: 1.5rem; }
+.town-card { border: 1px solid #9f8051; background: #f2e5cd; }
+.wiki-prose .town-card h2 { border: 0; margin: 0; padding: .75rem 1rem; font-size: 1.3rem; }
+.wiki-prose .town-card img { display: block; margin: 0; width: 100%; border: 0; border-block: 1px solid #9f8051; }
+.wiki-prose .town-card p { margin: 0; padding: .75rem 1rem 1rem; font-size: .9rem; }
