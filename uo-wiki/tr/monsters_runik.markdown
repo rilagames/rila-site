@@ -12,6 +12,8 @@ original_url: /runik/
 
 Runik, Fire Dungeon’da karşılaşabileceğin bir yaratıktır.
 
+![Oyun istemcisinde Runik]({{ '/assets/img/fire-dungeon-runik.png' | relative_url }})
+
 | Yaratık | Gerekli seviye | Azami can | Toplam öldürme XP’si |
 |---|---:|---:|---:|
 | Runik | 21 | 1.050 | 250 |
