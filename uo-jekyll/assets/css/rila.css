@@ -15,8 +15,8 @@
 html { scroll-behavior: smooth; scroll-padding-top: 30px; }
 body {
   margin: 12px;
-  background: #301b10 linear-gradient(#190e0b66, #190e0b99) center top / cover fixed,
-    url('../imgs/hero/sosaria-cataclysm.webp') center top / cover fixed;
+  background: linear-gradient(#190e0b66, #190e0b99) center top / cover fixed,
+    url('../imgs/hero/sosaria-cataclysm.webp') center top / cover fixed #301b10;
   color: var(--ink);
   font: 15px/1.65 var(--sans);
   border: 5px ridge #926e34;
