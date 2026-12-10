@@ -18,3 +18,14 @@ Creatures you can encounter in Fire Dungeon and the player level required to att
 | [Runik]({{ '/runik/' | relative_url }}) | 21 | 1,050 | 250 |
 | [Phoenix]({{ '/phoenix/' | relative_url }}) | 21 | 700 | 250 |
 | [Magma Giant]({{ '/magma-giant/' | relative_url }}) | 21 | 1,050 | 250 |
+
+## Stonefall
+
+Creatures found in Stonefall and the player level needed to attack them.
+
+| Creature | Required level | Max health | Total kill XP |
+|---|---:|---:|---:|
+| [Mountain Giant]({{ '/mountain-giant/' | relative_url }}) | 21 | 1,050 | 250 |
+| [Bramble Maw]({{ '/bramble-maw/' | relative_url }}) | 21 | 700 | 250 |
+| [Stone Treant]({{ '/stone-treant/' | relative_url }}) | 21 | 875 | 250 |
+| [Thorn Queen]({{ '/thorn-queen/' | relative_url }}) | 21 | 1,050 | 250 |

@@ -14,4 +14,9 @@ original_url: /dungeons/
   <img src="{{ '/assets/img/dungeons/fire-dungeon.webp' | relative_url }}" alt="Fire Dungeon’ın kullanılan bölümünün World Map görünümü" width="1600" height="900" loading="eager" decoding="async">
   <p>Zindanın boss’u Morgan Gorgola. Fire Warrior, Fire Demon, Runik, Phoenix ve Magma Giant burada bulunur. Ulaşım Trade Island’daki gate üzerinden sağlanacak.</p>
 </section>
+<section class="town-card" aria-labelledby="stonefall">
+  <h2 id="stonefall">Stonefall</h2>
+  <img src="{{ '/assets/img/dungeons/stonefall.webp' | relative_url }}" alt="Stonefall’un kuzey kıyısındaki ahşap iskele" width="940" height="529" loading="lazy" decoding="async">
+  <p>Felucca’nın doğusundaki bu kayalık yarımadanın kuzey kıyısında ahşap bir iskele var. Bölgenin Earth Boss’u <a href="{{ '/tr/kharzug/' | relative_url }}">Kharzug, the Gilded Colossus</a>. <a href="{{ '/tr/earth-warrior/' | relative_url }}">Earth Warrior</a> ve dört Stonefall yaratığı yarımadanın yürünebilir kesimlerinde bulunur. <a href="{{ '/tr/Monsters/' | relative_url }}#stonefall">Stonefall yaratıklarını gör</a>.</p>
+</section>
 </div>
