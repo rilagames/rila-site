@@ -32,3 +32,14 @@ Stonefall’da karşılaşabileceğin yaratıklar ve saldırmak için gereken oy
 | [Bramble Maw]({{ '/tr/bramble-maw/' | relative_url }}) | 21 | 700 | 250 |
 | [Stone Treant]({{ '/tr/stone-treant/' | relative_url }}) | 21 | 875 | 250 |
 | [Thorn Queen]({{ '/tr/thorn-queen/' | relative_url }}) | 21 | 1.050 | 250 |
+
+## Twilightvale
+
+Vadinin iki yakasında karşılaşabileceğin yaratıklar.
+
+| Yaratık | Konum | Sayı |
+|---|---|---:|
+| [Master Angel]({{ '/tr/master-angel/' | relative_url }}) | Kuzey | 1 |
+| [Angel Warrior]({{ '/tr/angel-warrior/' | relative_url }}) | Kuzey | 22 |
+| [Master Devil]({{ '/tr/master-devil/' | relative_url }}) | Güney | 1 |
+| [Devil Warrior]({{ '/tr/devil-warrior/' | relative_url }}) | Güney | 22 |

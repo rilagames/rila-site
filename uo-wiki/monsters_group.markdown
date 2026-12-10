@@ -30,3 +30,14 @@ Creatures found in Stonefall and the player level needed to attack them.
 | [Bramble Maw]({{ '/bramble-maw/' | relative_url }}) | 21 | 700 | 250 |
 | [Stone Treant]({{ '/stone-treant/' | relative_url }}) | 21 | 875 | 250 |
 | [Thorn Queen]({{ '/thorn-queen/' | relative_url }}) | 21 | 1,050 | 250 |
+
+## Twilightvale
+
+Creatures you can encounter on the two sides of the valley.
+
+| Creature | Location | Count |
+|---|---|---:|
+| [Master Angel]({{ '/master-angel/' | relative_url }}) | North | 1 |
+| [Angel Warrior]({{ '/angel-warrior/' | relative_url }}) | North | 22 |
+| [Master Devil]({{ '/master-devil/' | relative_url }}) | South | 1 |
+| [Devil Warrior]({{ '/devil-warrior/' | relative_url }}) | South | 22 |
