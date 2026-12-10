@@ -6,9 +6,9 @@ permalink: /world-story/
 nav_order: 90
 ---
 
-# The Great Shattering
-
 <div class="world-story" markdown="1">
+
+# The Great Shattering
 
 That night, the ground shook across Sosaria. Britain’s stone buildings collapsed and Cove’s wooden walls split apart. Mountainsides gave way and cave mouths caved in. Stretches of coast sank beneath the sea. By morning, islands that had been visible on the horizon the day before were gone.
 

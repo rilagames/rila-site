@@ -8,9 +8,9 @@ lang: tr
 original_url: /world-story/
 ---
 
-# Büyük Parçalanma
-
 <div class="world-story" markdown="1">
+
+# Büyük Parçalanma
 
 O gece Sosaria’nın dört bir yanında yer sarsıldı. Britain’in taş binaları çöktü, Cove’un ahşap surları yarıldı. Dağ yamaçları kaydı, mağara ağızları kapandı. Kıyının kimi parçaları denize gömüldü. Sabah olduğunda, bir gün önce ufukta görünen bazı adalar artık yoktu.
 
