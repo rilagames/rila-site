@@ -3,6 +3,7 @@ layout: default
 title: Yaratıklar
 permalink: /tr/Monsters/
 has_children: true
+child_sort: nav_order
 nav_order: 24
 lang: tr
 original_url: /Monsters/

@@ -3,6 +3,7 @@ layout: default
 title: Monsters
 permalink: /Monsters/
 has_children: true
+child_sort: nav_order
 nav_order: 24
 ---
 

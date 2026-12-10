@@ -100,7 +100,8 @@
             {%- unless node.parent or categorized_pages contains node_path -%}
               {%- if node.has_children -%}
               <li><details class="wiki-group"{% if page.parent == node.title or page.url == node.url %} open{% endif %}><summary>{{ node.title | escape }}</summary><a class="category-overview" href="{{ node.url | relative_url }}"{% if page.url == node.url %} aria-current="page"{% endif %}>{{ ui.about_before }}{{ node.title | escape }}{{ ui.about_after }}</a><ul>
-                {%- assign children = localized_pages | where: 'parent', node.title | sort: 'title' -%}
+                {%- assign child_sort = node.child_sort | default: 'title' -%}
+                {%- assign children = localized_pages | where: 'parent', node.title | sort: child_sort -%}
                 {%- for child in children -%}
                 <li><a href="{{ child.url | relative_url }}"{% if page.url == child.url %} aria-current="page"{% endif %}>{{ child.title | escape }}</a></li>
                 {%- endfor -%}
@@ -120,8 +121,9 @@
       {% unless page.layout == 'home' %}
       {% assign previous_page = nil %}{% assign next_page = nil %}
       {% if page.parent %}
-        {% assign siblings = localized_pages | where: 'parent', page.parent | sort: 'title' %}
-        {% assign previous_page = localized_pages | where: 'title', page.parent | first %}
+        {% assign sibling_sort = parent_page.child_sort | default: 'title' %}
+        {% assign siblings = localized_pages | where: 'parent', page.parent | sort: sibling_sort %}
+        {% assign previous_page = parent_page %}
         {% assign next_page = previous_page %}
       {% else %}
         {% assign siblings = navigation | where_exp: 'item', 'item.parent == nil' %}
@@ -142,7 +144,8 @@
       {% endunless %}
       <article class="wiki-prose">{{ content }}</article>
       {% if page.has_children %}
-      {% assign children = localized_pages | where: 'parent', page.title | sort: 'title' %}
+      {% assign child_sort = page.child_sort | default: 'title' %}
+      {% assign children = localized_pages | where: 'parent', page.title | sort: child_sort %}
       <section class="wiki-category-pages" aria-label="{{ ui.category_pages }}"><h2>{{ page.title | escape }} {{ ui.pages_suffix }}</h2><ul>{% for child in children %}<li><a href="{{ child.url | relative_url }}">{{ child.title | escape }} <span aria-hidden="true">›</span></a></li>{% endfor %}</ul></section>
       {% endif %}
       <div class="wiki-article-footer"><span>Rila UO · {{ ui.player_guide }}</span><a href="https://discord.gg/wF72BYah5N" target="_blank" rel="noopener noreferrer">{{ ui.ask_discord }}</a></div>
