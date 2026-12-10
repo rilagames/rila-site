@@ -14,7 +14,7 @@ nav_order: 93
 </section>
 <section class="town-card" aria-labelledby="stonefall">
   <h2 id="stonefall">Stonefall</h2>
-  <img src="{{ '/assets/img/dungeons/stonefall.webp' | relative_url }}" alt="Wooden pier on the north shore of Stonefall" width="940" height="529" loading="lazy" decoding="async">
+  <img src="{{ '/assets/img/dungeons/stonefall-world-map.webp' | relative_url }}" alt="Overhead World Map view of the Stonefall peninsula" width="1600" height="900" loading="lazy" decoding="async">
   <p>A wooden pier sits on the north shore of this rocky peninsula in eastern Felucca. Its Earth Boss is <a href="{{ '/kharzug/' | relative_url }}">Kharzug, the Gilded Colossus</a>. <a href="{{ '/earth-warrior/' | relative_url }}">Earth Warriors</a> and four Stonefall creatures roam the accessible parts of the peninsula. <a href="{{ '/Monsters/' | relative_url }}#stonefall">See Stonefall creatures</a>.</p>
 </section>
 </div>

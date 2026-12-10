@@ -16,7 +16,7 @@ original_url: /dungeons/
 </section>
 <section class="town-card" aria-labelledby="stonefall">
   <h2 id="stonefall">Stonefall</h2>
-  <img src="{{ '/assets/img/dungeons/stonefall.webp' | relative_url }}" alt="Stonefall’un kuzey kıyısındaki ahşap iskele" width="940" height="529" loading="lazy" decoding="async">
+  <img src="{{ '/assets/img/dungeons/stonefall-world-map.webp' | relative_url }}" alt="Stonefall yarımadasının yukarıdan World Map görünümü" width="1600" height="900" loading="lazy" decoding="async">
   <p>Felucca’nın doğusundaki bu kayalık yarımadanın kuzey kıyısında ahşap bir iskele var. Bölgenin Earth Boss’u <a href="{{ '/tr/kharzug/' | relative_url }}">Kharzug, the Gilded Colossus</a>. <a href="{{ '/tr/earth-warrior/' | relative_url }}">Earth Warrior</a> ve dört Stonefall yaratığı yarımadanın yürünebilir kesimlerinde bulunur. <a href="{{ '/tr/Monsters/' | relative_url }}#stonefall">Stonefall yaratıklarını gör</a>.</p>
 </section>
 </div>
