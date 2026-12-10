@@ -1,0 +1,8 @@
+<section class="town-card dungeon-card" aria-labelledby="{{ include.id | escape }}">
+  <h2 id="{{ include.id | escape }}">{{ include.title | escape }}</h2>
+  <img src="{{ include.image | relative_url }}" alt="{{ include.alt | escape }}" width="1600" height="900" loading="{{ include.loading | default: 'lazy' }}" decoding="async">
+  <p>{{ include.description | strip }}</p>
+  <div class="dungeon-card-actions">
+    <a class="dungeon-card-button" href="{{ include.creatures_page | relative_url }}#{{ include.id | escape }}">{{ include.creatures_label | escape }}</a>
+  </div>
+</section>
