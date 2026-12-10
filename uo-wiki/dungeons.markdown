@@ -10,7 +10,7 @@ nav_order: 93
 <section class="town-card" aria-labelledby="fire-dungeon">
   <h2 id="fire-dungeon">Fire Dungeon</h2>
   <img src="{{ '/assets/img/dungeons/fire-dungeon.webp' | relative_url }}" alt="World Map view of the active Fire Dungeon area" width="1600" height="900" loading="eager" decoding="async">
-  <p>Morgan Gorgola is the dungeon’s boss. Fire Warrior, Fire Demon, Runik, Phoenix, and Magma Giant are found here. Access will be through a gate on Trade Island.</p>
+  <p><a href="{{ '/morgan-gorgola/' | relative_url }}">Morgan Gorgola</a> is the dungeon’s boss. <a href="{{ '/fire-warrior/' | relative_url }}">Fire Warrior</a>, <a href="{{ '/fire-demon/' | relative_url }}">Fire Demon</a>, <a href="{{ '/runik/' | relative_url }}">Runik</a>, <a href="{{ '/phoenix/' | relative_url }}">Phoenix</a>, and <a href="{{ '/magma-giant/' | relative_url }}">Magma Giant</a> are found here. Access will be through a gate on Trade Island.</p>
 </section>
 <section class="town-card" aria-labelledby="stonefall">
   <h2 id="stonefall">Stonefall</h2>

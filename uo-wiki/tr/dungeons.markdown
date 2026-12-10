@@ -12,7 +12,7 @@ original_url: /dungeons/
 <section class="town-card" aria-labelledby="fire-dungeon">
   <h2 id="fire-dungeon">Fire Dungeon</h2>
   <img src="{{ '/assets/img/dungeons/fire-dungeon.webp' | relative_url }}" alt="Fire Dungeon’ın kullanılan bölümünün World Map görünümü" width="1600" height="900" loading="eager" decoding="async">
-  <p>Zindanın boss’u Morgan Gorgola. Fire Warrior, Fire Demon, Runik, Phoenix ve Magma Giant burada bulunur. Ulaşım Trade Island’daki gate üzerinden sağlanacak.</p>
+  <p>Zindanın boss’u <a href="{{ '/tr/morgan-gorgola/' | relative_url }}">Morgan Gorgola</a>. <a href="{{ '/tr/fire-warrior/' | relative_url }}">Fire Warrior</a>, <a href="{{ '/tr/fire-demon/' | relative_url }}">Fire Demon</a>, <a href="{{ '/tr/runik/' | relative_url }}">Runik</a>, <a href="{{ '/tr/phoenix/' | relative_url }}">Phoenix</a> ve <a href="{{ '/tr/magma-giant/' | relative_url }}">Magma Giant</a> burada bulunur. Ulaşım Trade Island’daki gate üzerinden sağlanacak.</p>
 </section>
 <section class="town-card" aria-labelledby="stonefall">
   <h2 id="stonefall">Stonefall</h2>
