@@ -8,8 +8,6 @@ parent: Warriors
 
 ![Arcane Warrior in the live Rila client]({{ '/assets/img/warrior_arcane_live.webp' | relative_url }})
 
-*In-game screenshot captured on 25 October 2026.*
-
 Arcane Warrior is one of Rila's ten warrior variants. It uses a sword and shield at close range and switches to a bow at greater distance.
 
 ## Current values

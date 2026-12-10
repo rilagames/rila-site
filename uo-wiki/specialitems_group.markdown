@@ -36,5 +36,3 @@ The two offensive effects require a successful weapon/unarmed hit that deals act
 Choose one item per slot: Zeus' Boots or Khalim's Boots; Zeus Gloves or Gloves of Hercules; Bravering or Broteas mask; Notum or Holy robe; Displacement or Extra Damage cloak. Elven Belt occupies the belt slot. These accessories can be used alongside the one-piece Armor Suit when the ordinary equipment checks allow it.
 
 No new creature drops or crafting recipes have been assigned to these accessories. Staff can inspect the catalog through the special equipment menu. These are staff tools, not free item commands for players.
-
-*Updated from the current Rila level server catalog on 25 October 2026.*

@@ -8,8 +8,6 @@ parent: Mounts
 
 ![Ethereal Cu Sidhe in the live Rila client]({{ '/assets/img/mount_cu_sidhe_live.webp' | relative_url }})
 
-*In-game screenshot captured on 25 October 2026.*
-
 Cu Sidhe is one of Rila's **20 ethereal mount types**. It is carried as an item and ridden directly; you do not tame a separate animal to use this version.
 
 | Property | Current value |
@@ -35,5 +33,3 @@ On death, the mount returns to item form. Mount state is saved with the world an
 This mount does not grant a stat bonus. It has no mount durability counter. Acquisition locations and prices have not been published here.
 
 [See all 20 ethereal mounts]({{ '/mounts/' | relative_url }}).
-
-*Current Rila catalog, 24 October 2026.*

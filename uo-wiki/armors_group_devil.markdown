@@ -8,8 +8,6 @@ parent: Armors
 
 ![Devil Armor Suit in its corrected red color on the live server]({{ '/assets/img/armor_devil_live.webp' | relative_url }})
 
-*Captured from the live Rila client on 25 October 2026, showing the corrected red suit in the character equipment window.*
-
 | Property | Current value |
 |---|---|
 | Armor | 150 |

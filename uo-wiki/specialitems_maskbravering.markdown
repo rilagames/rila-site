@@ -27,5 +27,3 @@ Adds **+15 armor** while worn. The bonuses are removed when the item is unequipp
 Double-click this item in your own backpack to equip it. It uses the **mask accessory slot**; another special item using the same slot is an alternative, not an additional stacking slot. Gloves and masks use accessory layers so they can be worn with the one-piece Armor Suit. The server checks the level and STR requirements.
 
 No creature drop or crafting recipe is currently configured for this item. Staff can access the current catalog with `.RilaSpecialItems` or `.RilaOzelEsyalar`.
-
-*Updated from the current Rila level server catalog on 25 October 2026. Existing artwork is illustrative; this update adds no new in-game screenshots.*

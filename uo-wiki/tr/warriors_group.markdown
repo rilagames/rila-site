@@ -38,9 +38,7 @@ Master Angel ve Master Devil Warrior listesinde yer alır ama güçleri ve ganim
 
 | Master | Gerekli oyuncu Level değeri | Can | Toplam Kill XP | Altın ganimeti | Silah ganimeti |
 |---|---:|---:|---:|---:|---|
-
 | [Master Angel]({{ '/tr/master-angel/' | relative_url }}) | 30 | 7.000 | 295 | 10.500 | [Angel]({{ '/tr/angel-weapons/' | relative_url }}) |
-
 | [Master Devil]({{ '/tr/master-devil/' | relative_url }}) | 30 | 7.000 | 1.350 | 10.500 | [Devil]({{ '/tr/devil-weapons/' | relative_url }}) |
 
 ## Level Gereksinimleri

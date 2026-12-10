@@ -12,7 +12,7 @@ original_url: /Armors/
 
 Rila Armor Suit **tek eşya** olarak giyilir. Altı ayrı armor parçası toplaman veya giymen gerekmez; mevcut sistemde MK yükseltme kademeleri yoktur.
 
-Aşağıdaki görseller ve değerler **24 Ekim 2026** tarihinde canlı Rila istemcisinde kontrol edilmiştir. Listelenen Armor Suitler artık sınırsız dayanıklılığa sahiptir.
+Listelenen Armor Suitler sınırsız dayanıklılığa sahiptir.
 
 ## Mevcut Armor Suitler
 

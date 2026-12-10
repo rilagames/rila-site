@@ -11,8 +11,6 @@ original_url: /earth-warrior/
 
 ![Canlı Rila istemcisinde Earth Warrior]({{ '/assets/img/warrior_earth_live.webp' | relative_url }})
 
-*25 Ekim 2026 tarihinde oyun içinde alınmıştır.*
-
 Earth Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shield kullanır; mesafe açıldığında bow’a geçer.
 
 ## Güncel Değerler

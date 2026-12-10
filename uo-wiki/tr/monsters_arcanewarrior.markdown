@@ -11,8 +11,6 @@ original_url: /arcane-warrior/
 
 ![Canlı Rila istemcisinde Arcane Warrior]({{ '/assets/img/warrior_arcane_live.webp' | relative_url }})
 
-*25 Ekim 2026 tarihinde oyun içinde alınmıştır.*
-
 Arcane Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shield kullanır; mesafe açıldığında bow’a geçer.
 
 ## Güncel Değerler

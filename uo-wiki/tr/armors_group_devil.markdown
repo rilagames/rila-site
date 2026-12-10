@@ -11,8 +11,6 @@ original_url: /devil-armor/
 
 ![Devil Armor Suit in its corrected red color on the live server]({{ '/assets/img/armor_devil_live.webp' | relative_url }})
 
-*25 Ekim 2026 tarihinde canlı Rila istemcisinden alınmıştır. Karakter penceresinde kırmızı rengi düzeltilmiş Armor Suit gösterilir.*
-
 | Özellik | Güncel değer |
 | --- | --- |
 | Armor | 150 |

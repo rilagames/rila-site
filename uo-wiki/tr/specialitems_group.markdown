@@ -39,5 +39,3 @@ Bu **11 özel aksesuar**, mevcut Rila Level sunucusunda bulunur. Her biri tek s�
 Her yuva için bir eşya seç: Zeus' Boots veya Khalim's Boots; Zeus Gloves veya Gloves of Hercules; Bravering veya Broteas mask; Notum veya Holy robe; Displacement veya Extra Damage cloak. Elven Belt, belt yuvasını kullanır. Normal ekipman kontrolleri izin verdiğinde bu aksesuarlar tek parça Armor Suit ile birlikte kullanılabilir.
 
 Bu aksesuarlar için yeni yaratık drop’ları veya crafting tarifleri tanımlanmamıştır. Yetkililer kataloğu özel ekipman menüsünden inceleyebilir. Bunlar yetkili araçlarıdır; oyunculara ücretsiz eşya veren komutlar değildir.
-
-*25 Ekim 2026 tarihli Rila Level sunucusu kataloğuna göre güncellenmiştir.*

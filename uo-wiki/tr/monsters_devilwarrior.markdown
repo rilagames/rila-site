@@ -11,8 +11,6 @@ original_url: /devil-warrior/
 
 ![Canlı Rila istemcisinde Devil Warrior]({{ '/assets/img/warrior_devil_live.webp' | relative_url }})
 
-*25 Ekim 2026 tarihinde oyun içinde alınmıştır.*
-
 Devil Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shield kullanır; mesafe açıldığında bow’a geçer.
 
 ## Güncel Değerler

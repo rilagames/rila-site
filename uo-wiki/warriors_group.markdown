@@ -35,9 +35,7 @@ Master Angel and Master Devil are listed with the warriors, but their strength a
 
 | Master | Required player Level | Hits | Total Kill XP | Gold loot | Weapon loot |
 |---|---:|---:|---:|---:|---|
-
 | [Master Angel]({{ '/master-angel/' | relative_url }}) | 30 | 7,000 | 295 | 10,500 | [Angel]({{ '/angel-weapons/' | relative_url }}) |
-
 | [Master Devil]({{ '/master-devil/' | relative_url }}) | 30 | 7,000 | 1,350 | 10,500 | [Devil]({{ '/devil-weapons/' | relative_url }}) |
 
 ## Level requirements

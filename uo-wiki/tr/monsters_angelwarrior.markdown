@@ -11,8 +11,6 @@ original_url: /angel-warrior/
 
 ![Canlı Rila istemcisinde Angel Warrior]({{ '/assets/img/warrior_angel_live.webp' | relative_url }})
 
-*25 Ekim 2026 tarihinde oyun içinde alınmıştır.*
-
 Angel Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shield kullanır; mesafe açıldığında bow’a geçer.
 
 ## Güncel Değerler

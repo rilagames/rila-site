@@ -11,8 +11,6 @@ original_url: /earth-armor/
 
 ![Earth Armor Suit — canlı sunucudaki giyili görünüm ve armor değeri]({{ '/assets/img/armor_earth_live.webp' | relative_url }})
 
-*24 Ekim 2026 tarihinde canlı Rila istemcisinden alınmıştır. Görselde giyili Armor Suit ve sunucunun bildirdiği armor değeri gösterilir.*
-
 | Özellik | Güncel değer |
 | --- | --- |
 | Armor | 350 |

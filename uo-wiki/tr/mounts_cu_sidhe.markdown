@@ -11,8 +11,6 @@ original_url: /mount-cu-sidhe/
 
 ![Canlı Rila istemcisinde Ethereal Cu Sidhe]({{ '/assets/img/mount_cu_sidhe_live.webp' | relative_url }})
 
-*25 Ekim 2026 tarihinde oyun içinde alınmıştır.*
-
 Cu Sidhe, Rila’nın **20 ethereal mount türünden** biridir. Eşya olarak taşınır ve doğrudan binilir; bu sürümü kullanmak için ayrı bir hayvan tame etmen gerekmez.
 
 | Özellik | Güncel değer |
@@ -38,5 +36,3 @@ Bir boş follower slot gerekir. Bölge, mount engeli, trade ve karakter formu k�
 Bu mount stat bonusu vermez ve mount dayanıklılık sayacı yoktur. Elde etme yerleri ve fiyatları burada henüz yayımlanmamıştır.
 
 [İlk 20 ethereal mountu gör]({{ '/tr/mounts/' | relative_url }}).
-
-*Güncel Rila kataloğu, 24 Ekim 2026.*

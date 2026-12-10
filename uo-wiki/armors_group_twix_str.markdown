@@ -8,8 +8,6 @@ parent: Armors
 
 ![Twix STR Armor Suit worn on the live server, with the character armor status visible]({{ '/assets/img/armor_twix_str_live.webp' | relative_url }})
 
-*Captured from the live Rila client on 24 October 2026. The picture shows the suit worn on a character and the server-reported armor value.*
-
 | Property | Current value |
 |---|---|
 | Armor | 50 |

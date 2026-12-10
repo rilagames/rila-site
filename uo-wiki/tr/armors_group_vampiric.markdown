@@ -11,8 +11,6 @@ original_url: /vampiric-armor/
 
 ![Vampiric Armor Suit — canlı sunucudaki giyili görünüm ve armor değeri]({{ '/assets/img/armor_vampiric_live.webp' | relative_url }})
 
-*24 Ekim 2026 tarihinde canlı Rila istemcisinden alınmıştır. Görselde giyili Armor Suit ve sunucunun bildirdiği armor değeri gösterilir.*
-
 | Özellik | Güncel değer |
 | --- | --- |
 | Armor | 300 |

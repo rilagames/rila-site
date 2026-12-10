@@ -9,7 +9,7 @@ nav_order: 20
 
 Rila armor is worn as **one item**. You do not collect or equip six separate armor pieces, and there are no MK upgrade tiers in the current system.
 
-The screenshots and values below were checked in the live Rila client on **24 October 2026**. The listed suits now have unlimited durability.
+The listed suits have unlimited durability.
 
 ## Current armor suits
 

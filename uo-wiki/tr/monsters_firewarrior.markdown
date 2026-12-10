@@ -11,8 +11,6 @@ original_url: /fire-warrior/
 
 ![Canlı Rila istemcisinde Fire Warrior]({{ '/assets/img/warrior_fire_live.webp' | relative_url }})
 
-*25 Ekim 2026 tarihinde oyun içinde alınmıştır.*
-
 Fire Warrior, Rila’nın on Warrior türünden biridir. Yakında sword ve shield kullanır; mesafe açıldığında bow’a geçer.
 
 ## Güncel Değerler
