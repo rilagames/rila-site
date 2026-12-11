@@ -11,6 +11,11 @@ original_url: /emotes/
 
 Çarkı açmak için **orta fare düğmesini** basılı tut. İstediğin ifadeye doğru ilerle ve göndermek için düğmeyi bırak. İptal etmek için merkeze yakınken bırak, Escape kullan veya odağı değiştir.
 
+<figure class="interface-figure">
+  <img src="{{ '/assets/img/emote-wheel.gif' | relative_url }}" width="720" height="540" alt="Orta tuşla açılan emote çarkında gülme, soru ve kalp seçilip kalbin karakterin üstünde görünmesi">
+  <figcaption>Çark imlecin olduğu yerde açılır, imlecin yönündeki ifade vurgulanır. Düğmeyi bırakınca seçili ifade karakterinin üstünde belirir.</figcaption>
+</figure>
+
 | Yön | İfade | İkon |
 | --- | --- | --- |
 | Yukarı | Gülme | ![Gülen orc]({{ '/assets/img/emote-0.png' | relative_url }}) |
