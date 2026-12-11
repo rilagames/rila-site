@@ -120,10 +120,10 @@ layout: null
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: linear-gradient(180deg, #1f5c35 0%, #174728 100%);
-  color: #eefaf1;
-  border-bottom: 2px solid #4ca86a;
-  box-shadow: 0 3px 12px rgba(10, 32, 18, 0.45);
+  background: linear-gradient(180deg, #7c1d1d 0%, #5e1414 100%);
+  color: #fff2f2;
+  border-bottom: 2px solid #c94a4a;
+  box-shadow: 0 3px 12px rgba(42, 8, 8, 0.5);
   padding: 10px 16px;
 }
 .wiki-dev-banner-inner {
@@ -140,8 +140,8 @@ layout: null
   width: 9px;
   height: 9px;
   border-radius: 50%;
-  background: #6ee79a;
-  box-shadow: 0 0 8px rgba(110, 231, 154, 0.85);
+  background: #ff7b7b;
+  box-shadow: 0 0 8px rgba(255, 123, 123, 0.9);
 }
 .wiki-dev-banner p {
   margin: 0;
