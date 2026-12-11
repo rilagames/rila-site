@@ -43,3 +43,12 @@ Vadinin iki yakasında karşılaşabileceğin yaratıklar.
 | [Angel Warrior]({{ '/tr/angel-warrior/' | relative_url }}) | Kuzey | 22 |
 | [Master Devil]({{ '/tr/master-devil/' | relative_url }}) | Güney | 1 |
 | [Devil Warrior]({{ '/tr/devil-warrior/' | relative_url }}) | Güney | 22 |
+
+## Terathan Keep
+
+Terathan Keep’te karşılaşabileceğin yaratıklar.
+
+| Yaratık | Konum | Sayı |
+|---|---|---:|
+| [Medusa]({{ '/tr/medusa/' | relative_url }}) | Kale avlusu | 1 |
+| [Acid Warrior]({{ '/tr/acid-warrior/' | relative_url }}) | Kale odaları ve çukur | 39 |

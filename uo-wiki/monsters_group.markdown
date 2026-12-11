@@ -41,3 +41,12 @@ Creatures you can encounter on the two sides of the valley.
 | [Angel Warrior]({{ '/angel-warrior/' | relative_url }}) | North | 22 |
 | [Master Devil]({{ '/master-devil/' | relative_url }}) | South | 1 |
 | [Devil Warrior]({{ '/devil-warrior/' | relative_url }}) | South | 22 |
+
+## Terathan Keep
+
+Creatures you can encounter in Terathan Keep.
+
+| Creature | Location | Count |
+|---|---|---:|
+| [Medusa]({{ '/medusa/' | relative_url }}) | Keep courtyard | 1 |
+| [Acid Warrior]({{ '/acid-warrior/' | relative_url }}) | Keep rooms and pit | 39 |
