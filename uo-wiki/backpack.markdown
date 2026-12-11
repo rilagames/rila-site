@@ -21,8 +21,6 @@ Arrange your items, then choose **Save Layout** to remember their positions. Sav
 
 Choose **Restore Layout** to return matching items still directly inside your backpack to their saved positions. Items added after the save keep their positions. Missing or removed items are not recreated, and items inside another container are not moved into your backpack.
 
-Finish dragging items and close active trades before saving or restoring. The server requires a living character with a valid backpack and briefly limits repeated organizer requests. Saving is refused if the backpack has more than 512 direct items.
-
-You can also use `.RilaPackSave` and `.RilaPackRestore`.
+Finish dragging items and close active trades before saving or restoring. Your character must be alive with a valid backpack.
 
 [Character Panels]({{ '/player-profile/' | relative_url }}) · [Interface and Shortcuts]({{ '/interface/' | relative_url }})

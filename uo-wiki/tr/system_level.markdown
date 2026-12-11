@@ -27,22 +27,6 @@ Pencereyi [karakter profilindeki]({{ '/tr/player-profile/' | relative_url }}) **
 
 **Apply** seçeneğine basana kadar değişiklikler beklemede kalır. Bekleyen seçimleri uygulamadan çıkmak için Escape kullan veya sağ tıkla.
 
-## XP Kazanımı
-
-Sonraki Level için gereken XP, **4 × sonraki Level² + 10** formülüyle hesaplanır. Bu değer yalnız ilgili adımın bedelidir; birikimli toplam değildir.
-
-| Sonraki Level | Bu adım için XP |
-| --- | ---: |
-| 2 | 26 |
-| 10 | 410 |
-| 20 | 1,610 |
-| 30 | 3,610 |
-| 40 | 6,410 |
-| 50 | 10,010 |
-| 60 | 14,410 |
-
-Yaratığın XP’si, kill için ortak bir ödül havuzudur. Dağılımı verilen hasar ve uygun party üyeleri belirler; party kurmak toplamı artırmaz. Ayrıntılar için [Party Sistemi]({{ '/tr/party-system/' | relative_url }}).
-
 ## Level Ödülleri
 
 - Her yeni Level **5 stat puanı** verir.

@@ -43,7 +43,7 @@ Click the Escape icon to clear your last target and last attack target. Escape c
   <figcaption>The current top menu. Market is the gold label at the far right. Open the image for a full-size view.</figcaption>
 </figure>
 
-The menu contains **Map**, **Wiki**, **Journal**, **World Map**, **Connection**, **Rila Assist** and **Market**. Use the arrow at the left to collapse or expand it. Help and Level are available from your character panel; they are no longer top-menu buttons. **Market** opens the [preview catalog]({{ '/market/' | relative_url }}).
+The menu contains **Map**, **Wiki**, **Journal**, **World Map**, **Connection**, **Rila Assist** and **Market**. Use the arrow at the left to collapse or expand it.
 
 ## More interface guides
 

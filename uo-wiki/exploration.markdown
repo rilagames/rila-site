@@ -8,14 +8,6 @@ nav_order: 11
 
 Reveal the world as you travel. Your discoveries are shared by the game view, world map and minimap, and remain saved for that character and map across reconnects.
 
-## Named regions
-
-Entering a named region reveals its defined area. Separate pieces of a region are revealed without filling the gaps between them. A region title appears on your first discovery of that region.
-
 ## Open terrain
 
 Outside named regions, exploration reveals the area within roughly **72 tiles** of your character. Teleporting only reveals the area around your destination.
-
-## Trade Island
-
-Trade Island is the named starting-town region in Felucca. The discovery name marks the town; it does not itself add combat protection or a transport service.

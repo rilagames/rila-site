@@ -11,14 +11,6 @@ original_url: /exploration/
 
 Dolaştıkça dünyayı keşfet. Açtığın alanlar oyun görünümünde, world map’te ve minimap’te ortak kullanılır. Bağlantıdan çıkıp girsen de aynı karakter ve harita için korunur.
 
-## Adlandırılmış Bölgeler
-
-Adlandırılmış bir bölgeye girdiğinde tanımlı alanı açılır. Ayrı parçalardan oluşan bölgelerde aradaki boşluklar doldurulmaz. Bölgeyi ilk keşfettiğinde adı ekranda görünür.
-
 ## Açık Arazi
 
 Adlandırılmış bölge olmayan yerlerde çevrende yaklaşık **72 karo yarıçapındaki** alan açılır. Işınlandığında yalnızca vardığın yerin çevresi açılır.
-
-## Trade Island
-
-Trade Island, Felucca’daki başlangıç kasabasının bölge adıdır. Keşif adı kasabayı belirtir; tek başına savaş koruması veya ulaşım hizmeti eklemez.

@@ -56,7 +56,7 @@ layout: null
 .wiki-category-pages ul { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 22px; }
 .wiki-category-pages li { border-bottom: 1px solid #a3814b; }.wiki-category-pages a { display: flex; justify-content: space-between; gap: 10px; padding: 11px 0; text-decoration: none; font-size: 13px; }
 .wiki-article-footer { display: flex; justify-content: space-between; gap: 15px; border-top: 1px solid #a17e49; margin-top: 35px; padding-top: 19px; font-size: 10px; color: #644322; }.wiki-article-footer a { color: #6b2c12; }
-.wiki-toc { background: #d6b37de8; border: 1px solid #916735; padding: 15px 12px; position: sticky; top: 25px; color: #442b15; }
+.wiki-toc { background: #d6b37de8; border: 1px solid #916735; padding: 15px 12px; position: sticky; top: 68px; color: #442b15; }
 .wiki-toc>p { font-size: 9px; text-transform: uppercase; letter-spacing: .08em; font-weight: 700; margin-bottom: 12px; }
 .wiki-toc nav { display: grid; gap: 10px; }.wiki-toc a { font-size: 10px; line-height: 1.4; }.wiki-toc a:hover { color: #762e11; text-decoration: underline; }.wiki-toc a[data-depth='3'] { padding-left: 8px; }
 .wiki-toc[hidden],#search-results[hidden] { display: none; }
@@ -114,3 +114,43 @@ layout: null
 .world-story figure { margin: 1.25rem 0 1.75rem; }
 .world-story figure img { display: block; width: 100%; height: auto; border-radius: 4px; }
 .world-story figcaption { margin-top: .45rem; font-size: .875rem; }
+
+/* Fixed top development notice banner */
+.wiki-dev-banner {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: linear-gradient(180deg, #1f5c35 0%, #174728 100%);
+  color: #eefaf1;
+  border-bottom: 2px solid #4ca86a;
+  box-shadow: 0 3px 12px rgba(10, 32, 18, 0.45);
+  padding: 10px 16px;
+}
+.wiki-dev-banner-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+}
+.wiki-dev-dot {
+  flex: 0 0 auto;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #6ee79a;
+  box-shadow: 0 0 8px rgba(110, 231, 154, 0.85);
+}
+.wiki-dev-banner p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+@media(max-width:760px) {
+  .wiki-dev-banner { padding: 8px 12px; }
+  .wiki-dev-banner p { font-size: 12px; text-align: left; }
+}

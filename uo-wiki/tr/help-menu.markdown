@@ -47,6 +47,6 @@ Bu sekme açıldığında **çevrimiçi oyuncu**, **son kayıt** ve **uptime** b
   <figcaption>İzole önizlemeden örnek istatistikler; canlı sunucu durumunu göstermez. Görseli tam boyutta açabilirsin.</figcaption>
 </figure>
 
-İstemci Türkçe ve İngilizce arayüzü destekler. Duyuru metinleri yetkililer tarafından yazılır ve otomatik çevrilmez.
+İstemci Türkçe ve İngilizce arayüzü destekler.
 
 [Karakter Pencereleri]({{ '/tr/player-profile/' | relative_url }}) · [Arayüz ve Kısayollar]({{ '/tr/interface/' | relative_url }})

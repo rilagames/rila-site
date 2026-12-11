@@ -44,6 +44,6 @@ This tab shows **online players**, **last save** and **uptime** when you open it
   <figcaption>Example statistics from an isolated preview; this is not a live server-status display. Open the image for a full-size view.</figcaption>
 </figure>
 
-The client supports English and Turkish interface text. Announcement text is written by staff and is not automatically translated.
+The client supports English and Turkish interface text.
 
 [Character Panels]({{ '/player-profile/' | relative_url }}) · [Interface and Shortcuts]({{ '/interface/' | relative_url }})

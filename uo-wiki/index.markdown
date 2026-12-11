@@ -29,14 +29,13 @@ Build your character from level 1 to 60. Find the rules for progression, equipme
 
 ## Explore and communicate
 
-[Exploration]({{ '/exploration/' | relative_url }}) · [Emote Wheel]({{ '/emotes/' | relative_url }}) · [Character Panels]({{ '/player-profile/' | relative_url }}) · [Socket Preview]({{ '/sockets/' | relative_url }})
+[Exploration]({{ '/exploration/' | relative_url }}) · [Emote Wheel]({{ '/emotes/' | relative_url }}) · [Character Panels]({{ '/player-profile/' | relative_url }})
 
 | Rule | Current value |
 |---|---|
 | Ruleset | Level progression |
 | Maximum level | 60 |
 | Base STR / DEX / INT limits | 400 / 200 / 100 |
-| Ethereal mount catalog | 268 types |
 | Classic Magery | 64 spells; no reagents required |
 
 For current access and announcements, [join Rila Discord](https://discord.gg/wF72BYah5N).

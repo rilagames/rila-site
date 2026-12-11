@@ -24,22 +24,6 @@ Open it with **Level** in your [character panel]({{ '/player-profile/' | relativ
 
 Changes remain pending until you choose **Apply**. Close with Escape or a right-click to leave the window without applying pending choices.
 
-## Experience
-
-The XP needed to reach the next level is **4 × next level² + 10**. This is the cost of that individual step, not a cumulative total.
-
-| Next level | XP for that step |
-|---|---:|
-| 2 | 26 |
-| 10 | 410 |
-| 20 | 1,610 |
-| 30 | 3,610 |
-| 40 | 6,410 |
-| 50 | 10,010 |
-| 60 | 14,410 |
-
-Creature XP is a shared kill budget. Damage contribution and eligible party members determine how that budget is divided; a party does not multiply it. See [Party System]({{ '/party-system/' | relative_url }}).
-
 ## Level rewards
 
 - Each level gained awards **5 stat points**.

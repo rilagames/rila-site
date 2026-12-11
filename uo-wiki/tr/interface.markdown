@@ -46,7 +46,7 @@ Son hedefini ve son saldırı hedefini temizlemek için Escape ikonuna tıkla. H
   <figcaption>Güncel üst menü. Market, en sağdaki altın renkli etikettir. Görseli tam boyutta açabilirsin.</figcaption>
 </figure>
 
-Menüde **Map**, **Wiki**, **Journal**, **World Map**, **Connection**, **Rila Assist** ve **Market** bulunur. Soldaki okla menüyü daraltabilir veya açabilirsin. Help ve Level artık üst menüde değil, karakter penceresindedir. **Market**, [önizleme kataloğunu]({{ '/tr/market/' | relative_url }}) açar.
+Menüde **Map**, **Wiki**, **Journal**, **World Map**, **Connection**, **Rila Assist** ve **Market** bulunur. Soldaki okla menüyü daraltabilir veya açabilirsin.
 
 ## Diğer Arayüz Rehberleri
 

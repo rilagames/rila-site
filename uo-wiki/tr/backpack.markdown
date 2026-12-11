@@ -24,8 +24,6 @@ Eşyalarını yerleştirip konumlarını saklamak için **Save Layout** seç. Ye
 
 Backpack’inin doğrudan içinde kalan eşleşen eşyaları kayıtlı konumlarına taşımak için **Restore Layout** seç. Sonradan eklenen eşyalar yerinde kalır. Eksik veya çıkarılmış eşya yeniden oluşturulmaz; başka bir kapta bulunan eşya backpack’ine taşınmaz.
 
-Kaydetmeden veya düzeni geri yüklemeden önce eşya sürüklemeyi bitir ve açık trade işlemlerini kapat. Karakterin hayatta ve backpack’in geçerli olmalıdır. Sunucu art arda istekleri kısa süreyle sınırlar. Backpack’in doğrudan içinde 512’den fazla eşya varsa kayıt yapılmaz.
-
-Aynı işlemler için `.RilaPackSave` ve `.RilaPackRestore` komutlarını da kullanabilirsin.
+Kaydetmeden veya düzeni geri yüklemeden önce eşya sürüklemeyi bitir ve açık trade işlemlerini kapat. Karakterin hayatta ve backpack’in geçerli olmalıdır.
 
 [Karakter Pencereleri]({{ '/tr/player-profile/' | relative_url }}) · [Arayüz ve Kısayollar]({{ '/tr/interface/' | relative_url }})

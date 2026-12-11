@@ -30,10 +30,4 @@ Choose **Status** to see STR, DEX, INT, current and maximum health and mana, arm
   <figcaption>Example values for the same illustrative character. Open the image for a full-size view.</figcaption>
 </figure>
 
-## Progression and abilities
-
-The HUD progression display and the profile's **Level** button open the level window. The skill tree lets you inspect the 64 classic Magery spells, then assign supported abilities to the HUD.
-
-Saved skill points are displayed for future progression; browsing the tree does not spend them.
-
 [Interface and Shortcuts]({{ '/interface/' | relative_url }}) · [Stats and Regeneration]({{ '/stat_system/' | relative_url }})

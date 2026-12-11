@@ -33,10 +33,4 @@ STR, DEX, INT, mevcut ve maksimum can/mana, armor ve yenilenme değerlerini gör
   <figcaption>Aynı örnek karakterin temsili değerleri. Görseli tam boyutta açabilirsin.</figcaption>
 </figure>
 
-## Gelişim ve Yetenekler
-
-HUD gelişim alanı ve profildeki **Level** düğmesi Level penceresini açar. Skill ağacında 64 klasik Magery spell’ini inceleyebilir, desteklenen yetenekleri HUD’a atayabilirsin.
-
-Birikmiş skill puanları ilerideki gelişim için gösterilir; ağaçta gezinmek bunları harcamaz.
-
 [Arayüz ve Kısayollar]({{ '/tr/interface/' | relative_url }}) · [Statlar ve Yenilenme]({{ '/tr/stat_system/' | relative_url }})

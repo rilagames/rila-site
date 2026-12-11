@@ -45,7 +45,8 @@
     "background_slides": "Choose background slide",
     "carousel": "carousel",
     "main_nav": "Main navigation",
-    "description": "The Rila Ultima Online level guide: progression, equipment, creatures and exploration."
+    "description": "The Rila Ultima Online level guide: progression, equipment, creatures and exploration.",
+    "dev_notice": "As the server is currently under development, information on the Wiki is subject to change. Once all details are finalized, this notice will be removed and announced."
   },
   "tr": {
     "home": "Ana Sayfa",
@@ -93,6 +94,7 @@
     "background_slides": "Arka plan slaydı seç",
     "carousel": "slayt gösterisi",
     "main_nav": "Ana menü",
-    "description": "Rila Ultima Online Level rehberi: karakter gelişimi, ekipman, yaratıklar ve keşif."
+    "description": "Rila Ultima Online Level rehberi: karakter gelişimi, ekipman, yaratıklar ve keşif.",
+    "dev_notice": "Sunucu geliştirme aşamasında olduğu için Wiki'deki bilgiler değişiklik gösterebilir. Tüm bilgiler final hallerine geldiği zaman bu duyuru kalkacak ve duyurulacaktır."
   }
 }

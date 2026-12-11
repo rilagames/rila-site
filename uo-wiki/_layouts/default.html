@@ -23,7 +23,7 @@
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="icon" type="image/webp" href="{{ main_base }}/assets/imgs/rila-logo-bronze.webp">
   <link rel="stylesheet" href="{{ main_base }}/assets/css/rila.css?v=20261209-ytcenter">
-  <link rel="stylesheet" href="{{ '/assets/css/wiki.css' | relative_url }}?v=20261210-dungeoncards">
+  <link rel="stylesheet" href="{{ '/assets/css/wiki.css' | relative_url }}?v=20261211-devnotice">
   <script src="{{ '/assets/js/wiki.js' | relative_url }}?v=20261128-i18n" defer></script>
   <link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
   <link rel="alternate" hreflang="tr" href="{{ tr_url | absolute_url }}">
@@ -31,6 +31,7 @@
 </head>
 <body class="wiki-page">
   <a class="skip-link" href="#wiki-content">{{ ui.skip }}</a>
+  <div class="wiki-dev-banner" role="note"><div class="wiki-dev-banner-inner"><span class="wiki-dev-dot" aria-hidden="true"></span><p>{{ ui.dev_notice }}</p></div></div>
   <header class="site-header wrap">
     <a class="brand" href="{{ main_home }}" aria-label="{{ ui.home_label }}"><img src="{{ main_base }}/assets/imgs/rila-logo-bronze.webp" width="1254" height="1254" alt="Rila UO"></a>
     <nav aria-label="{{ ui.main_nav }}"><span class="nav-side nav-left"><a href="{{ main_home }}">{{ ui.home }}</a><a href="{{ locale_prefix | append: '/' | relative_url }}" aria-current="page">Wiki</a></span><a class="header-play" href="{{ main_base }}{{ locale_prefix }}/download/"><span class="play-arms" aria-hidden="true"><span class="play-shield"></span><span class="play-sword"></span><span class="play-clash"></span></span><span>{% if locale == 'tr' %}Oyuna Başla{% else %}Play Now{% endif %}</span></a><span class="nav-side nav-right">
@@ -54,7 +55,7 @@
         <summary>{{ ui.browse }}</summary>
         <nav aria-label="{{ ui.categories }}">
           {%- assign starting_pages = '/,/new-player-helper/,/interface/,/mute/,/help-menu/,/backpack/,/market/,/party-system/,/player-profile/,/emotes/,/exploration/' | split: ',' -%}
-          {%- assign progression_pages = '/level-system/,/stat_system/,/potion-system/,/loot-system/,/damageableitems-system/,/itemrepair-system/,/sockets/' | split: ',' -%}
+          {%- assign progression_pages = '/level-system/,/stat_system/,/potion-system/,/loot-system/,/damageableitems-system/,/itemrepair-system/' | split: ',' -%}
           {%- assign map_pages = '/world-story/,/towns/,/dungeons/' | split: ',' -%}
           {%- assign categorized_pages = starting_pages | concat: progression_pages | concat: map_pages -%}
           {%- if locale == 'tr' -%}

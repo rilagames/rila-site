@@ -14,28 +14,28 @@ Mevcut Rila kataloğundaki **268 mount türünün** tamamı ethereal eşyadır. 
 
 ## İlk Yirmi Mount
 
-| Mount | Tür | Follower slot | Stat bonusu |
-| --- | --- | ---: | --- |
-| [Polar Bear]({{ '/tr/mount-polar-bear/' | relative_url }}) | Ethereal eşya | 1 | Yok |
-| [Desert Ostard]({{ '/tr/mount-desert-ostard/' | relative_url }}) | Ethereal eşya | 1 | Yok |
-| [Zostrich]({{ '/tr/mount-zostrich/' | relative_url }}) | Ethereal eşya | 1 | Yok |
-| [Forest Ostard]({{ '/tr/mount-forest-ostard/' | relative_url }}) | Ethereal eşya | 1 | Yok |
-| [Lasher]({{ '/tr/mount-lasher/' | relative_url }}) | Ethereal eşya | 1 | Yok |
-| [Eowmu]({{ '/tr/mount-eowmu/' | relative_url }}) | Ethereal eşya | 1 | Yok |
-| [Coconut Crab]({{ '/tr/mount-coconut-crab/' | relative_url }}) | Ethereal eşya | 1 | Yok |
-| [War Boar]({{ '/tr/mount-war-boar/' | relative_url }}) | Ethereal eşya | 1 | Yok |
-| [Capybara]({{ '/tr/mount-capybara/' | relative_url }}) | Ethereal eşya | 1 | Yok |
-| [Newfoundland]({{ '/tr/mount-newfoundland/' | relative_url }}) | Ethereal eşya | 1 | Yok |
-| [Alaskan Malamut]({{ '/tr/mount-alaskan-malamut/' | relative_url }}) | Ethereal eşya | 1 | Yok |
-| [Black Terrier]({{ '/tr/mount-black-terrier/' | relative_url }}) | Ethereal eşya | 1 | Yok |
-| [Rottweiler]({{ '/tr/mount-rottweiler/' | relative_url }}) | Ethereal eşya | 1 | Yok |
-| [Unicorn]({{ '/tr/mount-unicorn/' | relative_url }}) | Ethereal eşya | 1 | Yok |
-| [Kirin]({{ '/tr/mount-kirin/' | relative_url }}) | Ethereal eşya | 1 | Yok |
-| [Ridgeback]({{ '/tr/mount-ridgeback/' | relative_url }}) | Ethereal eşya | 1 | Yok |
-| [Skeletal Mount]({{ '/tr/mount-skeletal-mount/' | relative_url }}) | Ethereal eşya | 1 | Yok |
-| [Reptalon]({{ '/tr/mount-reptalon/' | relative_url }}) | Ethereal eşya | 1 | Yok |
-| [Cu Sidhe]({{ '/tr/mount-cu-sidhe/' | relative_url }}) | Ethereal eşya | 1 | Yok |
-| [Armor Steed]({{ '/tr/mount-armor-steed/' | relative_url }}) | Ethereal eşya | 1 | Yok |
+| Mount |
+| --- |
+| [Polar Bear]({{ '/tr/mount-polar-bear/' | relative_url }}) |
+| [Desert Ostard]({{ '/tr/mount-desert-ostard/' | relative_url }}) |
+| [Zostrich]({{ '/tr/mount-zostrich/' | relative_url }}) |
+| [Forest Ostard]({{ '/tr/mount-forest-ostard/' | relative_url }}) |
+| [Lasher]({{ '/tr/mount-lasher/' | relative_url }}) |
+| [Eowmu]({{ '/tr/mount-eowmu/' | relative_url }}) |
+| [Coconut Crab]({{ '/tr/mount-coconut-crab/' | relative_url }}) |
+| [War Boar]({{ '/tr/mount-war-boar/' | relative_url }}) |
+| [Capybara]({{ '/tr/mount-capybara/' | relative_url }}) |
+| [Newfoundland]({{ '/tr/mount-newfoundland/' | relative_url }}) |
+| [Alaskan Malamut]({{ '/tr/mount-alaskan-malamut/' | relative_url }}) |
+| [Black Terrier]({{ '/tr/mount-black-terrier/' | relative_url }}) |
+| [Rottweiler]({{ '/tr/mount-rottweiler/' | relative_url }}) |
+| [Unicorn]({{ '/tr/mount-unicorn/' | relative_url }}) |
+| [Kirin]({{ '/tr/mount-kirin/' | relative_url }}) |
+| [Ridgeback]({{ '/tr/mount-ridgeback/' | relative_url }}) |
+| [Skeletal Mount]({{ '/tr/mount-skeletal-mount/' | relative_url }}) |
+| [Reptalon]({{ '/tr/mount-reptalon/' | relative_url }}) |
+| [Cu Sidhe]({{ '/tr/mount-cu-sidhe/' | relative_url }}) |
+| [Armor Steed]({{ '/tr/mount-armor-steed/' | relative_url }}) |
 
 ## Mount Kullanımı
 
@@ -52,9 +52,3 @@ Mevcut mountlar **STR, DEX veya INT bonusu vermez**. Mount dayanıklılık sayac
 ## Elde Etme
 
 Elde etme yerleri ve fiyatlar henüz listelenmemiştir. Bu katalog, eşyaların belirli bir monster’dan drop edildiğini veya belirli bir vendor’da satıldığını belirtmez.
-
-## Genişletilmiş Katalog
-
-Level projesinde ayrıca **248 ethereal mount türü** bulunur; toplam sayı **268** olur. Aynı sahiplik, binme ve eşyaya dönüş kurallarını kullanırlar. İlk yirmi tür ve ayrıntılı rehberleri yukarıda listelenir.
-
-Katalog, oyuna eklenmiş türleri listeler. Her mountun şu anda vendor veya drop yoluyla elde edilebildiği anlamına gelmez.

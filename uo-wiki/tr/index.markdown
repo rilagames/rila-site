@@ -33,14 +33,13 @@ Karakterini Level 1’den 60’a taşı. Gelişim, ekipman, yaratık ve keşif k
 
 ## Keşfet ve İletişim Kur
 
-[Keşif]({{ '/tr/exploration/' | relative_url }}) · [Emote Çarkı]({{ '/tr/emotes/' | relative_url }}) · [Karakter Pencereleri]({{ '/tr/player-profile/' | relative_url }}) · [Socket Önizlemesi]({{ '/tr/sockets/' | relative_url }})
+[Keşif]({{ '/tr/exploration/' | relative_url }}) · [Emote Çarkı]({{ '/tr/emotes/' | relative_url }}) · [Karakter Pencereleri]({{ '/tr/player-profile/' | relative_url }})
 
 | Kural | Güncel değer |
 | --- | --- |
 | Ruleset | Level tabanlı gelişim |
 | Maksimum Level | 60 |
 | Temel STR / DEX / INT sınırları | 400 / 200 / 100 |
-| Ethereal mount kataloğu | 268 tür |
 | Klasik Magery | 64 spell; reagent gerekmez |
 
 Güncel erişim bilgileri ve duyurular için [Rila Discord’a katıl](https://discord.gg/wF72BYah5N).
