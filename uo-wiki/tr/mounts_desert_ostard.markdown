@@ -9,4 +9,4 @@ original_url: /mount-desert-ostard/
 
 # Ethereal Desert Ostard
 
-![Canlı Rila istemcisinde Ethereal Desert Ostard]
+![Canlı Rila istemcisinde Ethereal Desert Ostard]({{ '/assets/img/mount_desert_ostard_live.webp' | relative_url }})

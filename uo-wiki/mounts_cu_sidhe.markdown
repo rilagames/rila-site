@@ -7,4 +7,4 @@ parent: Mounts
 
 # Ethereal Cu Sidhe
 
-![Ethereal Cu Sidhe in the live Rila client]
+![Ethereal Cu Sidhe in the live Rila client]({{ '/assets/img/mount_cu_sidhe_live.webp' | relative_url }})

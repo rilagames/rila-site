@@ -7,4 +7,4 @@ parent: Mounts
 
 # Ethereal Reptalon
 
-![Ethereal Reptalon in the live Rila client]
+![Ethereal Reptalon in the live Rila client]({{ '/assets/img/mount_reptalon_live.webp' | relative_url }})

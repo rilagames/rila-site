@@ -9,4 +9,4 @@ original_url: /mount-black-terrier/
 
 # Ethereal Black Terrier
 
-![Canlı Rila istemcisinde Ethereal Black Terrier]
+![Canlı Rila istemcisinde Ethereal Black Terrier]({{ '/assets/img/mount_black_terrier_live.webp' | relative_url }})

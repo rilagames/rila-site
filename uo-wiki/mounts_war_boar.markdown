@@ -7,4 +7,4 @@ parent: Mounts
 
 # Ethereal War Boar
 
-![Ethereal War Boar in the live Rila client]
+![Ethereal War Boar in the live Rila client]({{ '/assets/img/mount_war_boar_live.webp' | relative_url }})

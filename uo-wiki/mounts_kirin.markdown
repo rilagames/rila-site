@@ -7,4 +7,4 @@ parent: Mounts
 
 # Ethereal Kirin
 
-![Ethereal Kirin in the live Rila client]
+![Ethereal Kirin in the live Rila client]({{ '/assets/img/mount_kirin_live.webp' | relative_url }})

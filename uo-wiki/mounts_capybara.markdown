@@ -7,4 +7,4 @@ parent: Mounts
 
 # Ethereal Capybara
 
-![Ethereal Capybara in the live Rila client]
+![Ethereal Capybara in the live Rila client]({{ '/assets/img/mount_capybara_live.webp' | relative_url }})

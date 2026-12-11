@@ -7,4 +7,4 @@ parent: Mounts
 
 # Ethereal Black Terrier
 
-![Ethereal Black Terrier in the live Rila client]
+![Ethereal Black Terrier in the live Rila client]({{ '/assets/img/mount_black_terrier_live.webp' | relative_url }})

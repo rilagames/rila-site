@@ -7,4 +7,4 @@ parent: Mounts
 
 # Ethereal Alaskan Malamut
 
-![Ethereal Alaskan Malamut in the live Rila client]
+![Ethereal Alaskan Malamut in the live Rila client]({{ '/assets/img/mount_alaskan_malamut_live.webp' | relative_url }})

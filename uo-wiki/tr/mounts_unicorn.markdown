@@ -9,4 +9,4 @@ original_url: /mount-unicorn/
 
 # Ethereal Unicorn
 
-![Canlı Rila istemcisinde Ethereal Unicorn]
+![Canlı Rila istemcisinde Ethereal Unicorn]({{ '/assets/img/mount_unicorn_live.webp' | relative_url }})

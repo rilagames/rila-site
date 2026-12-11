@@ -9,4 +9,4 @@ original_url: /mount-zostrich/
 
 # Ethereal Zostrich
 
-![Canlı Rila istemcisinde Ethereal Zostrich]
+![Canlı Rila istemcisinde Ethereal Zostrich]({{ '/assets/img/mount_zostrich_live.webp' | relative_url }})

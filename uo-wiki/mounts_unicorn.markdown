@@ -7,4 +7,4 @@ parent: Mounts
 
 # Ethereal Unicorn
 
-![Ethereal Unicorn in the live Rila client]
+![Ethereal Unicorn in the live Rila client]({{ '/assets/img/mount_unicorn_live.webp' | relative_url }})

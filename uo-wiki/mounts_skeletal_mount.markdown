@@ -7,4 +7,4 @@ parent: Mounts
 
 # Ethereal Skeletal Mount
 
-![Ethereal Skeletal Mount in the live Rila client]
+![Ethereal Skeletal Mount in the live Rila client]({{ '/assets/img/mount_skeletal_mount_live.webp' | relative_url }})

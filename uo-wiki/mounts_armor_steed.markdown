@@ -7,4 +7,4 @@ parent: Mounts
 
 # Ethereal Armor Steed
 
-![Ethereal Armor Steed in the live Rila client]
+![Ethereal Armor Steed in the live Rila client]({{ '/assets/img/mount_armor_steed_live.webp' | relative_url }})

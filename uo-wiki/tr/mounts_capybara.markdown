@@ -9,4 +9,4 @@ original_url: /mount-capybara/
 
 # Ethereal Capybara
 
-![Canlı Rila istemcisinde Ethereal Capybara]
+![Canlı Rila istemcisinde Ethereal Capybara]({{ '/assets/img/mount_capybara_live.webp' | relative_url }})

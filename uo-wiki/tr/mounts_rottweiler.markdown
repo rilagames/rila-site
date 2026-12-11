@@ -9,4 +9,4 @@ original_url: /mount-rottweiler/
 
 # Ethereal Rottweiler
 
-![Canlı Rila istemcisinde Ethereal Rottweiler]
+![Canlı Rila istemcisinde Ethereal Rottweiler]({{ '/assets/img/mount_rottweiler_live.webp' | relative_url }})

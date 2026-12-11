@@ -9,4 +9,4 @@ original_url: /mount-skeletal-mount/
 
 # Ethereal Skeletal Mount
 
-![Canlı Rila istemcisinde Ethereal Skeletal Mount]
+![Canlı Rila istemcisinde Ethereal Skeletal Mount]({{ '/assets/img/mount_skeletal_mount_live.webp' | relative_url }})

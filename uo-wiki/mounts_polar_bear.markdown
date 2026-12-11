@@ -7,4 +7,4 @@ parent: Mounts
 
 # Ethereal Polar Bear
 
-![Ethereal Polar Bear in the live Rila client]
+![Ethereal Polar Bear in the live Rila client]({{ '/assets/img/mount_polar_bear_live.webp' | relative_url }})
