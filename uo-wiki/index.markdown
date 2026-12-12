@@ -24,8 +24,6 @@ Build your character from level 1 to 60. Find the rules for progression, equipme
 - [Special Items]({{ '/special-items/' | relative_url }}): eleven accessories.
 - [Warriors]({{ '/Warriors/' | relative_url }}): Warrior requirements and combat notes.
 - [Monsters]({{ '/Monsters/' | relative_url }}): Fire Dungeon creatures.
-- [Mounts]({{ '/mounts/' | relative_url }}): 268 ethereal mount types.
-- [Equipment Durability]({{ '/damageableitems-system/' | relative_url }}): unlimited durability on Rila special equipment.
 
 ## Explore and communicate
 
@@ -36,6 +34,5 @@ Build your character from level 1 to 60. Find the rules for progression, equipme
 | Ruleset | Level progression |
 | Maximum level | 60 |
 | Base STR / DEX / INT limits | 400 / 200 / 100 |
-| Classic Magery | 64 spells; no reagents required |
 
 For current access and announcements, [join Rila Discord](https://discord.gg/wF72BYah5N).

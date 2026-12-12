@@ -28,8 +28,6 @@ Karakterini Level 1’den 60’a taşı. Gelişim, ekipman, yaratık ve keşif k
 - [Özel Eşyalar]({{ '/tr/special-items/' | relative_url }}): on bir aksesuar.
 - [Warrior'lar]({{ '/tr/Warriors/' | relative_url }}): Warrior gereksinimleri ve savaş notları.
 - [Yaratıklar]({{ '/tr/Monsters/' | relative_url }}): Fire Dungeon yaratıkları.
-- [Mounts]({{ '/tr/mounts/' | relative_url }}): 268 ethereal mount türü.
-- [Ekipman Dayanıklılığı]({{ '/tr/damageableitems-system/' | relative_url }}): özel Rila ekipmanlarında sınırsız dayanıklılık.
 
 ## Keşfet ve İletişim Kur
 
@@ -40,6 +38,5 @@ Karakterini Level 1’den 60’a taşı. Gelişim, ekipman, yaratık ve keşif k
 | Ruleset | Level tabanlı gelişim |
 | Maksimum Level | 60 |
 | Temel STR / DEX / INT sınırları | 400 / 200 / 100 |
-| Klasik Magery | 64 spell; reagent gerekmez |
 
 Güncel erişim bilgileri ve duyurular için [Rila Discord’a katıl](https://discord.gg/wF72BYah5N).
